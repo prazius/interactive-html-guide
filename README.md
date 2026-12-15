@@ -17,7 +17,10 @@ Create a Pages project from the GitHub repository with no build command and `/` 
 
 ## Repository layout
 
-- `index.html` — deployable guide
+- `index.html` — page structure and content
+- `styles.css` — guide styling
+- `app.js` — progress, map and interaction logic
+- `guide-data.js` — checklist data
 - `assets/maps/` — runtime map assets
 - `docs/` — diagnostics and generation instructions
 - `source-assets/` — source-only large assets, not required at runtime
