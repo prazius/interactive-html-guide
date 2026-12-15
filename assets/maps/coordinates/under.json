@@ -1,0 +1,636 @@
+{
+  "mapType": "under",
+  "coordinateSpace": "panel-normalized",
+  "coordinates": [
+    {
+      "id": "mg-167705",
+      "pinId": "mg-167705",
+      "panelId": "map-6-under",
+      "x": 0.41193508,
+      "y": 0.72766696,
+      "title": "06.01 Armorer&#x27;s Cookbook [6]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167498",
+      "pinId": "mg-167498",
+      "panelId": "map-6-under",
+      "x": 0.53238341,
+      "y": 0.7685619300000001,
+      "title": "06.02 Map: Siofra River",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167634",
+      "pinId": "mg-167634",
+      "panelId": "map-6-under",
+      "x": 0.42997535,
+      "y": 0.66678443,
+      "title": "06.03 Mimic Tear Ashes",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170988",
+      "pinId": "mg-170988",
+      "panelId": "map-6-under",
+      "x": 0.61636084,
+      "y": 0.70168292,
+      "title": "06.04 Great Horned Headband",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167775",
+      "pinId": "mg-167775",
+      "panelId": "map-6-under",
+      "x": 0.64424505,
+      "y": 0.89547346,
+      "title": "06.05 Ancestor Spirit",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170152",
+      "pinId": "mg-170152",
+      "panelId": "map-6-under",
+      "x": 0.62815667,
+      "y": 0.48287291000000004,
+      "title": "06.06 Nomadic Warrior&#x27;s Cookbook [17]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170153",
+      "pinId": "mg-170153",
+      "panelId": "map-6-under",
+      "x": 0.62815667,
+      "y": 0.48928288999999997,
+      "title": "06.07 Nomadic Warrior&#x27;s Cookbook [18]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-192676",
+      "pinId": "mg-192676",
+      "panelId": "map-6-under",
+      "x": 0.7993428,
+      "y": 0.67064397,
+      "title": "06.08 Fur Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169449",
+      "pinId": "mg-169449",
+      "panelId": "map-6-under",
+      "x": 0.59218481,
+      "y": 0.46989197,
+      "title": "06.09 Clarifying Horn Charm +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168647",
+      "pinId": "mg-168647",
+      "panelId": "map-6-under",
+      "x": 0.8114416799999999,
+      "y": 0.6795124199999999,
+      "title": "06.10 Greathorn Hammer",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167704",
+      "pinId": "mg-167704",
+      "panelId": "map-6-under",
+      "x": 0.8776178899999999,
+      "y": 0.84483745,
+      "title": "06.11 Mottled Necklace",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167770",
+      "pinId": "mg-167770",
+      "panelId": "map-6-under",
+      "x": 0.89938727,
+      "y": 0.12111449,
+      "title": "06.12 Clarifying Horn Charm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167543",
+      "pinId": "mg-167543",
+      "panelId": "map-6-under",
+      "x": 0.71876931,
+      "y": 0.24253544999999999,
+      "title": "06.13 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-nox-monk",
+      "pinId": "manual-armor-nox-monk",
+      "panelId": "map-6-under",
+      "x": 0.10061273,
+      "y": 0.77481094,
+      "title": "06.14 Nox Monk Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168602",
+      "pinId": "mg-168602",
+      "panelId": "map-6-under",
+      "x": 0.14582124999999999,
+      "y": 0.7529159799999999,
+      "title": "06.15 Ghost-Glovewort Picker&#x27;s Bell Bearing [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168279",
+      "pinId": "mg-168279",
+      "panelId": "map-6-under",
+      "x": 0.35341309000000004,
+      "y": 0.8469049900000001,
+      "title": "06.16 Silver Tear Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168280",
+      "pinId": "mg-168280",
+      "panelId": "map-6-under",
+      "x": 0.36924148,
+      "y": 0.8490879200000001,
+      "title": "06.17 Mimic Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170239",
+      "pinId": "mg-170239",
+      "panelId": "map-6-under",
+      "x": 0.39226852,
+      "y": 0.57585094,
+      "title": "06.18 Fingerslayer Blade",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-171079",
+      "pinId": "mg-171079",
+      "panelId": "map-6-under",
+      "x": 0.39944583,
+      "y": 0.5756444,
+      "title": "06.19 Great Ghost Glovewort",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170692",
+      "pinId": "mg-170692",
+      "panelId": "map-6-under",
+      "x": 0.43524424000000006,
+      "y": 0.41257045,
+      "title": "06.20 Shining Horned Headband",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-305906",
+      "pinId": "mg-305906",
+      "panelId": "map-6-under",
+      "x": 0.38246803,
+      "y": 0.67751346,
+      "title": "06.21 Night Maiden Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169075",
+      "pinId": "mg-169075",
+      "panelId": "map-6-under",
+      "x": 0.39176988,
+      "y": 0.66175294,
+      "title": "06.22 Black Whetblade",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-ancestral-horn",
+      "pinId": "manual-ancestral-horn",
+      "panelId": "map-6-under",
+      "x": 0.5396685800000001,
+      "y": 0.38153191999999997,
+      "title": "06.23 Ancestral Spirit&#x27;s Horn",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168627",
+      "pinId": "mg-168627",
+      "panelId": "map-6-under",
+      "x": 0.54736626,
+      "y": 0.27127648,
+      "title": "06.24 Missionary&#x27;s Cookbook [5]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167768",
+      "pinId": "mg-167768",
+      "panelId": "map-6-under",
+      "x": 0.63819581,
+      "y": 0.24637198999999999,
+      "title": "06.25 Marika&#x27;s Scarseal",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168201",
+      "pinId": "mg-168201",
+      "panelId": "map-6-under",
+      "x": 0.5262255100000001,
+      "y": 0.37907345,
+      "title": "06.26 Mottled Necklace +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167928",
+      "pinId": "mg-167928",
+      "panelId": "map-6-under",
+      "x": 0.60499925,
+      "y": 0.34916046,
+      "title": "06.27 Dragonkin Soldier",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167929",
+      "pinId": "mg-167929",
+      "panelId": "map-6-under",
+      "x": 0.5396685800000001,
+      "y": 0.38153191999999997,
+      "title": "06.28 Regal Ancestor Spirit",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168404",
+      "pinId": "mg-168404",
+      "panelId": "map-6-under",
+      "x": 0.58982121,
+      "y": 0.10452654,
+      "title": "06.29 Valiant Gargoyle Duo",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-ranni-key",
+      "pinId": "manual-ranni-key",
+      "panelId": "map-10-under",
+      "x": 0.91068344,
+      "y": 0.06735268,
+      "title": "10.01 Ranni: Ring and Moonlight Altar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167621",
+      "pinId": "mg-167621",
+      "panelId": "map-10-under",
+      "x": 0.67523058,
+      "y": 0.21818411000000001,
+      "title": "10.05 Map: Ainsel River",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168688",
+      "pinId": "mg-168688",
+      "panelId": "map-10-under",
+      "x": 0.6561753899999999,
+      "y": 0.21298037999999997,
+      "title": "10.06 Perfumer&#x27;s Cookbook [4]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167623",
+      "pinId": "mg-167623",
+      "panelId": "map-10-under",
+      "x": 0.61711685,
+      "y": 0.2598781,
+      "title": "10.07 Immunizing Horn Charm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179405",
+      "pinId": "mg-179405",
+      "panelId": "map-10-under",
+      "x": 0.65001009,
+      "y": 0.21109503,
+      "title": "10.08 Prisoner Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168689",
+      "pinId": "mg-168689",
+      "panelId": "map-10-under",
+      "x": 0.65566736,
+      "y": 0.20846620000000002,
+      "title": "10.09 Nomadic Warrior&#x27;s Cookbook [16]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168550",
+      "pinId": "mg-168550",
+      "panelId": "map-10-under",
+      "x": 0.63090429,
+      "y": 0.16141771,
+      "title": "10.10 Ghost-Glovewort Picker&#x27;s Bell Bearing [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167625",
+      "pinId": "mg-167625",
+      "panelId": "map-10-under",
+      "x": 0.55288843,
+      "y": 0.13953638,
+      "title": "10.11 Dragonkin Soldier of Nokstella",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169052",
+      "pinId": "mg-169052",
+      "panelId": "map-10-under",
+      "x": 0.9214050500000001,
+      "y": 0.04901599,
+      "title": "10.12 Miniature Ranni",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168548",
+      "pinId": "mg-168548",
+      "panelId": "map-10-under",
+      "x": 0.49885660000000004,
+      "y": 0.08493531000000001,
+      "title": "10.13 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168632",
+      "pinId": "mg-168632",
+      "panelId": "map-10-under",
+      "x": 0.4482971,
+      "y": 0.06857004,
+      "title": "10.14 Nox Swordstress Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168606",
+      "pinId": "mg-168606",
+      "panelId": "map-10-under",
+      "x": 0.43086820000000003,
+      "y": 0.06798832,
+      "title": "10.15 Moon of Nokstella",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167601",
+      "pinId": "mg-167601",
+      "panelId": "map-10-under",
+      "x": 0.45129534,
+      "y": 0.24197236,
+      "title": "10.17 Map: Lake of Rot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176421",
+      "pinId": "mg-176421",
+      "panelId": "map-10-under",
+      "x": 0.46528587,
+      "y": 0.18045473999999997,
+      "title": "10.18 Discarded Palace Key",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168545",
+      "pinId": "mg-168545",
+      "panelId": "map-10-under",
+      "x": 0.48808438000000004,
+      "y": 0.27807479,
+      "title": "10.19 Immunizing Horn Charm +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168515",
+      "pinId": "mg-168515",
+      "panelId": "map-10-under",
+      "x": 0.514812,
+      "y": 0.3372867,
+      "title": "10.20 Dragonkin Soldier",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168908",
+      "pinId": "mg-168908",
+      "panelId": "map-10-under",
+      "x": 0.36484435,
+      "y": 0.41142026000000004,
+      "title": "10.21 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168572",
+      "pinId": "mg-168572",
+      "panelId": "map-10-under",
+      "x": 0.28652386,
+      "y": 0.37286133,
+      "title": "10.22 Nomadic Warrior’s Cookbook [22]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168373",
+      "pinId": "mg-168373",
+      "panelId": "map-10-under",
+      "x": 0.56316959,
+      "y": 0.38288079,
+      "title": "10.23 Mushroom Crown",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-waves-darkness",
+      "pinId": "manual-waves-darkness",
+      "panelId": "map-10-under",
+      "x": 0.07859495,
+      "y": 0.95098401,
+      "title": "10.24 Ash of War: Waves of Darkness",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167488",
+      "pinId": "mg-167488",
+      "panelId": "map-10-under",
+      "x": 0.07859495,
+      "y": 0.95098401,
+      "title": "10.25 Astel, Naturalborn of the Void",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-fia",
+      "pinId": "manual-fia",
+      "panelId": "map-11-under",
+      "x": 0.6720019,
+      "y": 0.17599044,
+      "title": "11.01 Fia: Cursemark and Fortissax",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168444",
+      "pinId": "mg-168444",
+      "panelId": "map-11-under",
+      "x": 0.88553292,
+      "y": 0.7877080399999999,
+      "title": "11.02 Staff of the Avatar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168443",
+      "pinId": "mg-168443",
+      "panelId": "map-11-under",
+      "x": 0.8789217600000001,
+      "y": 0.8552524499999999,
+      "title": "11.03 Ash of War: Golden Land",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168283",
+      "pinId": "mg-168283",
+      "panelId": "map-11-under",
+      "x": 0.11446708,
+      "y": 0.33494119,
+      "title": "11.04 Crucible Tree Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168281",
+      "pinId": "mg-168281",
+      "panelId": "map-11-under",
+      "x": 0.15339413000000002,
+      "y": 0.35950253,
+      "title": "11.05 Crucible Knight Siluria",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168440",
+      "pinId": "mg-168440",
+      "panelId": "map-11-under",
+      "x": 0.61509161,
+      "y": 0.52761638,
+      "title": "11.06 Prince of Death&#x27;s Cyst",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167692",
+      "pinId": "mg-167692",
+      "panelId": "map-11-under",
+      "x": 0.50023443,
+      "y": 0.49487796,
+      "title": "11.07 Map: Deeproot Depths",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168993",
+      "pinId": "mg-168993",
+      "panelId": "map-11-under",
+      "x": 0.6868771300000001,
+      "y": 0.14474755,
+      "title": "11.08 Fia&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168994",
+      "pinId": "mg-168994",
+      "panelId": "map-11-under",
+      "x": 0.5993034,
+      "y": 0.17570383,
+      "title": "11.09 Twinned Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168424",
+      "pinId": "mg-168424",
+      "panelId": "map-11-under",
+      "x": 0.66613066,
+      "y": 0.22339583999999998,
+      "title": "11.10 Fia’s Champions",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168158",
+      "pinId": "mg-168158",
+      "panelId": "map-11-under",
+      "x": 0.63053414,
+      "y": 0.23243155999999998,
+      "title": "11.11 Lichdragon Fortissax",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170265",
+      "pinId": "mg-170265",
+      "panelId": "map-14-under",
+      "x": 0.6861471899999999,
+      "y": 0.7223695499999999,
+      "title": "14.01 War Surgeon Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170266",
+      "pinId": "mg-170266",
+      "panelId": "map-14-under",
+      "x": 0.66654783,
+      "y": 0.715925,
+      "title": "14.02 White Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168586",
+      "pinId": "mg-168586",
+      "panelId": "map-14-under",
+      "x": 0.7983521299999999,
+      "y": 0.6386468200000001,
+      "title": "14.03 Nomadic Warrior&#x27;s Cookbook [24]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168585",
+      "pinId": "mg-168585",
+      "panelId": "map-14-under",
+      "x": 0.68688603,
+      "y": 0.5739068199999999,
+      "title": "14.04 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167708",
+      "pinId": "mg-167708",
+      "panelId": "map-14-under",
+      "x": 0.41849676,
+      "y": 0.27763045000000003,
+      "title": "14.05 Map: Mohgwyn Palace",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170420",
+      "pinId": "mg-170420",
+      "panelId": "map-14-under",
+      "x": 0.42275556000000003,
+      "y": 0.5643159099999999,
+      "title": "14.07 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-174886",
+      "pinId": "mg-174886",
+      "panelId": "map-14-under",
+      "x": 0.4636925,
+      "y": 0.5875440900000001,
+      "title": "14.08 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169447",
+      "pinId": "mg-169447",
+      "panelId": "map-14-under",
+      "x": 0.48389921999999996,
+      "y": 0.67771045,
+      "title": "14.09 Haligdrake Talisman +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168412",
+      "pinId": "mg-168412",
+      "panelId": "map-14-under",
+      "x": 0.20164787,
+      "y": 0.45127045000000005,
+      "title": "14.10 Mohg, Lord of Blood",
+      "coordinateSpace": "panel-normalized"
+    }
+  ]
+}

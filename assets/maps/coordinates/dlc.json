@@ -1,0 +1,2517 @@
+{
+  "mapType": "dlc",
+  "coordinateSpace": "panel-normalized",
+  "coordinates": [
+    {
+      "id": "manual-moore",
+      "pinId": "manual-moore",
+      "panelId": "map-16-dlc",
+      "x": 0.18799607999999998,
+      "y": 0.47825972,
+      "title": "16.01 Moore / Forager Brood — preserve until seven recipes",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-384473",
+      "pinId": "mg-384473",
+      "panelId": "map-16-dlc",
+      "x": 0.58858202,
+      "y": 0.88270793,
+      "title": "16.02 Ascetic&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381290",
+      "pinId": "mg-381290",
+      "panelId": "map-16-dlc",
+      "x": 0.39859682,
+      "y": 0.92043464,
+      "title": "16.03 Greater Potentate&#x27;s Cookbook [5]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380721",
+      "pinId": "mg-380721",
+      "panelId": "map-16-dlc",
+      "x": 0.62984992,
+      "y": 0.7275882699999999,
+      "title": "16.04 Blade of Mercy",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380725",
+      "pinId": "mg-380725",
+      "panelId": "map-16-dlc",
+      "x": 0.62755105,
+      "y": 0.7518076499999999,
+      "title": "16.05 Greater Potentate&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380724",
+      "pinId": "mg-380724",
+      "panelId": "map-16-dlc",
+      "x": 0.62044889,
+      "y": 0.7648248599999999,
+      "title": "16.06 Hefty Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382148",
+      "pinId": "mg-382148",
+      "panelId": "map-16-dlc",
+      "x": 0.69466746,
+      "y": 0.6674394100000001,
+      "title": "16.07 Shadow Jar Scorched Ruins — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382172",
+      "pinId": "mg-382172",
+      "panelId": "map-16-dlc",
+      "x": 0.81103218,
+      "y": 0.8231761799999999,
+      "title": "16.08 Black Steel Greathammer",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380708",
+      "pinId": "mg-380708",
+      "panelId": "map-16-dlc",
+      "x": 0.5845074499999999,
+      "y": 0.59697824,
+      "title": "16.09 Deflecting Hardtear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380243",
+      "pinId": "mg-380243",
+      "panelId": "map-16-dlc",
+      "x": 0.62325236,
+      "y": 0.8228315,
+      "title": "16.10 Map: Gravesite Plain",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380451",
+      "pinId": "mg-380451",
+      "panelId": "map-16-dlc",
+      "x": 0.81153678,
+      "y": 0.8140076999999999,
+      "title": "16.11 Church of Consolation — Scadutree Fragment x2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380737",
+      "pinId": "mg-380737",
+      "panelId": "map-16-dlc",
+      "x": 0.46021804000000005,
+      "y": 0.47949426,
+      "title": "16.12 Three-Path Cross Site of Grace — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380780",
+      "pinId": "mg-380780",
+      "panelId": "map-16-dlc",
+      "x": 0.17227764,
+      "y": 0.48401516,
+      "title": "16.13 Main Gate Cross Site of Grace — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-384408",
+      "pinId": "mg-384408",
+      "panelId": "map-16-dlc",
+      "x": 0.17414683,
+      "y": 0.48969772,
+      "title": "16.14 Forager Brood Cookbook [7]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380580",
+      "pinId": "mg-380580",
+      "panelId": "map-16-dlc",
+      "x": 0.34914264,
+      "y": 0.70197077,
+      "title": "16.15 Solitude Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382160",
+      "pinId": "mg-382160",
+      "panelId": "map-16-dlc",
+      "x": 0.19879916,
+      "y": 0.84007904,
+      "title": "16.16 String-Seller&#x27;s Bell Bearing",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382149",
+      "pinId": "mg-382149",
+      "panelId": "map-16-dlc",
+      "x": 0.14345757,
+      "y": 0.80462154,
+      "title": "16.17 Shadow Jar Prospect Town — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381304",
+      "pinId": "mg-381304",
+      "panelId": "map-16-dlc",
+      "x": 0.22290943,
+      "y": 0.8613389100000001,
+      "title": "16.18 Bloodfiend&#x27;s Arm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381284",
+      "pinId": "mg-381284",
+      "panelId": "map-16-dlc",
+      "x": 0.34895566,
+      "y": 0.85714518,
+      "title": "16.19 Forager Brood Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381307",
+      "pinId": "mg-381307",
+      "panelId": "map-16-dlc",
+      "x": 0.19552824000000002,
+      "y": 0.8788226,
+      "title": "16.20 Outer God Heirloom",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380578",
+      "pinId": "mg-380578",
+      "panelId": "map-16-dlc",
+      "x": 0.35332927,
+      "y": 0.71081271,
+      "title": "16.21 Knight of the Solitary Gaol",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380895",
+      "pinId": "mg-380895",
+      "panelId": "map-16-dlc",
+      "x": 0.42868799,
+      "y": 0.13061863,
+      "title": "16.22 Greater Potentate&#x27;s Cookbook [10]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380901",
+      "pinId": "mg-380901",
+      "panelId": "map-16-dlc",
+      "x": 0.48324451,
+      "y": 0.35006402000000003,
+      "title": "16.23 Greater Potentate&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380851",
+      "pinId": "mg-380851",
+      "panelId": "map-16-dlc",
+      "x": 0.48791685,
+      "y": 0.13515734999999998,
+      "title": "16.24 Ailment Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380846",
+      "pinId": "mg-380846",
+      "panelId": "map-16-dlc",
+      "x": 0.35417037,
+      "y": 0.37125164,
+      "title": "16.25 Ash of War: Savage Lion&#x27;s Claw",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380993",
+      "pinId": "mg-380993",
+      "panelId": "map-16-dlc",
+      "x": 0.38076618,
+      "y": 0.07956536,
+      "title": "16.26 Mushroom-Seller&#x27;s Bell Bearing [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-431788",
+      "pinId": "mg-431788",
+      "panelId": "map-16-dlc",
+      "x": 0.13173878,
+      "y": 0.29301948,
+      "title": "16.27 Horned Warrior set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380834",
+      "pinId": "mg-380834",
+      "panelId": "map-16-dlc",
+      "x": 0.07869606,
+      "y": 0.39478102,
+      "title": "16.28 Immunizing Horn Charm +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-387424",
+      "pinId": "mg-387424",
+      "panelId": "map-16-dlc",
+      "x": 0.11837524999999999,
+      "y": 0.17874898000000003,
+      "title": "16.29 Enraged Divine Beast",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-387423",
+      "pinId": "mg-387423",
+      "panelId": "map-16-dlc",
+      "x": 0.11856223,
+      "y": 0.17232169,
+      "title": "16.30 Ash of War: Divine Beast Frost Stomp",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380800",
+      "pinId": "mg-380800",
+      "panelId": "map-16-dlc",
+      "x": 0.09830209,
+      "y": 0.16843636,
+      "title": "16.31 Divine Beast Head",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382124",
+      "pinId": "mg-382124",
+      "panelId": "map-16-dlc",
+      "x": 0.12138458,
+      "y": 0.22477309,
+      "title": "16.32 West Belurat Room — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382241",
+      "pinId": "mg-382241",
+      "panelId": "map-16-dlc",
+      "x": 0.13095371,
+      "y": 0.23484924,
+      "title": "16.33 Dried Bouquet Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380798",
+      "pinId": "mg-380798",
+      "panelId": "map-16-dlc",
+      "x": 0.10639487,
+      "y": 0.17450051,
+      "title": "16.34 Divine Beast Dancing Lion",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382528",
+      "pinId": "mg-382528",
+      "panelId": "map-16-dlc",
+      "x": 0.22378768000000002,
+      "y": 0.24425387,
+      "title": "16.35 Greatjar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-384563",
+      "pinId": "mg-384563",
+      "panelId": "map-16-dlc",
+      "x": 0.20952732000000002,
+      "y": 0.21694799,
+      "title": "16.36 Hefty Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380816",
+      "pinId": "mg-380816",
+      "panelId": "map-16-dlc",
+      "x": 0.19169668,
+      "y": 0.24703166,
+      "title": "16.37 Ash of War: Shriek of Sorrow",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380882",
+      "pinId": "mg-380882",
+      "panelId": "map-16-dlc",
+      "x": 0.20410705,
+      "y": 0.21731113000000002,
+      "title": "16.38 Greater Potentate&#x27;s Cookbook [11]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380885",
+      "pinId": "mg-380885",
+      "panelId": "map-16-dlc",
+      "x": 0.20808813,
+      "y": 0.21226382000000002,
+      "title": "16.39 Hefty Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380884",
+      "pinId": "mg-380884",
+      "panelId": "map-16-dlc",
+      "x": 0.20272389000000002,
+      "y": 0.21052102,
+      "title": "16.40 Hefty Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380892",
+      "pinId": "mg-380892",
+      "panelId": "map-16-dlc",
+      "x": 0.1909305,
+      "y": 0.16153741,
+      "title": "16.41 Gravebird Armor",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380858",
+      "pinId": "mg-380858",
+      "panelId": "map-16-dlc",
+      "x": 0.3052954,
+      "y": 0.19254689,
+      "title": "16.42 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380856",
+      "pinId": "mg-380856",
+      "panelId": "map-16-dlc",
+      "x": 0.30809918,
+      "y": 0.20616371,
+      "title": "16.43 Ghostflame Dragon",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380906",
+      "pinId": "mg-380906",
+      "panelId": "map-16-dlc",
+      "x": 0.63700811,
+      "y": 0.22214043,
+      "title": "16.44 Castle Front Site of Grace — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382159",
+      "pinId": "mg-382159",
+      "panelId": "map-16-dlc",
+      "x": 0.58925503,
+      "y": 0.22188645999999998,
+      "title": "16.45 Fire Knight&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381213",
+      "pinId": "mg-381213",
+      "panelId": "map-16-dlc",
+      "x": 0.75268157,
+      "y": 0.21687543,
+      "title": "16.46 Rellana&#x27;s Cameo",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381016",
+      "pinId": "mg-381016",
+      "panelId": "map-16-dlc",
+      "x": 0.90633311,
+      "y": 0.41838296999999997,
+      "title": "16.47 Pillar Path Cross Site of Grace — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382583",
+      "pinId": "mg-382583",
+      "panelId": "map-16-dlc",
+      "x": 0.9213039399999999,
+      "y": 0.48136436000000005,
+      "title": "16.48 Mad Craftsman&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381050",
+      "pinId": "mg-381050",
+      "panelId": "map-16-dlc",
+      "x": 0.83381532,
+      "y": 0.567512,
+      "title": "16.49 Gravebird Bracelets",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380949",
+      "pinId": "mg-380949",
+      "panelId": "map-16-dlc",
+      "x": 0.7961548500000001,
+      "y": 0.51667674,
+      "title": "16.50 Anvil Hammer",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380933",
+      "pinId": "mg-380933",
+      "panelId": "map-16-dlc",
+      "x": 0.7911085400000001,
+      "y": 0.52092521,
+      "title": "16.51 Greater Potentate&#x27;s Cookbook [13]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380948",
+      "pinId": "mg-380948",
+      "panelId": "map-16-dlc",
+      "x": 0.79981799,
+      "y": 0.51794756,
+      "title": "16.52 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382158",
+      "pinId": "mg-382158",
+      "panelId": "map-16-dlc",
+      "x": 0.69948933,
+      "y": 0.49610655000000004,
+      "title": "16.53 Greater Potentate&#x27;s Cookbook [12]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381049",
+      "pinId": "mg-381049",
+      "panelId": "map-16-dlc",
+      "x": 0.7899869599999999,
+      "y": 0.6129912399999999,
+      "title": "16.54 Ancient Dragon-Man",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381198",
+      "pinId": "mg-381198",
+      "panelId": "map-16-dlc",
+      "x": 0.73599108,
+      "y": 0.09283686,
+      "title": "16.55 Loyal Knight&#x27;s Cookbook",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381192",
+      "pinId": "mg-381192",
+      "panelId": "map-16-dlc",
+      "x": 0.7389629600000001,
+      "y": 0.10592695,
+      "title": "16.56 Castle Ensis — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381177",
+      "pinId": "mg-381177",
+      "panelId": "map-16-dlc",
+      "x": 0.70756354,
+      "y": 0.15411173,
+      "title": "16.57 Spelldrake Talisman +3",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380330",
+      "pinId": "mg-380330",
+      "panelId": "map-16-dlc",
+      "x": 0.8392730500000001,
+      "y": 0.20447533,
+      "title": "16.58 Forager Brood Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-rellana",
+      "pinId": "manual-armor-rellana",
+      "panelId": "map-16-dlc",
+      "x": 0.8340023,
+      "y": 0.12395550999999999,
+      "title": "16.59 Rellana&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380245",
+      "pinId": "mg-380245",
+      "panelId": "map-16-dlc",
+      "x": 0.82951663,
+      "y": 0.1211233,
+      "title": "16.60 Rellana, Twin Moon Knight",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-leda-charm",
+      "pinId": "manual-leda-charm",
+      "panelId": "map-17-dlc",
+      "x": 0.44680177,
+      "y": 0.60557434,
+      "title": "17.01 Miquella charm break — speak to followers",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380249",
+      "pinId": "mg-380249",
+      "panelId": "map-17-dlc",
+      "x": 0.44208534,
+      "y": 0.61133122,
+      "title": "17.02 Highroad Cross Site of Grace — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380256",
+      "pinId": "mg-380256",
+      "panelId": "map-17-dlc",
+      "x": 0.45439902,
+      "y": 0.46700248,
+      "title": "17.03 Map: Scadu Altus",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381553",
+      "pinId": "mg-381553",
+      "panelId": "map-17-dlc",
+      "x": 0.34217937,
+      "y": 0.59901253,
+      "title": "17.04 Common Soldier Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380450",
+      "pinId": "mg-380450",
+      "panelId": "map-17-dlc",
+      "x": 0.34372518,
+      "y": 0.6180144399999999,
+      "title": "17.05 Black Steel Greatshield",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381562",
+      "pinId": "mg-381562",
+      "panelId": "map-17-dlc",
+      "x": 0.34455962,
+      "y": 0.63034804,
+      "title": "17.06 Arrow&#x27;s Soaring Sting Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381523",
+      "pinId": "mg-381523",
+      "panelId": "map-17-dlc",
+      "x": 0.3225847,
+      "y": 0.59346866,
+      "title": "17.07 Greater Potentate&#x27;s Cookbook [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381979",
+      "pinId": "mg-381979",
+      "panelId": "map-17-dlc",
+      "x": 0.29779921000000004,
+      "y": 0.55321705,
+      "title": "17.08 Iron Rivet Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381977",
+      "pinId": "mg-381977",
+      "panelId": "map-17-dlc",
+      "x": 0.29598994,
+      "y": 0.5524118699999999,
+      "title": "17.09 Red Bear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381247",
+      "pinId": "mg-381247",
+      "panelId": "map-17-dlc",
+      "x": 0.6296976,
+      "y": 0.59992402,
+      "title": "17.10 O Mother",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380352",
+      "pinId": "mg-380352",
+      "panelId": "map-17-dlc",
+      "x": 0.53398121,
+      "y": 0.6093566100000001,
+      "title": "17.11 Moorth Ruins Cross — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381931",
+      "pinId": "mg-381931",
+      "panelId": "map-17-dlc",
+      "x": 0.53303257,
+      "y": 0.62431797,
+      "title": "17.12 Dane&#x27;s Hat",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380323",
+      "pinId": "mg-380323",
+      "panelId": "map-17-dlc",
+      "x": 0.50439143,
+      "y": 0.60823245,
+      "title": "17.13 Southern Messmer Camp — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380324",
+      "pinId": "mg-380324",
+      "panelId": "map-17-dlc",
+      "x": 0.5038293199999999,
+      "y": 0.61702713,
+      "title": "17.14 Fire Knight&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381364",
+      "pinId": "mg-381364",
+      "panelId": "map-17-dlc",
+      "x": 0.56767249,
+      "y": 0.5095476800000001,
+      "title": "17.15 Cave — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380347",
+      "pinId": "mg-380347",
+      "panelId": "map-17-dlc",
+      "x": 0.54703259,
+      "y": 0.7822405299999999,
+      "title": "17.16 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380345",
+      "pinId": "mg-380345",
+      "panelId": "map-17-dlc",
+      "x": 0.55061606,
+      "y": 0.77899025,
+      "title": "17.17 Ghostflame Dragon",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381864",
+      "pinId": "mg-381864",
+      "panelId": "map-17-dlc",
+      "x": 0.58404389,
+      "y": 0.93343409,
+      "title": "17.18 Flamedrake Talisman +3",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381874",
+      "pinId": "mg-381874",
+      "panelId": "map-17-dlc",
+      "x": 0.5696135600000001,
+      "y": 0.9295304,
+      "title": "17.19 Battlefield Priest&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382131",
+      "pinId": "mg-382131",
+      "panelId": "map-17-dlc",
+      "x": 0.64317936,
+      "y": 0.89629643,
+      "title": "17.20 Scaduview Cross — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382227",
+      "pinId": "mg-382227",
+      "panelId": "map-17-dlc",
+      "x": 0.47612794999999997,
+      "y": 0.76528939,
+      "title": "17.21 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380343",
+      "pinId": "mg-380343",
+      "panelId": "map-17-dlc",
+      "x": 0.48190706,
+      "y": 0.7548697,
+      "title": "17.22 Smithing Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382774",
+      "pinId": "mg-382774",
+      "panelId": "map-17-dlc",
+      "x": 0.61357213,
+      "y": 0.7187648799999999,
+      "title": "17.23 Hefty Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382150",
+      "pinId": "mg-382150",
+      "panelId": "map-17-dlc",
+      "x": 0.57982804,
+      "y": 0.6752627200000001,
+      "title": "17.24 Shadow Jar Moorth Ruins — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382228",
+      "pinId": "mg-382228",
+      "panelId": "map-17-dlc",
+      "x": 0.5708694400000001,
+      "y": 0.6645544,
+      "title": "17.25 Shattered Stone Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381242",
+      "pinId": "mg-381242",
+      "panelId": "map-17-dlc",
+      "x": 0.63834874,
+      "y": 0.8831427399999999,
+      "title": "17.26 Hefty Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381236",
+      "pinId": "mg-381236",
+      "panelId": "map-17-dlc",
+      "x": 0.63811162,
+      "y": 0.87923905,
+      "title": "17.27 Stalwart Horn Charm +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382212",
+      "pinId": "mg-382212",
+      "panelId": "map-17-dlc",
+      "x": 0.63826975,
+      "y": 0.88700064,
+      "title": "17.28 Night Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382016",
+      "pinId": "mg-382016",
+      "panelId": "map-17-dlc",
+      "x": 0.7302358800000001,
+      "y": 0.66021031,
+      "title": "17.29 Rakshasa Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382014",
+      "pinId": "mg-382014",
+      "panelId": "map-17-dlc",
+      "x": 0.7280576999999999,
+      "y": 0.6522966800000001,
+      "title": "17.30 Rakshasa",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382647",
+      "pinId": "mg-382647",
+      "panelId": "map-17-dlc",
+      "x": 0.7775847400000001,
+      "y": 0.27247292,
+      "title": "17.31 Spellmachinist&#x27;s Bell Bearing",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381260",
+      "pinId": "mg-381260",
+      "panelId": "map-17-dlc",
+      "x": 0.77812052,
+      "y": 0.26846298999999996,
+      "title": "17.32 Rabbath&#x27;s Cannon",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382539",
+      "pinId": "mg-382539",
+      "panelId": "map-17-dlc",
+      "x": 0.7353915000000001,
+      "y": 0.20579171,
+      "title": "17.33 Golden Braid",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382248",
+      "pinId": "mg-382248",
+      "panelId": "map-17-dlc",
+      "x": 0.96301888,
+      "y": 0.37884392,
+      "title": "17.34 Cerulean Seed Talisman +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380276",
+      "pinId": "mg-380276",
+      "panelId": "map-17-dlc",
+      "x": 0.45806148999999996,
+      "y": 0.31573224,
+      "title": "17.35 Battlefield Priest&#x27;s Cookbook [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381903",
+      "pinId": "mg-381903",
+      "panelId": "map-17-dlc",
+      "x": 0.37325342,
+      "y": 0.23194786,
+      "title": "17.36 Pearl Shield Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380272",
+      "pinId": "mg-380272",
+      "panelId": "map-17-dlc",
+      "x": 0.46390214,
+      "y": 0.34260197,
+      "title": "17.37 Crimsonburst Dried Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380273",
+      "pinId": "mg-380273",
+      "panelId": "map-17-dlc",
+      "x": 0.4539159,
+      "y": 0.41952075,
+      "title": "17.38 Northern Messmer Camp — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382537",
+      "pinId": "mg-382537",
+      "panelId": "map-17-dlc",
+      "x": 0.20724709,
+      "y": 0.45529167000000004,
+      "title": "17.39 Two-Handed Sword Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-383056",
+      "pinId": "mg-383056",
+      "panelId": "map-17-dlc",
+      "x": 0.21812915,
+      "y": 0.46710898,
+      "title": "17.40 Horned Warrior Gauntlets",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382137",
+      "pinId": "mg-382137",
+      "panelId": "map-17-dlc",
+      "x": 0.21546799,
+      "y": 0.51264646,
+      "title": "17.41 Base Rauh — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380459",
+      "pinId": "mg-380459",
+      "panelId": "map-17-dlc",
+      "x": 0.25454328,
+      "y": 0.45112969999999997,
+      "title": "17.42 Map: Rauh Ruins",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380992",
+      "pinId": "mg-380992",
+      "panelId": "map-17-dlc",
+      "x": 0.24387201,
+      "y": 0.5497992899999999,
+      "title": "17.43 Two-Headed Turtle Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381813",
+      "pinId": "mg-381813",
+      "panelId": "map-17-dlc",
+      "x": 0.44237513,
+      "y": 0.08781588,
+      "title": "17.44 Smithscript Greathammer",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382729",
+      "pinId": "mg-382729",
+      "panelId": "map-17-dlc",
+      "x": 0.43895851999999996,
+      "y": 0.06656590999999999,
+      "title": "17.45 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382530",
+      "pinId": "mg-382530",
+      "panelId": "map-17-dlc",
+      "x": 0.15932738999999999,
+      "y": 0.29218868,
+      "title": "17.46 Gravebird&#x27;s Blackquill Armor",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382225",
+      "pinId": "mg-382225",
+      "panelId": "map-17-dlc",
+      "x": 0.22474271,
+      "y": 0.27396159999999997,
+      "title": "17.47 Antiquity Scholar&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382531",
+      "pinId": "mg-382531",
+      "panelId": "map-17-dlc",
+      "x": 0.06290828999999999,
+      "y": 0.10206338000000001,
+      "title": "17.48 Gloried Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381986",
+      "pinId": "mg-381986",
+      "panelId": "map-17-dlc",
+      "x": 0.05508279,
+      "y": 0.30304904,
+      "title": "17.49 Cerulean Amber Medallion +3",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382680",
+      "pinId": "mg-382680",
+      "panelId": "map-17-dlc",
+      "x": 0.05233376,
+      "y": 0.29531781,
+      "title": "17.50 Ancient Dragon Knight&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382534",
+      "pinId": "mg-382534",
+      "panelId": "map-17-dlc",
+      "x": 0.05239515,
+      "y": 0.29215831999999997,
+      "title": "17.51 Imp Head (Lion)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382580",
+      "pinId": "mg-382580",
+      "panelId": "map-17-dlc",
+      "x": 0.09704763,
+      "y": 0.28081175999999997,
+      "title": "17.52 Greater Potentate&#x27;s Cookbook [9]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382207",
+      "pinId": "mg-382207",
+      "panelId": "map-17-dlc",
+      "x": 0.03698112,
+      "y": 0.21789766,
+      "title": "17.53 Greater Potentate&#x27;s Cookbook [8]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381984",
+      "pinId": "mg-381984",
+      "panelId": "map-17-dlc",
+      "x": 0.05228983,
+      "y": 0.29970743,
+      "title": "17.54 Death Knight",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381980",
+      "pinId": "mg-381980",
+      "panelId": "map-17-dlc",
+      "x": 0.04806525,
+      "y": 0.11321237999999999,
+      "title": "17.55 Rugalea the Great Red Bear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381357",
+      "pinId": "mg-381357",
+      "panelId": "map-17-dlc",
+      "x": 0.31829858,
+      "y": 0.41110602,
+      "title": "17.56 Ancient Dragon Knight&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381927",
+      "pinId": "mg-381927",
+      "panelId": "map-17-dlc",
+      "x": 0.32079289000000005,
+      "y": 0.41652848,
+      "title": "17.57 Crimson Amber Medallion +3",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382154",
+      "pinId": "mg-382154",
+      "panelId": "map-17-dlc",
+      "x": 0.32068756,
+      "y": 0.4064733,
+      "title": "17.58 Ash of War: Blinkbolt",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380265",
+      "pinId": "mg-380265",
+      "panelId": "map-17-dlc",
+      "x": 0.35348302,
+      "y": 0.40525807,
+      "title": "17.59 Church of the Crusade — Scadutree Fragment x2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380263",
+      "pinId": "mg-380263",
+      "panelId": "map-17-dlc",
+      "x": 0.3574968,
+      "y": 0.41263996,
+      "title": "17.60 Crusade Insignia",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-384099",
+      "pinId": "mg-384099",
+      "panelId": "map-17-dlc",
+      "x": 0.37184814000000005,
+      "y": 0.37576032,
+      "title": "17.61 Verdigris Greatshield",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-543815",
+      "pinId": "mg-543815",
+      "panelId": "map-17-dlc",
+      "x": 0.37168128,
+      "y": 0.37061131,
+      "title": "17.62 Verdigris Armor Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382727",
+      "pinId": "mg-382727",
+      "panelId": "map-17-dlc",
+      "x": 0.37104017,
+      "y": 0.36120901000000005,
+      "title": "17.63 Forager Brood Cookbook [4]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381925",
+      "pinId": "mg-381925",
+      "panelId": "map-17-dlc",
+      "x": 0.31829858,
+      "y": 0.41607289999999997,
+      "title": "17.64 Death Knight",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-thiollier",
+      "pinId": "manual-thiollier",
+      "panelId": "map-18-dlc",
+      "x": 0.33303773999999997,
+      "y": 0.9168182899999999,
+      "title": "18.01 Thiollier and St Trina",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382320",
+      "pinId": "mg-382320",
+      "panelId": "map-18-dlc",
+      "x": 0.16043883,
+      "y": 0.5102978,
+      "title": "18.02 Greater Potentate&#x27;s Cookbook [14]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382238",
+      "pinId": "mg-382238",
+      "panelId": "map-18-dlc",
+      "x": 0.22870135000000003,
+      "y": 0.61597609,
+      "title": "18.03 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381936",
+      "pinId": "mg-381936",
+      "panelId": "map-18-dlc",
+      "x": 0.30532019,
+      "y": 0.57469631,
+      "title": "18.04 Tibia&#x27;s Cookbook",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382236",
+      "pinId": "mg-382236",
+      "panelId": "map-18-dlc",
+      "x": 0.23257734,
+      "y": 0.6129749,
+      "title": "18.05 Ghostflame Dragon",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381947",
+      "pinId": "mg-381947",
+      "panelId": "map-18-dlc",
+      "x": 0.04039681,
+      "y": 0.46223295,
+      "title": "18.06 Glovewort Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382192",
+      "pinId": "mg-382192",
+      "panelId": "map-18-dlc",
+      "x": 0.08807974,
+      "y": 0.58137471,
+      "title": "18.07 Grave Keeper&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381945",
+      "pinId": "mg-381945",
+      "panelId": "map-18-dlc",
+      "x": 0.13084089000000002,
+      "y": 0.49976439999999994,
+      "title": "18.08 Charo&#x27;s Hidden Grave Hippopotamus — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381924",
+      "pinId": "mg-381924",
+      "panelId": "map-18-dlc",
+      "x": 0.06372984,
+      "y": 0.6403880100000001,
+      "title": "18.09 Dancing Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381922",
+      "pinId": "mg-381922",
+      "panelId": "map-18-dlc",
+      "x": 0.059422090000000004,
+      "y": 0.63825288,
+      "title": "18.10 Dancer of Ranah",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382126",
+      "pinId": "mg-382126",
+      "panelId": "map-18-dlc",
+      "x": 0.28870321,
+      "y": 0.76452303,
+      "title": "18.11 Cerulean Coast Cross — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380457",
+      "pinId": "mg-380457",
+      "panelId": "map-18-dlc",
+      "x": 0.24556782,
+      "y": 0.7294947500000001,
+      "title": "18.12 Map: Southern Shore",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382187",
+      "pinId": "mg-382187",
+      "panelId": "map-18-dlc",
+      "x": 0.27823591000000003,
+      "y": 0.6931498,
+      "title": "18.13 St. Trina Disciple&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381918",
+      "pinId": "mg-381918",
+      "panelId": "map-18-dlc",
+      "x": 0.26820038,
+      "y": 0.3801005,
+      "title": "18.14 Viridian Hidden Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381939",
+      "pinId": "mg-381939",
+      "panelId": "map-18-dlc",
+      "x": 0.19894991,
+      "y": 0.44077461,
+      "title": "18.15 Death Rite Bird",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382199",
+      "pinId": "mg-382199",
+      "panelId": "map-18-dlc",
+      "x": 0.41019385999999997,
+      "y": 0.47816363,
+      "title": "18.16 Igon&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382200",
+      "pinId": "mg-382200",
+      "panelId": "map-18-dlc",
+      "x": 0.35086372,
+      "y": 0.55463783,
+      "title": "18.17 Finger-Weaver&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382203",
+      "pinId": "mg-382203",
+      "panelId": "map-18-dlc",
+      "x": 0.33129162,
+      "y": 0.59167085,
+      "title": "18.18 Grave Keeper&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381034",
+      "pinId": "mg-381034",
+      "panelId": "map-18-dlc",
+      "x": 0.23093675000000002,
+      "y": 0.19499381,
+      "title": "18.19 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382578",
+      "pinId": "mg-382578",
+      "panelId": "map-18-dlc",
+      "x": 0.21533663,
+      "y": 0.23200334,
+      "title": "18.20 Mushroom-Seller&#x27;s Bell Bearing [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382210",
+      "pinId": "mg-382210",
+      "panelId": "map-18-dlc",
+      "x": 0.21571087,
+      "y": 0.15512553,
+      "title": "18.21 Herbalist&#x27;s Bell Bearing",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381039",
+      "pinId": "mg-381039",
+      "panelId": "map-18-dlc",
+      "x": 0.23267332,
+      "y": 0.20882492,
+      "title": "18.22 Ancient Dragon-Man",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382588",
+      "pinId": "mg-382588",
+      "panelId": "map-18-dlc",
+      "x": 0.3044759,
+      "y": 0.28401842,
+      "title": "18.23 Forager Brood Cookbook [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381051",
+      "pinId": "mg-381051",
+      "panelId": "map-18-dlc",
+      "x": 0.2738897,
+      "y": 0.22262047,
+      "title": "18.24 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382234",
+      "pinId": "mg-382234",
+      "panelId": "map-18-dlc",
+      "x": 0.43056225,
+      "y": 0.05198493,
+      "title": "18.25 Talisman of the Dread",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382527",
+      "pinId": "mg-382527",
+      "panelId": "map-18-dlc",
+      "x": 0.68804067,
+      "y": 0.39221174,
+      "title": "18.26 Igon&#x27;s Armor Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382545",
+      "pinId": "mg-382545",
+      "panelId": "map-18-dlc",
+      "x": 0.51983596,
+      "y": 0.35808468,
+      "title": "18.27 Crimson Seed Talisman +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382196",
+      "pinId": "mg-382196",
+      "panelId": "map-18-dlc",
+      "x": 0.9300915500000001,
+      "y": 0.31311584,
+      "title": "18.28 Igon&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382895",
+      "pinId": "mg-382895",
+      "panelId": "map-18-dlc",
+      "x": 0.86282699,
+      "y": 0.3873838,
+      "title": "18.29 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-384084",
+      "pinId": "mg-384084",
+      "panelId": "map-18-dlc",
+      "x": 0.8545183299999999,
+      "y": 0.39923407,
+      "title": "18.30 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381969",
+      "pinId": "mg-381969",
+      "panelId": "map-18-dlc",
+      "x": 0.85102611,
+      "y": 0.47209033,
+      "title": "18.31 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381970",
+      "pinId": "mg-381970",
+      "panelId": "map-18-dlc",
+      "x": 0.85130436,
+      "y": 0.47989556,
+      "title": "18.32 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382129",
+      "pinId": "mg-382129",
+      "panelId": "map-18-dlc",
+      "x": 0.81500961,
+      "y": 0.50329917,
+      "title": "18.33 Jagged Peak — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381968",
+      "pinId": "mg-381968",
+      "panelId": "map-18-dlc",
+      "x": 0.8452695699999999,
+      "y": 0.47787896,
+      "title": "18.34 Ancient Dragon Senessax",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381971",
+      "pinId": "mg-381971",
+      "panelId": "map-18-dlc",
+      "x": 0.9596031899999999,
+      "y": 0.47650302000000005,
+      "title": "18.35 Bayle the Dread",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382707",
+      "pinId": "mg-382707",
+      "panelId": "map-18-dlc",
+      "x": 0.09743403,
+      "y": 0.34364867,
+      "title": "18.36 Hefty Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382535",
+      "pinId": "mg-382535",
+      "panelId": "map-18-dlc",
+      "x": 0.10005336,
+      "y": 0.35316191,
+      "title": "18.37 Clarifying Horn Charm +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381295",
+      "pinId": "mg-381295",
+      "panelId": "map-18-dlc",
+      "x": 0.06855564,
+      "y": 0.36771665,
+      "title": "18.38 Oathseeker Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382128",
+      "pinId": "mg-382128",
+      "panelId": "map-18-dlc",
+      "x": 0.12384674999999999,
+      "y": 0.39440612999999997,
+      "title": "18.39 Cerulean Coast Cave — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381294",
+      "pinId": "mg-381294",
+      "panelId": "map-18-dlc",
+      "x": 0.062482550000000005,
+      "y": 0.3881904,
+      "title": "18.40 Blessed Blue Dew Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382178",
+      "pinId": "mg-382178",
+      "panelId": "map-18-dlc",
+      "x": 0.21462662000000002,
+      "y": 0.92871577,
+      "title": "18.41 St. Trina Disciple&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382323",
+      "pinId": "mg-382323",
+      "panelId": "map-18-dlc",
+      "x": 0.1579924,
+      "y": 0.79200725,
+      "title": "18.42 Hefty Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382130",
+      "pinId": "mg-382130",
+      "panelId": "map-18-dlc",
+      "x": 0.2757318,
+      "y": 0.94801507,
+      "title": "18.43 Fissure Cross — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381964",
+      "pinId": "mg-381964",
+      "panelId": "map-18-dlc",
+      "x": 0.31689081,
+      "y": 0.91436273,
+      "title": "18.44 St. Trina&#x27;s Smile",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382316",
+      "pinId": "mg-382316",
+      "panelId": "map-18-dlc",
+      "x": 0.31324492,
+      "y": 0.90087576,
+      "title": "18.45 St. Trina Disciple&#x27;s Cookbook [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-384083",
+      "pinId": "mg-384083",
+      "panelId": "map-18-dlc",
+      "x": 0.30886041,
+      "y": 0.8920387399999999,
+      "title": "18.46 St. Trina&#x27;s Blossom",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381961",
+      "pinId": "mg-381961",
+      "panelId": "map-18-dlc",
+      "x": 0.33603114,
+      "y": 0.9254062000000001,
+      "title": "18.47 Putrescent Knight",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-ansbach-scroll",
+      "pinId": "manual-ansbach-scroll",
+      "panelId": "map-19-dlc",
+      "x": 0.28256015,
+      "y": 0.42353611,
+      "title": "19.01 Storehouse: scroll &amp; Freyja letter",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-ymir",
+      "pinId": "manual-ymir",
+      "panelId": "map-19-dlc",
+      "x": 0.6236360599999999,
+      "y": 0.83600521,
+      "title": "19.02 Ymir: both finger ruins",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381323",
+      "pinId": "mg-381323",
+      "panelId": "map-19-dlc",
+      "x": 0.19435603,
+      "y": 0.50966141,
+      "title": "19.03 Golden Hippopotamus",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381325",
+      "pinId": "mg-381325",
+      "panelId": "map-19-dlc",
+      "x": 0.19267607,
+      "y": 0.50089856,
+      "title": "19.04 Main Gate Plaza Site of Grace — Scadutree Fragment x2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382222",
+      "pinId": "mg-382222",
+      "panelId": "map-19-dlc",
+      "x": 0.17755671,
+      "y": 0.47585475000000005,
+      "title": "19.05 Talisman of Lord&#x27;s Bestowal",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381335",
+      "pinId": "mg-381335",
+      "panelId": "map-19-dlc",
+      "x": 0.17820716,
+      "y": 0.45808644,
+      "title": "19.06 Black Knight Armor",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-387458",
+      "pinId": "mg-387458",
+      "panelId": "map-19-dlc",
+      "x": 0.25893298000000003,
+      "y": 0.49171540999999996,
+      "title": "19.07 Hornsent&#x27;s Armor",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-386477",
+      "pinId": "mg-386477",
+      "panelId": "map-19-dlc",
+      "x": 0.07605769999999999,
+      "y": 0.9291467,
+      "title": "19.08 Retaliatory Crossed-Tree Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381721",
+      "pinId": "mg-381721",
+      "panelId": "map-19-dlc",
+      "x": 0.30270105999999997,
+      "y": 0.42528231,
+      "title": "19.09 Secret Rite Scroll",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381715",
+      "pinId": "mg-381715",
+      "panelId": "map-19-dlc",
+      "x": 0.27251688,
+      "y": 0.41097382000000005,
+      "title": "19.10 Storehouse, Fourth Floor Site of Grace — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381734",
+      "pinId": "mg-381734",
+      "panelId": "map-19-dlc",
+      "x": 0.28629945,
+      "y": 0.38356974,
+      "title": "19.11 Pearldrake Talisman +3",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381736",
+      "pinId": "mg-381736",
+      "panelId": "map-19-dlc",
+      "x": 0.2509311,
+      "y": 0.3709913,
+      "title": "19.12 Winged Serpent Helm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-543816",
+      "pinId": "mg-543816",
+      "panelId": "map-19-dlc",
+      "x": 0.29625236,
+      "y": 0.37251095999999995,
+      "title": "19.13 Fire Knight Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-386478",
+      "pinId": "mg-386478",
+      "panelId": "map-19-dlc",
+      "x": 0.08597472,
+      "y": 0.92872639,
+      "title": "19.14 Lacerating Crossed-Tree",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381348",
+      "pinId": "mg-381348",
+      "panelId": "map-19-dlc",
+      "x": 0.22096345,
+      "y": 0.39233260000000003,
+      "title": "19.15 Battlefield Priest&#x27;s Cookbook [4]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381353",
+      "pinId": "mg-381353",
+      "panelId": "map-19-dlc",
+      "x": 0.22519043,
+      "y": 0.41228347,
+      "title": "19.16 Hefty Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-messmer",
+      "pinId": "manual-armor-messmer",
+      "panelId": "map-19-dlc",
+      "x": 0.21684508000000002,
+      "y": 0.3572809,
+      "title": "19.17 Messmer&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381743",
+      "pinId": "mg-381743",
+      "panelId": "map-19-dlc",
+      "x": 0.21079362,
+      "y": 0.3540959,
+      "title": "19.18 Messmer&#x27;s Kindling",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381739",
+      "pinId": "mg-381739",
+      "panelId": "map-19-dlc",
+      "x": 0.23787108,
+      "y": 0.36916413,
+      "title": "19.19 Storehouse, Seventh Floor — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381741",
+      "pinId": "mg-381741",
+      "panelId": "map-19-dlc",
+      "x": 0.20560953,
+      "y": 0.35265701,
+      "title": "19.20 Messmer the Impaler",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381262",
+      "pinId": "mg-381262",
+      "panelId": "map-19-dlc",
+      "x": 0.4538567,
+      "y": 0.48912841,
+      "title": "19.21 Forager Brood Cookbook [6]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381796",
+      "pinId": "mg-381796",
+      "panelId": "map-19-dlc",
+      "x": 0.32302255,
+      "y": 0.41632551,
+      "title": "19.22 Boltdrake Talisman +3",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381785",
+      "pinId": "mg-381785",
+      "panelId": "map-19-dlc",
+      "x": 0.32457595,
+      "y": 0.45621110000000004,
+      "title": "19.23 Church District — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381779",
+      "pinId": "mg-381779",
+      "panelId": "map-19-dlc",
+      "x": 0.31760359,
+      "y": 0.47129548,
+      "title": "19.24 Death Mask Helm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-405571",
+      "pinId": "mg-405571",
+      "panelId": "map-19-dlc",
+      "x": 0.30989042,
+      "y": 0.37027993000000003,
+      "title": "19.25 Shadow Militiaman Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-431801",
+      "pinId": "mg-431801",
+      "panelId": "map-19-dlc",
+      "x": 0.3568737,
+      "y": 0.32216459000000003,
+      "title": "19.26 Gaius Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382538",
+      "pinId": "mg-382538",
+      "panelId": "map-19-dlc",
+      "x": 0.20138255000000002,
+      "y": 0.20756787,
+      "title": "19.27 Sharpshot Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382533",
+      "pinId": "mg-382533",
+      "panelId": "map-19-dlc",
+      "x": 0.20709083,
+      "y": 0.19628264,
+      "title": "19.28 Gaius&#x27;s Greaves",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381989",
+      "pinId": "mg-381989",
+      "panelId": "map-19-dlc",
+      "x": 0.34213372,
+      "y": 0.32298932,
+      "title": "19.29 Commander Gaius",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382141",
+      "pinId": "mg-382141",
+      "panelId": "map-19-dlc",
+      "x": 0.31747703,
+      "y": 0.0708533,
+      "title": "19.30 Scadutree Chalice — Scadutree Fragment x5",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382220",
+      "pinId": "mg-382220",
+      "panelId": "map-19-dlc",
+      "x": 0.36879559,
+      "y": 0.40887202,
+      "title": "19.31 Battlefield Priest&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382140",
+      "pinId": "mg-382140",
+      "panelId": "map-19-dlc",
+      "x": 0.3658692,
+      "y": 0.37380446,
+      "title": "19.32 Shadow Keep, Back Gate Site of Grace — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381991",
+      "pinId": "mg-381991",
+      "panelId": "map-19-dlc",
+      "x": 0.45871588,
+      "y": 0.22549772,
+      "title": "19.33 Scadutree Avatar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381995",
+      "pinId": "mg-381995",
+      "panelId": "map-19-dlc",
+      "x": 0.50546429,
+      "y": 0.37797573,
+      "title": "19.34 Tree Sentinel",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381997",
+      "pinId": "mg-381997",
+      "panelId": "map-19-dlc",
+      "x": 0.55967305,
+      "y": 0.34289173,
+      "title": "19.35 Tree Sentinel",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382000",
+      "pinId": "mg-382000",
+      "panelId": "map-19-dlc",
+      "x": 0.9239422999999999,
+      "y": 0.23490761,
+      "title": "19.36 Fallingstar Beast",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382007",
+      "pinId": "mg-382007",
+      "panelId": "map-19-dlc",
+      "x": 0.6272487999999999,
+      "y": 0.8496507099999999,
+      "title": "19.37 High Priest Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382549",
+      "pinId": "mg-382549",
+      "panelId": "map-19-dlc",
+      "x": 0.6273391500000001,
+      "y": 0.85278724,
+      "title": "19.38 Beloved Stardust",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381268",
+      "pinId": "mg-381268",
+      "panelId": "map-19-dlc",
+      "x": 0.69388508,
+      "y": 0.81147892,
+      "title": "19.39 Greater Potentate&#x27;s Cookbook [4]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381253",
+      "pinId": "mg-381253",
+      "panelId": "map-19-dlc",
+      "x": 0.78458207,
+      "y": 0.7851742,
+      "title": "19.40 Cerulean-Sapping Cracked Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382722",
+      "pinId": "mg-382722",
+      "panelId": "map-19-dlc",
+      "x": 0.60804727,
+      "y": 0.75974268,
+      "title": "19.41 Finger-Weaver&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382585",
+      "pinId": "mg-382585",
+      "panelId": "map-19-dlc",
+      "x": 0.73698485,
+      "y": 0.72045538,
+      "title": "19.42 Greasemonger&#x27;s Bell Bearing",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382002",
+      "pinId": "mg-382002",
+      "panelId": "map-19-dlc",
+      "x": 0.61823505,
+      "y": 0.7206977000000001,
+      "title": "19.43 Metyr, Mother of Fingers",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-387435",
+      "pinId": "mg-387435",
+      "panelId": "map-19-dlc",
+      "x": 0.47253435000000005,
+      "y": 0.22546541,
+      "title": "19.44 Shadow Sunflower Blossom",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-387440",
+      "pinId": "mg-387440",
+      "panelId": "map-19-dlc",
+      "x": 0.63006658,
+      "y": 0.72224995,
+      "title": "19.45 Gazing Finger",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382244",
+      "pinId": "mg-382244",
+      "panelId": "map-20-dlc",
+      "x": 0.16962928000000002,
+      "y": 0.06856679,
+      "title": "20.01 Forager Brood Cookbook [5]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382009",
+      "pinId": "mg-382009",
+      "panelId": "map-20-dlc",
+      "x": 0.26613035,
+      "y": 0.06569159,
+      "title": "20.02 Oil-Soaked Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382246",
+      "pinId": "mg-382246",
+      "panelId": "map-20-dlc",
+      "x": 0.11738345,
+      "y": 0.07992395000000001,
+      "title": "20.03 Gravebird Anklets",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382012",
+      "pinId": "mg-382012",
+      "panelId": "map-20-dlc",
+      "x": 0.33915281,
+      "y": 0.05727492,
+      "title": "20.04 Bloodsucking Cracked Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382132",
+      "pinId": "mg-382132",
+      "panelId": "map-20-dlc",
+      "x": 0.2978088,
+      "y": 0.20585936,
+      "title": "20.05 Recluses&#x27; River Upstream — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380321",
+      "pinId": "mg-380321",
+      "panelId": "map-20-dlc",
+      "x": 0.21865977,
+      "y": 0.19307766,
+      "title": "20.06 Pelt of Ralva",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380318",
+      "pinId": "mg-380318",
+      "panelId": "map-20-dlc",
+      "x": 0.14925224,
+      "y": 0.19503806999999998,
+      "title": "20.07 Highland Warrior Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380320",
+      "pinId": "mg-380320",
+      "panelId": "map-20-dlc",
+      "x": 0.21213393,
+      "y": 0.19335212,
+      "title": "20.08 Ralva the Great Red Bear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382630",
+      "pinId": "mg-382630",
+      "panelId": "map-20-dlc",
+      "x": 0.43483547,
+      "y": 0.39512778,
+      "title": "20.09 Moldmonger&#x27;s Bell Bearing",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381249",
+      "pinId": "mg-381249",
+      "panelId": "map-20-dlc",
+      "x": 0.35209041999999996,
+      "y": 0.3800851,
+      "title": "20.10 Hefty Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382529",
+      "pinId": "mg-382529",
+      "panelId": "map-20-dlc",
+      "x": 0.40169193999999997,
+      "y": 0.34300783,
+      "title": "20.11 Dryleaf Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382532",
+      "pinId": "mg-382532",
+      "panelId": "map-20-dlc",
+      "x": 0.54250465,
+      "y": 0.48968341000000004,
+      "title": "20.12 Death Knight Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382547",
+      "pinId": "mg-382547",
+      "panelId": "map-20-dlc",
+      "x": 0.54296129,
+      "y": 0.50128891,
+      "title": "20.13 Viridian Amber Medallion +3",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382018",
+      "pinId": "mg-382018",
+      "panelId": "map-20-dlc",
+      "x": 0.5086571200000001,
+      "y": 0.43721065000000003,
+      "title": "20.14 Recluses’ River — first river hippo — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382134",
+      "pinId": "mg-382134",
+      "panelId": "map-20-dlc",
+      "x": 0.6070033,
+      "y": 0.40922956,
+      "title": "20.15 Recluses’ River — second river hippo — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382021",
+      "pinId": "mg-382021",
+      "panelId": "map-20-dlc",
+      "x": 0.54299942,
+      "y": 0.49585215,
+      "title": "20.16 Jori, Elder Inquisitor",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382546",
+      "pinId": "mg-382546",
+      "panelId": "map-20-dlc",
+      "x": 0.63164224,
+      "y": 0.80054627,
+      "title": "20.17 Aged One&#x27;s Exultation",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382142",
+      "pinId": "mg-382142",
+      "panelId": "map-20-dlc",
+      "x": 0.919889,
+      "y": 0.8600501,
+      "title": "20.18 Abandoned Church — Scadutree Fragment x2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380458",
+      "pinId": "mg-380458",
+      "panelId": "map-20-dlc",
+      "x": 0.88628884,
+      "y": 0.84651054,
+      "title": "20.19 Map: Abyssal Woods",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382143",
+      "pinId": "mg-382143",
+      "panelId": "map-20-dlc",
+      "x": 0.40475507,
+      "y": 0.5947858699999999,
+      "title": "20.20 Northern Abyssal Woods — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382249",
+      "pinId": "mg-382249",
+      "panelId": "map-20-dlc",
+      "x": 0.53776721,
+      "y": 0.83397718,
+      "title": "20.21 Greater Potentate&#x27;s Cookbook [6]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382582",
+      "pinId": "mg-382582",
+      "panelId": "map-20-dlc",
+      "x": 0.080111,
+      "y": 0.5832979,
+      "title": "20.22 Greater Potentate&#x27;s Cookbook [7]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382587",
+      "pinId": "mg-382587",
+      "panelId": "map-20-dlc",
+      "x": 0.13492551,
+      "y": 0.92947303,
+      "title": "20.23 Mad Craftsman&#x27;s Cookbook [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382330",
+      "pinId": "mg-382330",
+      "panelId": "map-20-dlc",
+      "x": 0.26822317,
+      "y": 0.80049403,
+      "title": "20.24 Mad Craftsman&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382190",
+      "pinId": "mg-382190",
+      "panelId": "map-20-dlc",
+      "x": 0.13321338000000002,
+      "y": 0.94272508,
+      "title": "20.25 Midra, Lord of the Frenzied Flame",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-381331",
+      "pinId": "mg-381331",
+      "panelId": "map-21-dlc",
+      "x": 0.9267168800000001,
+      "y": 0.28324264,
+      "title": "21.01 Messmer Soldier Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382028",
+      "pinId": "mg-382028",
+      "panelId": "map-21-dlc",
+      "x": 0.6675974600000001,
+      "y": 0.29130277,
+      "title": "21.02 Salza&#x27;s Hood",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382544",
+      "pinId": "mg-382544",
+      "panelId": "map-21-dlc",
+      "x": 0.53438283,
+      "y": 0.41153617,
+      "title": "21.03 Verdigris Discus",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382341",
+      "pinId": "mg-382341",
+      "panelId": "map-21-dlc",
+      "x": 0.4769998,
+      "y": 0.13547827,
+      "title": "21.04 Antiquity Scholar&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-gravebird",
+      "pinId": "manual-armor-gravebird",
+      "panelId": "map-21-dlc",
+      "x": 0.48629385999999997,
+      "y": 0.49875414999999995,
+      "title": "21.05 Divine Bird Warrior armor",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382136",
+      "pinId": "mg-382136",
+      "panelId": "map-21-dlc",
+      "x": 0.42579572,
+      "y": 0.46064320000000003,
+      "title": "21.06 Rauh Ancient Ruins, East Site of Grace — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382032",
+      "pinId": "mg-382032",
+      "panelId": "map-21-dlc",
+      "x": 0.40546698,
+      "y": 0.42917901999999997,
+      "title": "21.07 Crucible Hammer-Helm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382031",
+      "pinId": "mg-382031",
+      "panelId": "map-21-dlc",
+      "x": 0.40506685,
+      "y": 0.40990191000000004,
+      "title": "21.08 Devonia&#x27;s Hammer",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382151",
+      "pinId": "mg-382151",
+      "panelId": "map-21-dlc",
+      "x": 0.44762089000000005,
+      "y": 0.35719425,
+      "title": "21.09 Rauh Ancient Ruins, East Ruins — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382206",
+      "pinId": "mg-382206",
+      "panelId": "map-21-dlc",
+      "x": 0.32474445,
+      "y": 0.47233114,
+      "title": "21.10 Ash of War: The Poison Flower Blooms Twice",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382034",
+      "pinId": "mg-382034",
+      "panelId": "map-21-dlc",
+      "x": 0.57030592,
+      "y": 0.54451012,
+      "title": "21.11 Rauh Ancient Ruins Hippopotamus — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382338",
+      "pinId": "mg-382338",
+      "panelId": "map-21-dlc",
+      "x": 0.35837027,
+      "y": 0.1213802,
+      "title": "21.12 Fine Crucible Feather Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382038",
+      "pinId": "mg-382038",
+      "panelId": "map-21-dlc",
+      "x": 0.45496561999999996,
+      "y": 0.69462829,
+      "title": "21.13 Divine Beast Dancing Lion",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382037",
+      "pinId": "mg-382037",
+      "panelId": "map-21-dlc",
+      "x": 0.25498714,
+      "y": 0.70177419,
+      "title": "21.14 Crimson-Sapping Cracked Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382540",
+      "pinId": "mg-382540",
+      "panelId": "map-21-dlc",
+      "x": 0.25481302,
+      "y": 0.56724949,
+      "title": "21.15 Mottled Necklace +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382152",
+      "pinId": "mg-382152",
+      "panelId": "map-21-dlc",
+      "x": 0.18959808,
+      "y": 0.8786198000000001,
+      "title": "21.16 Rauh Ancient Ruins, West Site of Grace — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-386870",
+      "pinId": "mg-386870",
+      "panelId": "map-21-dlc",
+      "x": 0.13437339,
+      "y": 0.7545648699999999,
+      "title": "21.17 Divine Bird Warrior Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382040",
+      "pinId": "mg-382040",
+      "panelId": "map-21-dlc",
+      "x": 0.07328312000000001,
+      "y": 0.80289603,
+      "title": "21.18 Romina, Saint of the Bud",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-burn-lock",
+      "pinId": "manual-burn-lock",
+      "panelId": "map-21-dlc",
+      "x": 0.08055837,
+      "y": 0.7188077199999999,
+      "title": "21.19 Sealing tree lockout audit",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382548",
+      "pinId": "mg-382548",
+      "panelId": "map-22-dlc",
+      "x": 0.23149104,
+      "y": 0.61302869,
+      "title": "22.01 Talisman of All Crucibles",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382726",
+      "pinId": "mg-382726",
+      "panelId": "map-22-dlc",
+      "x": 0.08627089,
+      "y": 0.72771381,
+      "title": "22.02 Gravebird Helm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382144",
+      "pinId": "mg-382144",
+      "panelId": "map-22-dlc",
+      "x": 0.08277226,
+      "y": 0.7367966300000001,
+      "title": "22.03 Enir-Ilim Spiral Rise Cross — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-543817",
+      "pinId": "mg-543817",
+      "panelId": "map-22-dlc",
+      "x": 0.07565399,
+      "y": 0.7168474100000001,
+      "title": "22.04 Divine Beast Helm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382145",
+      "pinId": "mg-382145",
+      "panelId": "map-22-dlc",
+      "x": 0.056444049999999996,
+      "y": 0.6820849,
+      "title": "22.05 Enir-Ilim Tower Altar — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-384568",
+      "pinId": "mg-384568",
+      "panelId": "map-22-dlc",
+      "x": 0.12221061999999999,
+      "y": 0.6756152299999999,
+      "title": "22.06 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382147",
+      "pinId": "mg-382147",
+      "panelId": "map-22-dlc",
+      "x": 0.07521169,
+      "y": 0.89610136,
+      "title": "22.07 Enir- Ilim Cleansing Chamber Anteroom — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-438085",
+      "pinId": "mg-438085",
+      "panelId": "map-22-dlc",
+      "x": 0.12099075,
+      "y": 0.90228261,
+      "title": "22.08 Freyja&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382146",
+      "pinId": "mg-382146",
+      "panelId": "map-22-dlc",
+      "x": 0.17544322999999998,
+      "y": 0.82048575,
+      "title": "22.09 Enir-Ilim Path to Belurat — Scadutree Fragment",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-438092",
+      "pinId": "mg-438092",
+      "panelId": "map-22-dlc",
+      "x": 0.16134079,
+      "y": 0.92102446,
+      "title": "22.10 Leda&#x27;s Armor",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-ansbach",
+      "pinId": "manual-armor-ansbach",
+      "panelId": "map-22-dlc",
+      "x": 0.14091120999999998,
+      "y": 0.78049727,
+      "title": "22.11 Ansbach&#x27;s Set — quest reward",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-thiollier",
+      "pinId": "manual-armor-thiollier",
+      "panelId": "map-22-dlc",
+      "x": 0.14091120999999998,
+      "y": 0.78049727,
+      "title": "22.12 Thiollier’s Set — quest reward",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-young-lion",
+      "pinId": "manual-armor-young-lion",
+      "panelId": "map-22-dlc",
+      "x": 0.14091120999999998,
+      "y": 0.78049727,
+      "title": "22.13 Young Lion&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-396566",
+      "pinId": "mg-396566",
+      "panelId": "map-22-dlc",
+      "x": 0.13873947,
+      "y": 0.72499263,
+      "title": "22.14 Circlet of Light",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-384098",
+      "pinId": "mg-384098",
+      "panelId": "map-22-dlc",
+      "x": 0.12171472,
+      "y": 0.89923707,
+      "title": "22.16 Needle Knight Leda and allies",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-end",
+      "pinId": "manual-end",
+      "panelId": "map-22-dlc",
+      "x": 0.15982606,
+      "y": 0.79655395,
+      "title": "22.18 Final inventory audit",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-382044",
+      "pinId": "mg-382044",
+      "panelId": "map-22-dlc",
+      "x": 0.1387932,
+      "y": 0.7325076300000001,
+      "title": "22.19 Promised Consort Radahn",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-384081",
+      "pinId": "mg-384081",
+      "panelId": "map-22-dlc",
+      "x": 0.1411257,
+      "y": 0.78577726,
+      "title": "22.20 Thiollier&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-386515",
+      "pinId": "mg-386515",
+      "panelId": "map-22-dlc",
+      "x": 0.9435559499999999,
+      "y": 0.07897554000000001,
+      "title": "22.21 Ansbach&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    }
+  ]
+}

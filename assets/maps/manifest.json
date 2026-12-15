@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-15",
+  "html": "superbonk-guide.html",
+  "maps": {
+    "base": {
+      "htmlVariable": "--map-base",
+      "usedAsset": "assets/maps/base.webp",
+      "dimensions": [
+        5825,
+        6052
+      ],
+      "sourceFullAsset": "assets/maps/base-full.png",
+      "sourceFullDimensions": [
+        6270,
+        10000
+      ],
+      "sourceUrl": "https://raw.githubusercontent.com/F3T1W/EldenTracker/develop/Assets/FullMap.png",
+      "surfaceCropInSource": [
+        225,
+        200,
+        6050,
+        6252
+      ],
+      "coordinates": "assets/maps/coordinates/base.json",
+      "calibration": "The HTML base coordinates were recalculated after extracting the surface crop. Coordinates are panel-normalized; do not apply the old 1886x1960 image transform again."
+    },
+    "under": {
+      "htmlVariable": "--map-under",
+      "usedAsset": "assets/maps/under.webp",
+      "dimensions": [
+        2000,
+        1961
+      ],
+      "sourceUrl": "https://raw.githubusercontent.com/dsameendra/tarnished-ledger/main/assets/map/underground.webp",
+      "coordinates": "assets/maps/coordinates/under.json",
+      "calibration": "Coordinates are the existing calibrated panel-normalized positions."
+    },
+    "dlc": {
+      "htmlVariable": "--map-dlc",
+      "usedAsset": "assets/maps/dlc.webp",
+      "dimensions": [
+        1883,
+        1960
+      ],
+      "sourceUrl": "https://raw.githubusercontent.com/dsameendra/tarnished-ledger/main/assets/map/dlc.webp",
+      "coordinates": "assets/maps/coordinates/dlc.json",
+      "calibration": "Coordinates are the existing calibrated panel-normalized positions."
+    }
+  },
+  "coordinateFormat": "Each x/y is 0..1 relative to its map-stage panel, with the panelId identifying the crop and layer.",
+  "counts": {
+    "base": 657,
+    "under": 70,
+    "dlc": 279
+  }
+}

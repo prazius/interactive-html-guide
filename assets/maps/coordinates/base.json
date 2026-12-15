@@ -1,0 +1,5919 @@
+{
+  "mapType": "base",
+  "coordinateSpace": "panel-normalized",
+  "coordinates": [
+    {
+      "id": "mg-165627",
+      "pinId": "mg-165627",
+      "panelId": "map-1-base",
+      "x": 0.5930495100000001,
+      "y": 0.88574912,
+      "title": "01.01 Large Club",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-alex-start",
+      "pinId": "manual-alex-start",
+      "panelId": "map-1-base",
+      "x": 0.48112632,
+      "y": 0.23980481999999997,
+      "title": "01.02 Alexander: start or decide early kill",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-blaidd",
+      "pinId": "manual-blaidd",
+      "panelId": "map-1-base",
+      "x": 0.67645326,
+      "y": 0.45440088,
+      "title": "01.03 Blaidd → Iji crest",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-patches",
+      "pinId": "manual-patches",
+      "panelId": "map-1-base",
+      "x": 0.5092021600000001,
+      "y": 0.47295385,
+      "title": "01.04 Patches — spare him",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166197",
+      "pinId": "mg-166197",
+      "panelId": "map-1-base",
+      "x": 0.34594398,
+      "y": 0.65248082,
+      "title": "01.05 Erdtree&#x27;s Favor",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164144",
+      "pinId": "mg-164144",
+      "panelId": "map-1-base",
+      "x": 0.36954560999999997,
+      "y": 0.66270308,
+      "title": "01.06 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168182",
+      "pinId": "mg-168182",
+      "panelId": "map-1-base",
+      "x": 0.24354014,
+      "y": 0.6850025599999999,
+      "title": "01.07 Armorer&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-bell",
+      "pinId": "manual-bell",
+      "panelId": "map-1-base",
+      "x": 0.31050383,
+      "y": 0.6046554,
+      "title": "01.08 Spirit Calling Bell",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-crafting-kit",
+      "pinId": "manual-crafting-kit",
+      "panelId": "map-1-base",
+      "x": 0.31050383,
+      "y": 0.6046554,
+      "title": "01.09 Crafting Kit",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167801",
+      "pinId": "mg-167801",
+      "panelId": "map-1-base",
+      "x": 0.28705482,
+      "y": 0.60174521,
+      "title": "01.10 Missionary&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167524",
+      "pinId": "mg-167524",
+      "panelId": "map-1-base",
+      "x": 0.28705482,
+      "y": 0.59654313,
+      "title": "01.11 Nomadic Warrior&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167523",
+      "pinId": "mg-167523",
+      "panelId": "map-1-base",
+      "x": 0.28705482,
+      "y": 0.59134106,
+      "title": "01.12 Nomadic Warrior&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-571562",
+      "pinId": "mg-571562",
+      "panelId": "map-1-base",
+      "x": 0.28161708999999996,
+      "y": 0.6069591599999999,
+      "title": "01.13 Cracked Pot x3",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170397",
+      "pinId": "mg-170397",
+      "panelId": "map-1-base",
+      "x": 0.27617937000000004,
+      "y": 0.59654313,
+      "title": "01.14 Chain Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164473",
+      "pinId": "mg-164473",
+      "panelId": "map-1-base",
+      "x": 0.29613011,
+      "y": 0.51889961,
+      "title": "01.15 Flamedrake Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165124",
+      "pinId": "mg-165124",
+      "panelId": "map-1-base",
+      "x": 0.16392658000000002,
+      "y": 0.5417817699999999,
+      "title": "01.16 Ash of War: Stamp (Sweep)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164444",
+      "pinId": "mg-164444",
+      "panelId": "map-1-base",
+      "x": 0.32780581,
+      "y": 0.62610623,
+      "title": "01.17 Tree Sentinel",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164484",
+      "pinId": "mg-164484",
+      "panelId": "map-1-base",
+      "x": 0.42857452,
+      "y": 0.59816778,
+      "title": "01.18 Flying Dragon Agheel",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-163988",
+      "pinId": "mg-163988",
+      "panelId": "map-1-base",
+      "x": 0.35313084000000006,
+      "y": 0.44944147,
+      "title": "01.19 Spectral Steed Whistle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164721",
+      "pinId": "mg-164721",
+      "panelId": "map-1-base",
+      "x": 0.32387635000000004,
+      "y": 0.45172101,
+      "title": "01.20 Arrow&#x27;s Reach Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-163927",
+      "pinId": "mg-163927",
+      "panelId": "map-1-base",
+      "x": 0.37082586,
+      "y": 0.4614465,
+      "title": "01.21 Map: Limgrave, West",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164085",
+      "pinId": "mg-164085",
+      "panelId": "map-1-base",
+      "x": 0.37767071,
+      "y": 0.48637741,
+      "title": "01.22 Ash of War: Storm Stomp",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164474",
+      "pinId": "mg-164474",
+      "panelId": "map-1-base",
+      "x": 0.28222527,
+      "y": 0.50893191,
+      "title": "01.23 Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164476",
+      "pinId": "mg-164476",
+      "panelId": "map-1-base",
+      "x": 0.28671235,
+      "y": 0.48921495,
+      "title": "01.24 Crucible Knight",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380835",
+      "pinId": "mg-380835",
+      "panelId": "map-1-base",
+      "x": 0.39942115,
+      "y": 0.48472854,
+      "title": "01.25 Godrick Soldier Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164532",
+      "pinId": "mg-164532",
+      "panelId": "map-1-base",
+      "x": 0.39887641,
+      "y": 0.46908577,
+      "title": "01.26 Brass Shield",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164479",
+      "pinId": "mg-164479",
+      "panelId": "map-1-base",
+      "x": 0.40876306,
+      "y": 0.51699573,
+      "title": "01.27 Roar Medallion",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164087",
+      "pinId": "mg-164087",
+      "panelId": "map-1-base",
+      "x": 0.38469253999999997,
+      "y": 0.48590487000000004,
+      "title": "01.28 Whetstone Knife",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164480",
+      "pinId": "mg-164480",
+      "panelId": "map-1-base",
+      "x": 0.39200628000000004,
+      "y": 0.50736804,
+      "title": "01.29 Smithing Stone [1] x9",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165602",
+      "pinId": "mg-165602",
+      "panelId": "map-1-base",
+      "x": 0.42854923,
+      "y": 0.74897985,
+      "title": "01.30 Ash of War: Gravitas",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165635",
+      "pinId": "mg-165635",
+      "panelId": "map-1-base",
+      "x": 0.39869897000000004,
+      "y": 0.70553207,
+      "title": "01.31 Haligdrake Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167013",
+      "pinId": "mg-167013",
+      "panelId": "map-1-base",
+      "x": 0.41611496000000003,
+      "y": 0.6868337699999999,
+      "title": "01.32 Incantation Scarab",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-939528",
+      "pinId": "mg-939528",
+      "panelId": "map-1-base",
+      "x": 0.58994428,
+      "y": 0.62910144,
+      "title": "01.33 Old Aristocrat Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169288",
+      "pinId": "mg-169288",
+      "panelId": "map-1-base",
+      "x": 0.69840688,
+      "y": 0.39105425,
+      "title": "01.34 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165111",
+      "pinId": "mg-165111",
+      "panelId": "map-1-base",
+      "x": 0.7537219199999999,
+      "y": 0.49131305,
+      "title": "01.35 Nomadic Warrior&#x27;s Cookbook [4]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164377",
+      "pinId": "mg-164377",
+      "panelId": "map-1-base",
+      "x": 0.76376072,
+      "y": 0.50765869,
+      "title": "01.36 Map: Limgrave, East",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164491",
+      "pinId": "mg-164491",
+      "panelId": "map-1-base",
+      "x": 0.726394,
+      "y": 0.5612926300000001,
+      "title": "01.37 Axe Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165109",
+      "pinId": "mg-165109",
+      "panelId": "map-1-base",
+      "x": 0.76471137,
+      "y": 0.54506763,
+      "title": "01.38 Ash of War: Ground Slam",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164378",
+      "pinId": "mg-164378",
+      "panelId": "map-1-base",
+      "x": 0.77334351,
+      "y": 0.53856813,
+      "title": "01.39 Greenspill Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164140",
+      "pinId": "mg-164140",
+      "panelId": "map-1-base",
+      "x": 0.8369987799999999,
+      "y": 0.33532267,
+      "title": "01.40 Sacred Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166003",
+      "pinId": "mg-166003",
+      "panelId": "map-1-base",
+      "x": 0.83761983,
+      "y": 0.3403913,
+      "title": "01.41 Crimson Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164723",
+      "pinId": "mg-164723",
+      "panelId": "map-1-base",
+      "x": 0.8445534000000001,
+      "y": 0.33688699,
+      "title": "01.42 Flask of Wondrous Physick",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165618",
+      "pinId": "mg-165618",
+      "panelId": "map-1-base",
+      "x": 0.83044584,
+      "y": 0.30231513,
+      "title": "01.43 Ash of War: Sacred Blade",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164181",
+      "pinId": "mg-164181",
+      "panelId": "map-1-base",
+      "x": 0.8431973,
+      "y": 0.65379014,
+      "title": "01.44 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164498",
+      "pinId": "mg-164498",
+      "panelId": "map-1-base",
+      "x": 0.87894131,
+      "y": 0.64495032,
+      "title": "01.45 Nomadic Warrior&#x27;s Cookbook [6]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164496",
+      "pinId": "mg-164496",
+      "panelId": "map-1-base",
+      "x": 0.8850763899999999,
+      "y": 0.6525169200000001,
+      "title": "01.46 Dectus Medallion (Left)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167519",
+      "pinId": "mg-167519",
+      "panelId": "map-1-base",
+      "x": 0.77968086,
+      "y": 0.57652272,
+      "title": "01.47 Armorer&#x27;s Cookbook [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167363",
+      "pinId": "mg-167363",
+      "panelId": "map-1-base",
+      "x": 0.77987118,
+      "y": 0.57132065,
+      "title": "01.48 Nomadic Warrior&#x27;s Cookbook [5]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165108",
+      "pinId": "mg-165108",
+      "panelId": "map-1-base",
+      "x": 0.79002399,
+      "y": 0.53887158,
+      "title": "01.49 Spiked Cracked Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164860",
+      "pinId": "mg-164860",
+      "panelId": "map-1-base",
+      "x": 0.74166776,
+      "y": 0.23329331,
+      "title": "01.50 Deathroot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165196",
+      "pinId": "mg-165196",
+      "panelId": "map-1-base",
+      "x": 0.71264132,
+      "y": 0.32841049,
+      "title": "01.51 Fevor&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164726",
+      "pinId": "mg-164726",
+      "panelId": "map-1-base",
+      "x": 0.7736984,
+      "y": 0.22341028000000002,
+      "title": "01.52 Green Turtle Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164503",
+      "pinId": "mg-164503",
+      "panelId": "map-1-base",
+      "x": 0.5023954700000001,
+      "y": 0.46717001,
+      "title": "01.53 Cloth Trousers",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167791",
+      "pinId": "mg-167791",
+      "panelId": "map-1-base",
+      "x": 0.51939313,
+      "y": 0.47762259,
+      "title": "01.54 Missionary&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164502",
+      "pinId": "mg-164502",
+      "panelId": "map-1-base",
+      "x": 0.50158457,
+      "y": 0.46222249,
+      "title": "01.55 Cloth Garb",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179313",
+      "pinId": "mg-179313",
+      "panelId": "map-1-base",
+      "x": 0.52303115,
+      "y": 0.46225859,
+      "title": "01.56 Leather Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164095",
+      "pinId": "mg-164095",
+      "panelId": "map-1-base",
+      "x": 0.49522148,
+      "y": 0.43149495000000004,
+      "title": "01.57 Armorer&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-217445",
+      "pinId": "mg-217445",
+      "panelId": "map-1-base",
+      "x": 0.49377666,
+      "y": 0.42806331,
+      "title": "01.58 Kaiden Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166053",
+      "pinId": "mg-166053",
+      "panelId": "map-1-base",
+      "x": 0.49446114,
+      "y": 0.54569829,
+      "title": "01.59 Ash of War: Determination",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164488",
+      "pinId": "mg-164488",
+      "panelId": "map-1-base",
+      "x": 0.52630142,
+      "y": 0.556612,
+      "title": "01.60 Night&#x27;s Cavalry",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-191652",
+      "pinId": "mg-191652",
+      "panelId": "map-1-base",
+      "x": 0.45623202999999996,
+      "y": 0.2490692,
+      "title": "01.61 Warrior Jar Shard",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-425139",
+      "pinId": "mg-425139",
+      "panelId": "map-1-base",
+      "x": 0.52049594,
+      "y": 0.23322077,
+      "title": "01.62 Pumpkin Helm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-590715",
+      "pinId": "mg-590715",
+      "panelId": "map-1-base",
+      "x": 0.45822205,
+      "y": 0.27939687,
+      "title": "01.63 Octopus Head",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166654",
+      "pinId": "mg-166654",
+      "panelId": "map-1-base",
+      "x": 0.5535911800000001,
+      "y": 0.25830935,
+      "title": "01.64 Nomadic Warrior&#x27;s Cookbook [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170513",
+      "pinId": "mg-170513",
+      "panelId": "map-1-base",
+      "x": 0.5535911800000001,
+      "y": 0.26351188000000003,
+      "title": "01.65 Bandit Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170512",
+      "pinId": "mg-170512",
+      "panelId": "map-1-base",
+      "x": 0.5644795,
+      "y": 0.25310728,
+      "title": "01.66 Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164511",
+      "pinId": "mg-164511",
+      "panelId": "map-1-base",
+      "x": 0.5046392399999999,
+      "y": 0.17505154,
+      "title": "01.67 Blue Dancer Charm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165589",
+      "pinId": "mg-165589",
+      "panelId": "map-1-base",
+      "x": 0.476893,
+      "y": 0.11425088,
+      "title": "01.68 Lance Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164510",
+      "pinId": "mg-164510",
+      "panelId": "map-1-base",
+      "x": 0.43392357,
+      "y": 0.20627625,
+      "title": "01.69 Deathroot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-211733",
+      "pinId": "mg-211733",
+      "panelId": "map-1-base",
+      "x": 0.42848579000000003,
+      "y": 0.2062763,
+      "title": "01.70 Assassin&#x27;s Crimson Dagger",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165601",
+      "pinId": "mg-165601",
+      "panelId": "map-1-base",
+      "x": 0.39351453999999997,
+      "y": 0.25128841,
+      "title": "01.71 Ash of War: Golden Vow",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-1011749",
+      "pinId": "mg-1011749",
+      "panelId": "map-1-base",
+      "x": 0.39049802,
+      "y": 0.28520538,
+      "title": "01.72 Godrick Foot Soldier Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165609",
+      "pinId": "mg-165609",
+      "panelId": "map-1-base",
+      "x": 0.28668706,
+      "y": 0.19160375,
+      "title": "01.73 Hammer Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169216",
+      "pinId": "mg-169216",
+      "panelId": "map-1-base",
+      "x": 0.33600676,
+      "y": 0.32596141,
+      "title": "01.74 Ash of War: Stamp (Upward Cut)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169218",
+      "pinId": "mg-169218",
+      "panelId": "map-1-base",
+      "x": 0.34144449,
+      "y": 0.32596141,
+      "title": "01.75 Ash of War: Kick",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169221",
+      "pinId": "mg-169221",
+      "panelId": "map-1-base",
+      "x": 0.34144449,
+      "y": 0.33116348,
+      "title": "01.76 Ash of War: Quickstep",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169222",
+      "pinId": "mg-169222",
+      "panelId": "map-1-base",
+      "x": 0.34689463000000004,
+      "y": 0.32596141,
+      "title": "01.77 Ash of War: Endure",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169214",
+      "pinId": "mg-169214",
+      "panelId": "map-1-base",
+      "x": 0.35233235,
+      "y": 0.32596141,
+      "title": "01.78 Ash of War: War Cry",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169215",
+      "pinId": "mg-169215",
+      "panelId": "map-1-base",
+      "x": 0.35233235,
+      "y": 0.33116348,
+      "title": "01.79 Ash of War: Parry",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169217",
+      "pinId": "mg-169217",
+      "panelId": "map-1-base",
+      "x": 0.35777008000000005,
+      "y": 0.33116348,
+      "title": "01.80 Ash of War: No Skill",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165625",
+      "pinId": "mg-165625",
+      "panelId": "map-1-base",
+      "x": 0.2801971,
+      "y": 0.28281662,
+      "title": "01.81 Strength-Knot Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165458",
+      "pinId": "mg-165458",
+      "panelId": "map-1-base",
+      "x": 0.39397101999999995,
+      "y": 0.33942108,
+      "title": "01.82 Blue-Feathered Branchsword",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168992",
+      "pinId": "mg-168992",
+      "panelId": "map-1-base",
+      "x": 0.24527687,
+      "y": 0.24889965,
+      "title": "01.83 Ash-of-War Scarab",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168978",
+      "pinId": "mg-168978",
+      "panelId": "map-1-base",
+      "x": 0.27489912,
+      "y": 0.21526191,
+      "title": "01.84 Scaled Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165725",
+      "pinId": "mg-165725",
+      "panelId": "map-1-base",
+      "x": 0.31315305,
+      "y": 0.33711732,
+      "title": "01.85 Bell Bearing Hunter (Warmaster&#x27;s Shack)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164182",
+      "pinId": "mg-164182",
+      "panelId": "map-1-base",
+      "x": 0.21718816,
+      "y": 0.36001137,
+      "title": "01.86 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-163957",
+      "pinId": "mg-163957",
+      "panelId": "map-1-base",
+      "x": 0.22102891,
+      "y": 0.41015288,
+      "title": "01.87 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-163942",
+      "pinId": "mg-163942",
+      "panelId": "map-1-base",
+      "x": 0.15843828999999998,
+      "y": 0.31687892,
+      "title": "01.88 Ash of War: Wild Strikes",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165141",
+      "pinId": "mg-165141",
+      "panelId": "map-1-base",
+      "x": 0.11492361000000001,
+      "y": 0.30295814,
+      "title": "01.89 Boltdrake Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165946",
+      "pinId": "mg-165946",
+      "panelId": "map-2-base",
+      "x": 0.85259869,
+      "y": 0.26126125,
+      "title": "02.01 Imp Head (Cat)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170520",
+      "pinId": "mg-170520",
+      "panelId": "map-2-base",
+      "x": 0.74921789,
+      "y": 0.46203879000000003,
+      "title": "02.02 Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164671",
+      "pinId": "mg-164671",
+      "panelId": "map-2-base",
+      "x": 0.7718970500000001,
+      "y": 0.46942698,
+      "title": "02.03 Great Turtle Shell",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169152",
+      "pinId": "mg-169152",
+      "panelId": "map-2-base",
+      "x": 0.74204829,
+      "y": 0.47202951,
+      "title": "02.04 Crimson Amber Medallion",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170519",
+      "pinId": "mg-170519",
+      "panelId": "map-2-base",
+      "x": 0.73352967,
+      "y": 0.47167043999999997,
+      "title": "02.05 Iron Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164643",
+      "pinId": "mg-164643",
+      "panelId": "map-2-base",
+      "x": 0.6985760999999999,
+      "y": 0.55819459,
+      "title": "02.06 Map: Weeping Peninsula",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165134",
+      "pinId": "mg-165134",
+      "panelId": "map-2-base",
+      "x": 0.6616391,
+      "y": 0.56643563,
+      "title": "02.07 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164659",
+      "pinId": "mg-164659",
+      "panelId": "map-2-base",
+      "x": 0.71949943,
+      "y": 0.44497329999999996,
+      "title": "02.08 Night&#x27;s Cavalry (Weeping Peninsula)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165464",
+      "pinId": "mg-165464",
+      "panelId": "map-2-base",
+      "x": 0.7012423,
+      "y": 0.27189568999999997,
+      "title": "02.09 Hand Ballista",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165463",
+      "pinId": "mg-165463",
+      "panelId": "map-2-base",
+      "x": 0.6455446499999999,
+      "y": 0.25755222,
+      "title": "02.10 Spelldrake Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164844",
+      "pinId": "mg-164844",
+      "panelId": "map-2-base",
+      "x": 0.63996816,
+      "y": 0.44708204,
+      "title": "02.11 Sacred Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165431",
+      "pinId": "mg-165431",
+      "panelId": "map-2-base",
+      "x": 0.44252232999999996,
+      "y": 0.14092065,
+      "title": "02.12 Sacred Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165433",
+      "pinId": "mg-165433",
+      "panelId": "map-2-base",
+      "x": 0.52224816,
+      "y": 0.18145281000000002,
+      "title": "02.13 Faith-Knot Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165322",
+      "pinId": "mg-165322",
+      "panelId": "map-2-base",
+      "x": 0.46708706,
+      "y": 0.40073155,
+      "title": "02.14 Crimsonburst Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165323",
+      "pinId": "mg-165323",
+      "panelId": "map-2-base",
+      "x": 0.49124554000000004,
+      "y": 0.40106073999999997,
+      "title": "02.15 Opaline Bubbletear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165320",
+      "pinId": "mg-165320",
+      "panelId": "map-2-base",
+      "x": 0.4456437,
+      "y": 0.31248760000000003,
+      "title": "02.16 Nomadic Warrior&#x27;s Cookbook [9]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165321",
+      "pinId": "mg-165321",
+      "panelId": "map-2-base",
+      "x": 0.47897114,
+      "y": 0.4081203,
+      "title": "02.17 Erdtree Avatar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165408",
+      "pinId": "mg-165408",
+      "panelId": "map-2-base",
+      "x": 0.19484036,
+      "y": 0.35400733,
+      "title": "02.18 Sacred Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165412",
+      "pinId": "mg-165412",
+      "panelId": "map-2-base",
+      "x": 0.25170897,
+      "y": 0.31453659,
+      "title": "02.19 Radagon&#x27;s Scarseal",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166661",
+      "pinId": "mg-166661",
+      "panelId": "map-2-base",
+      "x": 0.28771911,
+      "y": 0.38067515999999996,
+      "title": "02.20 Nomadic Warrior&#x27;s Cookbook [8]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166488",
+      "pinId": "mg-166488",
+      "panelId": "map-2-base",
+      "x": 0.28701983999999997,
+      "y": 0.39446508999999996,
+      "title": "02.21 Viridian Amber Medallion",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-309096",
+      "pinId": "mg-309096",
+      "panelId": "map-2-base",
+      "x": 0.14740131,
+      "y": 0.50035737,
+      "title": "02.22 3x Smithing Stone [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164795",
+      "pinId": "mg-164795",
+      "panelId": "map-2-base",
+      "x": 0.59815395,
+      "y": 0.75146276,
+      "title": "02.23 Sacrificial Twig",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164804",
+      "pinId": "mg-164804",
+      "panelId": "map-2-base",
+      "x": 0.47923115000000005,
+      "y": 0.76380177,
+      "title": "02.24 Twinblade Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164812",
+      "pinId": "mg-164812",
+      "panelId": "map-2-base",
+      "x": 0.49750479,
+      "y": 0.8899449199999999,
+      "title": "02.25 Leonine Misbegotten",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-nepheli",
+      "pinId": "manual-nepheli",
+      "panelId": "map-3-base",
+      "x": 0.5490892500000001,
+      "y": 0.35302591,
+      "title": "03.01 Nepheli / Kenneth / Gostoc — preserve",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166509",
+      "pinId": "mg-166509",
+      "panelId": "map-3-base",
+      "x": 0.7717557700000001,
+      "y": 0.7355977300000001,
+      "title": "03.02 Talisman Pouch",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-163938",
+      "pinId": "mg-163938",
+      "panelId": "map-3-base",
+      "x": 0.7827313100000001,
+      "y": 0.73550136,
+      "title": "03.03 Margit, the Fell Omen",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179322",
+      "pinId": "mg-179322",
+      "panelId": "map-3-base",
+      "x": 0.67956953,
+      "y": 0.71080045,
+      "title": "03.04 Buckler",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179323",
+      "pinId": "mg-179323",
+      "panelId": "map-3-base",
+      "x": 0.68059938,
+      "y": 0.7185677300000001,
+      "title": "03.05 Bandit Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165147",
+      "pinId": "mg-165147",
+      "panelId": "map-3-base",
+      "x": 0.67396226,
+      "y": 0.73299318,
+      "title": "03.06 Commoner&#x27;s Simple Garb",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164675",
+      "pinId": "mg-164675",
+      "panelId": "map-3-base",
+      "x": 0.55704476,
+      "y": 0.6741595499999999,
+      "title": "03.07 Brick Hammer",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165169",
+      "pinId": "mg-165169",
+      "panelId": "map-3-base",
+      "x": 0.53315303,
+      "y": 0.62075409,
+      "title": "03.08 Prince of Death&#x27;s Pustule",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164748",
+      "pinId": "mg-164748",
+      "panelId": "map-3-base",
+      "x": 0.53693959,
+      "y": 0.57197955,
+      "title": "03.09 Iron Whetblade",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165165",
+      "pinId": "mg-165165",
+      "panelId": "map-3-base",
+      "x": 0.5269713,
+      "y": 0.56312682,
+      "title": "03.10 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164667",
+      "pinId": "mg-164667",
+      "panelId": "map-3-base",
+      "x": 0.56399389,
+      "y": 0.62186409,
+      "title": "03.11 Curved Sword Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165151",
+      "pinId": "mg-165151",
+      "panelId": "map-3-base",
+      "x": 0.55905754,
+      "y": 0.54964318,
+      "title": "03.12 Claw Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168288",
+      "pinId": "mg-168288",
+      "panelId": "map-3-base",
+      "x": 0.5862317699999999,
+      "y": 0.6038686400000001,
+      "title": "03.13 Crimson Hood",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-192675",
+      "pinId": "mg-192675",
+      "panelId": "map-3-base",
+      "x": 0.60010655,
+      "y": 0.54038045,
+      "title": "03.14 Exile Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164898",
+      "pinId": "mg-164898",
+      "panelId": "map-3-base",
+      "x": 0.51393518,
+      "y": 0.43906864,
+      "title": "03.15 Cracked Pot x2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164858",
+      "pinId": "mg-164858",
+      "panelId": "map-3-base",
+      "x": 0.58802902,
+      "y": 0.50665773,
+      "title": "03.16 Nomadic Warrior&#x27;s Cookbook [10]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164433",
+      "pinId": "mg-164433",
+      "panelId": "map-3-base",
+      "x": 0.21726869000000001,
+      "y": 0.55010136,
+      "title": "03.17 Grafted Scion",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164901",
+      "pinId": "mg-164901",
+      "panelId": "map-3-base",
+      "x": 0.55577505,
+      "y": 0.427635,
+      "title": "03.18 Ash of War: Stormcaller",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164903",
+      "pinId": "mg-164903",
+      "panelId": "map-3-base",
+      "x": 0.63681887,
+      "y": 0.47906227,
+      "title": "03.19 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165441",
+      "pinId": "mg-165441",
+      "panelId": "map-3-base",
+      "x": 0.69327658,
+      "y": 0.38901591,
+      "title": "03.20 Ash of War: Storm Wall",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165932",
+      "pinId": "mg-165932",
+      "panelId": "map-3-base",
+      "x": 0.7530167799999999,
+      "y": 0.35809136,
+      "title": "03.21 Nomadic Warrior&#x27;s Cookbook [7]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-arsenal-charm",
+      "pinId": "manual-arsenal-charm",
+      "panelId": "map-3-base",
+      "x": 0.5490892500000001,
+      "y": 0.35302591,
+      "title": "03.22 Arsenal Charm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-177297",
+      "pinId": "mg-177297",
+      "panelId": "map-3-base",
+      "x": 0.49085777,
+      "y": 0.30871409,
+      "title": "03.23 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179324",
+      "pinId": "mg-179324",
+      "panelId": "map-3-base",
+      "x": 0.51791293,
+      "y": 0.27383409000000003,
+      "title": "03.24 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-939524",
+      "pinId": "mg-939524",
+      "panelId": "map-3-base",
+      "x": 0.51477384,
+      "y": 0.26440227,
+      "title": "03.25 Spectral Steed Attire: Tree Sentinel",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164421",
+      "pinId": "mg-164421",
+      "panelId": "map-3-base",
+      "x": 0.56456921,
+      "y": 0.36759591,
+      "title": "03.26 Godrick the Grafted",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-seluvis",
+      "pinId": "manual-seluvis",
+      "panelId": "map-4-base",
+      "x": 0.20203864,
+      "y": 0.10597472,
+      "title": "04.01 Seluvis before Fingerslayer Blade",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166389",
+      "pinId": "mg-166389",
+      "panelId": "map-4-base",
+      "x": 0.8261265,
+      "y": 0.8146799699999999,
+      "title": "04.02 Winged Sword Insignia",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166391",
+      "pinId": "mg-166391",
+      "panelId": "map-4-base",
+      "x": 0.82070283,
+      "y": 0.8096347,
+      "title": "04.03 Sage Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-190871",
+      "pinId": "mg-190871",
+      "panelId": "map-4-base",
+      "x": 0.80431524,
+      "y": 0.8441491499999999,
+      "title": "04.04 Ash of War: Thops&#x27;s Barrier",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164850",
+      "pinId": "mg-164850",
+      "panelId": "map-4-base",
+      "x": 0.80317338,
+      "y": 0.84987002,
+      "title": "04.05 Sacred Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170528",
+      "pinId": "mg-170528",
+      "panelId": "map-4-base",
+      "x": 0.71175275,
+      "y": 0.78229324,
+      "title": "04.06 Astrologer Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167443",
+      "pinId": "mg-167443",
+      "panelId": "map-4-base",
+      "x": 0.72564495,
+      "y": 0.7818891600000001,
+      "title": "04.07 Nomadic Warrior&#x27;s Cookbook [11]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166061",
+      "pinId": "mg-166061",
+      "panelId": "map-4-base",
+      "x": 0.72317103,
+      "y": 0.79593244,
+      "title": "04.08 Glintstone Craftsman&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164401",
+      "pinId": "mg-164401",
+      "panelId": "map-4-base",
+      "x": 0.7152730599999999,
+      "y": 0.74277136,
+      "title": "04.09 Map: Liurnia, East",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166572",
+      "pinId": "mg-166572",
+      "panelId": "map-4-base",
+      "x": 0.65284234,
+      "y": 0.71152761,
+      "title": "04.10 Glintstone Craftsman&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166430",
+      "pinId": "mg-166430",
+      "panelId": "map-4-base",
+      "x": 0.63309281,
+      "y": 0.68779168,
+      "title": "04.11 Ritual Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166799",
+      "pinId": "mg-166799",
+      "panelId": "map-4-base",
+      "x": 0.84855087,
+      "y": 0.7245921,
+      "title": "04.12 Nox Mirrorhelm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166511",
+      "pinId": "mg-166511",
+      "panelId": "map-4-base",
+      "x": 0.7670895600000001,
+      "y": 0.71038486,
+      "title": "04.13 Two Fingers Heirloom",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-513356",
+      "pinId": "mg-513356",
+      "panelId": "map-4-base",
+      "x": 0.85915512,
+      "y": 0.7176777900000001,
+      "title": "04.14 Imp Head (Fanged)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167191",
+      "pinId": "mg-167191",
+      "panelId": "map-4-base",
+      "x": 0.30042703,
+      "y": 0.6934682999999999,
+      "title": "04.15 Haligtree Secret Medallion (Right)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167608",
+      "pinId": "mg-167608",
+      "panelId": "map-4-base",
+      "x": 0.32104351000000003,
+      "y": 0.66972618,
+      "title": "04.16 Crucible Knot Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166508",
+      "pinId": "mg-166508",
+      "panelId": "map-4-base",
+      "x": 0.30408499,
+      "y": 0.56076419,
+      "title": "04.17 Nomadic Warrior&#x27;s Cookbook [12]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166241",
+      "pinId": "mg-166241",
+      "panelId": "map-4-base",
+      "x": 0.4644179,
+      "y": 0.63617767,
+      "title": "04.18 Dexterity-Knot Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166216",
+      "pinId": "mg-166216",
+      "panelId": "map-4-base",
+      "x": 0.56986876,
+      "y": 0.63862118,
+      "title": "04.19 Red-Feathered Branchsword",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168741",
+      "pinId": "mg-168741",
+      "panelId": "map-4-base",
+      "x": 0.52589732,
+      "y": 0.72358191,
+      "title": "04.20 Spear Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168740",
+      "pinId": "mg-168740",
+      "panelId": "map-4-base",
+      "x": 0.53678723,
+      "y": 0.71938287,
+      "title": "04.21 Cerulean Amber Medallion",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164574",
+      "pinId": "mg-164574",
+      "panelId": "map-4-base",
+      "x": 0.58206963,
+      "y": 0.5494676,
+      "title": "04.22 Map: Liurnia, North",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-192664",
+      "pinId": "mg-192664",
+      "panelId": "map-4-base",
+      "x": 0.5472434700000001,
+      "y": 0.54426455,
+      "title": "04.23 Dirty Chainmail",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166797",
+      "pinId": "mg-166797",
+      "panelId": "map-4-base",
+      "x": 0.51903577,
+      "y": 0.52139984,
+      "title": "04.24 Glintstone Craftsman&#x27;s Cookbook [4]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166531",
+      "pinId": "mg-166531",
+      "panelId": "map-4-base",
+      "x": 0.75204476,
+      "y": 0.62998941,
+      "title": "04.25 Glintstone Craftsman&#x27;s Cookbook [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166181",
+      "pinId": "mg-166181",
+      "panelId": "map-4-base",
+      "x": 0.7675335699999999,
+      "y": 0.60588082,
+      "title": "04.26 Night&#x27;s Cavalry",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-174469",
+      "pinId": "mg-174469",
+      "panelId": "map-4-base",
+      "x": 0.67783571,
+      "y": 0.42418849000000003,
+      "title": "04.27 Fire Monk Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168136",
+      "pinId": "mg-168136",
+      "panelId": "map-4-base",
+      "x": 0.74311075,
+      "y": 0.50872682,
+      "title": "04.28 Leyndell Knight Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167682",
+      "pinId": "mg-167682",
+      "panelId": "map-4-base",
+      "x": 0.80954873,
+      "y": 0.5131847700000001,
+      "title": "04.29 Cerulean Seed Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168976",
+      "pinId": "mg-168976",
+      "panelId": "map-4-base",
+      "x": 0.8139152799999999,
+      "y": 0.51192185,
+      "title": "04.30 Mask of Confidence",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170334",
+      "pinId": "mg-170334",
+      "panelId": "map-4-base",
+      "x": 0.82535465,
+      "y": 0.52467697,
+      "title": "04.31 Ritual Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168130",
+      "pinId": "mg-168130",
+      "panelId": "map-4-base",
+      "x": 0.8275114600000001,
+      "y": 0.52429193,
+      "title": "04.32 Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168131",
+      "pinId": "mg-168131",
+      "panelId": "map-4-base",
+      "x": 0.83771426,
+      "y": 0.52145029,
+      "title": "04.33 Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-214871",
+      "pinId": "mg-214871",
+      "panelId": "map-4-base",
+      "x": 0.8336755499999999,
+      "y": 0.5290023699999999,
+      "title": "04.34 Diallos&#x27;s Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168129",
+      "pinId": "mg-168129",
+      "panelId": "map-4-base",
+      "x": 0.83226911,
+      "y": 0.5345907,
+      "title": "04.35 Ritual Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168128",
+      "pinId": "mg-168128",
+      "panelId": "map-4-base",
+      "x": 0.84315902,
+      "y": 0.53580936,
+      "title": "04.36 Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167900",
+      "pinId": "mg-167900",
+      "panelId": "map-4-base",
+      "x": 0.83007012,
+      "y": 0.54216182,
+      "title": "04.37 3x Smithing Stone [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168278",
+      "pinId": "mg-168278",
+      "panelId": "map-4-base",
+      "x": 0.8945414700000001,
+      "y": 0.50619454,
+      "title": "04.38 Godskin Noble Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168277",
+      "pinId": "mg-168277",
+      "panelId": "map-4-base",
+      "x": 0.9041415100000001,
+      "y": 0.5064725,
+      "title": "04.39 Godskin Noble",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165744",
+      "pinId": "mg-165744",
+      "panelId": "map-4-base",
+      "x": 0.57162374,
+      "y": 0.38467874,
+      "title": "04.40 Bell Bearing Hunter (Church of Vows)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165193",
+      "pinId": "mg-165193",
+      "panelId": "map-4-base",
+      "x": 0.46949264999999996,
+      "y": 0.52251118,
+      "title": "04.41 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166501",
+      "pinId": "mg-166501",
+      "panelId": "map-4-base",
+      "x": 0.45219594999999996,
+      "y": 0.44439480000000003,
+      "title": "04.42 Death Rite Bird",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-191500",
+      "pinId": "mg-191500",
+      "panelId": "map-4-base",
+      "x": 0.24705647,
+      "y": 0.49796686,
+      "title": "04.43 Curved Great Club",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166243",
+      "pinId": "mg-166243",
+      "panelId": "map-4-base",
+      "x": 0.13509299,
+      "y": 0.57543904,
+      "title": "04.44 Ruptured Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166242",
+      "pinId": "mg-166242",
+      "panelId": "map-4-base",
+      "x": 0.12368544,
+      "y": 0.57480746,
+      "title": "04.45 Cerulean Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166751",
+      "pinId": "mg-166751",
+      "panelId": "map-4-base",
+      "x": 0.09585848999999999,
+      "y": 0.5923615600000001,
+      "title": "04.46 Watchdog&#x27;s Staff",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165594",
+      "pinId": "mg-165594",
+      "panelId": "map-4-base",
+      "x": 0.13042008,
+      "y": 0.57070933,
+      "title": "04.47 Erdtree Avatar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168990",
+      "pinId": "mg-168990",
+      "panelId": "map-4-base",
+      "x": 0.29426295,
+      "y": 0.40806771,
+      "title": "04.48 Eccentric Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167184",
+      "pinId": "mg-167184",
+      "panelId": "map-4-base",
+      "x": 0.32017656,
+      "y": 0.37615430000000005,
+      "title": "04.49 Ash of War: Raptor of the Mists",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165657",
+      "pinId": "mg-165657",
+      "panelId": "map-4-base",
+      "x": 0.35302535,
+      "y": 0.35626997000000005,
+      "title": "04.50 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165867",
+      "pinId": "mg-165867",
+      "panelId": "map-4-base",
+      "x": 0.30126215,
+      "y": 0.43624921,
+      "title": "04.51 Twinsage Glintstone Crown",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168041",
+      "pinId": "mg-168041",
+      "panelId": "map-4-base",
+      "x": 0.28555133,
+      "y": 0.44482434,
+      "title": "04.52 Lazuli Glintstone Crown",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165674",
+      "pinId": "mg-165674",
+      "panelId": "map-4-base",
+      "x": 0.32812707,
+      "y": 0.43637557,
+      "title": "04.53 Carian Knight Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165815",
+      "pinId": "mg-165815",
+      "panelId": "map-4-base",
+      "x": 0.36530022,
+      "y": 0.45651857999999995,
+      "title": "04.54 Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165696",
+      "pinId": "mg-165696",
+      "panelId": "map-4-base",
+      "x": 0.357709,
+      "y": 0.44588499,
+      "title": "04.55 Olivinus Glintstone Crown",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165690",
+      "pinId": "mg-165690",
+      "panelId": "map-4-base",
+      "x": 0.36969821,
+      "y": 0.45658188000000005,
+      "title": "04.56 Glintstone Craftsman&#x27;s Cookbook [5]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165899",
+      "pinId": "mg-165899",
+      "panelId": "map-4-base",
+      "x": 0.35041417,
+      "y": 0.44577765999999996,
+      "title": "04.57 Longtail Cat Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165812",
+      "pinId": "mg-165812",
+      "panelId": "map-4-base",
+      "x": 0.3499065,
+      "y": 0.4442306,
+      "title": "04.58 Glintstone Whetblade",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165718",
+      "pinId": "mg-165718",
+      "panelId": "map-4-base",
+      "x": 0.33207068999999995,
+      "y": 0.44761529000000005,
+      "title": "04.59 Karolos Glintstone Crown",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165712",
+      "pinId": "mg-165712",
+      "panelId": "map-4-base",
+      "x": 0.33842457000000004,
+      "y": 0.43263107,
+      "title": "04.60 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170156",
+      "pinId": "mg-170156",
+      "panelId": "map-4-base",
+      "x": 0.39624603,
+      "y": 0.43999372000000003,
+      "title": "04.61 Fevor&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165890",
+      "pinId": "mg-165890",
+      "panelId": "map-4-base",
+      "x": 0.36366143,
+      "y": 0.42617771,
+      "title": "04.62 Glintstone Scarab",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179334",
+      "pinId": "mg-179334",
+      "panelId": "map-4-base",
+      "x": 0.40100368000000003,
+      "y": 0.44027785999999997,
+      "title": "04.63 Blue Cloth Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167207",
+      "pinId": "mg-167207",
+      "panelId": "map-4-base",
+      "x": 0.73491705,
+      "y": 0.94050669,
+      "title": "04.64 The Stormhawk King",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165702",
+      "pinId": "mg-165702",
+      "panelId": "map-4-base",
+      "x": 0.36091259000000003,
+      "y": 0.46302881999999995,
+      "title": "04.65 Radagon Icon",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167025",
+      "pinId": "mg-167025",
+      "panelId": "map-4-base",
+      "x": 0.34796134,
+      "y": 0.46741752,
+      "title": "04.66 Graven-School Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165691",
+      "pinId": "mg-165691",
+      "panelId": "map-4-base",
+      "x": 0.34185017,
+      "y": 0.47083362,
+      "title": "04.67 Ritual Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165697",
+      "pinId": "mg-165697",
+      "panelId": "map-4-base",
+      "x": 0.35923161,
+      "y": 0.46590829,
+      "title": "04.68 Red Wolf of Radagon",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-rennala",
+      "pinId": "manual-armor-rennala",
+      "panelId": "map-4-base",
+      "x": 0.31693079999999996,
+      "y": 0.41253208,
+      "title": "04.69 Queen of the Full Moon Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170417",
+      "pinId": "mg-170417",
+      "panelId": "map-4-base",
+      "x": 0.3126486,
+      "y": 0.40808650999999996,
+      "title": "04.70 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168991",
+      "pinId": "mg-168991",
+      "panelId": "map-4-base",
+      "x": 0.30567087,
+      "y": 0.41124393,
+      "title": "04.71 Witch’s Glintstone Crown",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165871",
+      "pinId": "mg-165871",
+      "panelId": "map-4-base",
+      "x": 0.35668369,
+      "y": 0.42135328,
+      "title": "04.72 Carian Knight&#x27;s Shield",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164430",
+      "pinId": "mg-164430",
+      "panelId": "map-4-base",
+      "x": 0.32509256999999997,
+      "y": 0.41552507,
+      "title": "04.73 Rennala, Queen of the Full Moon",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165269",
+      "pinId": "mg-165269",
+      "panelId": "map-4-base",
+      "x": 0.20842434999999998,
+      "y": 0.44159123,
+      "title": "04.74 Academy Glintstone Key",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165267",
+      "pinId": "mg-165267",
+      "panelId": "map-4-base",
+      "x": 0.21353092,
+      "y": 0.44868879,
+      "title": "04.75 Glintstone Dragon Smarag",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164402",
+      "pinId": "mg-164402",
+      "panelId": "map-4-base",
+      "x": 0.22243311,
+      "y": 0.23746231,
+      "title": "04.76 Map: Liurnia, West",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-192665",
+      "pinId": "mg-192665",
+      "panelId": "map-4-base",
+      "x": 0.25715344,
+      "y": 0.20926176999999999,
+      "title": "04.77 Aristocrat Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168290",
+      "pinId": "mg-168290",
+      "panelId": "map-4-base",
+      "x": 0.25380184,
+      "y": 0.18925083999999998,
+      "title": "04.78 Iji&#x27;s Mirrorhelm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170422",
+      "pinId": "mg-170422",
+      "panelId": "map-4-base",
+      "x": 0.24345143,
+      "y": 0.19141044000000002,
+      "title": "04.79 Carian Filigreed Crest",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166207",
+      "pinId": "mg-166207",
+      "panelId": "map-4-base",
+      "x": 0.38023919,
+      "y": 0.15060589,
+      "title": "04.80 Glintstone Craftsman&#x27;s Cookbook [6]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167300",
+      "pinId": "mg-167300",
+      "panelId": "map-4-base",
+      "x": 0.29583848,
+      "y": 0.16672691,
+      "title": "04.81 Intelligence-Knot Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179302",
+      "pinId": "mg-179302",
+      "panelId": "map-4-base",
+      "x": 0.29564829,
+      "y": 0.11829435999999999,
+      "title": "04.82 Ritual Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168541",
+      "pinId": "mg-168541",
+      "panelId": "map-4-base",
+      "x": 0.29585957,
+      "y": 0.11554124,
+      "title": "04.83 Glintstone Craftsman&#x27;s Cookbook [7]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168597",
+      "pinId": "mg-168597",
+      "panelId": "map-4-base",
+      "x": 0.29012914,
+      "y": 0.11553482000000001,
+      "title": "04.84 Ash of War: Carian Retaliation",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168975",
+      "pinId": "mg-168975",
+      "panelId": "map-4-base",
+      "x": 0.26647855,
+      "y": 0.13552052,
+      "title": "04.85 Preceptor&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167581",
+      "pinId": "mg-167581",
+      "panelId": "map-4-base",
+      "x": 0.25549354999999996,
+      "y": 0.13999109,
+      "title": "04.86 Black Wolf Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166669",
+      "pinId": "mg-166669",
+      "panelId": "map-4-base",
+      "x": 0.37382166,
+      "y": 0.11427832,
+      "title": "04.87 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167690",
+      "pinId": "mg-167690",
+      "panelId": "map-4-base",
+      "x": 0.44899274,
+      "y": 0.1301973,
+      "title": "04.88 Juvenile Scholar Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169723",
+      "pinId": "mg-169723",
+      "panelId": "map-4-base",
+      "x": 0.34908173,
+      "y": 0.10442123,
+      "title": "04.89 Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167301",
+      "pinId": "mg-167301",
+      "panelId": "map-4-base",
+      "x": 0.28892401,
+      "y": 0.0777361,
+      "title": "04.90 Ash of War: Chilling Mist",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168241",
+      "pinId": "mg-168241",
+      "panelId": "map-4-base",
+      "x": 0.27645896000000003,
+      "y": 0.05949331,
+      "title": "04.91 Snow Witch Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165490",
+      "pinId": "mg-165490",
+      "panelId": "map-4-base",
+      "x": 0.33781146,
+      "y": 0.08581244,
+      "title": "04.92 Royal Knight Loretta",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-940290",
+      "pinId": "mg-940290",
+      "panelId": "map-4-base",
+      "x": 0.1917304,
+      "y": 0.1091826,
+      "title": "04.93 Spectral Steed Regalia: Carian Silver",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168983",
+      "pinId": "mg-168983",
+      "panelId": "map-4-base",
+      "x": 0.22246493999999997,
+      "y": 0.10309523999999999,
+      "title": "04.94 Blaidd&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167408",
+      "pinId": "mg-167408",
+      "panelId": "map-4-base",
+      "x": 0.23979308,
+      "y": 0.09721634999999999,
+      "title": "04.95 Glintstone Dragon Adula",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166627",
+      "pinId": "mg-166627",
+      "panelId": "map-4-base",
+      "x": 0.47025415000000004,
+      "y": 0.20043391,
+      "title": "04.96 Sacred Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-1011727",
+      "pinId": "mg-1011727",
+      "panelId": "map-4-base",
+      "x": 0.4692392,
+      "y": 0.19088000000000002,
+      "title": "04.97 Silver Grooved Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167304",
+      "pinId": "mg-167304",
+      "panelId": "map-4-base",
+      "x": 0.4964634,
+      "y": 0.18003793999999998,
+      "title": "04.98 Nomadic Warrior&#x27;s Cookbook [13]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166645",
+      "pinId": "mg-166645",
+      "panelId": "map-4-base",
+      "x": 0.47473688,
+      "y": 0.24297496,
+      "title": "04.99 Night&#x27;s Cavalry",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167186",
+      "pinId": "mg-167186",
+      "panelId": "map-4-base",
+      "x": 0.6172654200000001,
+      "y": 0.18783014,
+      "title": "04.100 Sacred Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167187",
+      "pinId": "mg-167187",
+      "panelId": "map-4-base",
+      "x": 0.6206699299999999,
+      "y": 0.18769759,
+      "title": "04.101 Finger Maiden Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167297",
+      "pinId": "mg-167297",
+      "panelId": "map-4-base",
+      "x": 0.59650094,
+      "y": 0.17049045,
+      "title": "04.102 Great Mace",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176438",
+      "pinId": "mg-176438",
+      "panelId": "map-4-base",
+      "x": 0.57169774,
+      "y": 0.15909891,
+      "title": "04.103 Cuckoo Knight Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166485",
+      "pinId": "mg-166485",
+      "panelId": "map-4-base",
+      "x": 0.7688232700000001,
+      "y": 0.22119613000000002,
+      "title": "04.104 Deathroot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167286",
+      "pinId": "mg-167286",
+      "panelId": "map-4-base",
+      "x": 0.6774127900000001,
+      "y": 0.24750883,
+      "title": "04.105 Frenzied&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168639",
+      "pinId": "mg-168639",
+      "panelId": "map-4-base",
+      "x": 0.7025649,
+      "y": 0.26861182,
+      "title": "04.106 Lightning-Shrouding Cracked Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168641",
+      "pinId": "mg-168641",
+      "panelId": "map-4-base",
+      "x": 0.7096484599999999,
+      "y": 0.27104938,
+      "title": "04.107 Holy-Shrouding Cracked Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166487",
+      "pinId": "mg-166487",
+      "panelId": "map-4-base",
+      "x": 0.77418347,
+      "y": 0.21407335,
+      "title": "04.108 Assassin&#x27;s Cerulean Dagger",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-174917",
+      "pinId": "mg-174917",
+      "panelId": "map-4-base",
+      "x": 0.7854855700000001,
+      "y": 0.23428608,
+      "title": "04.109 Mausoleum Knight Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167287",
+      "pinId": "mg-167287",
+      "panelId": "map-4-base",
+      "x": 0.6581283600000001,
+      "y": 0.24452821,
+      "title": "04.110 Shabriri&#x27;s Woe",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168638",
+      "pinId": "mg-168638",
+      "panelId": "map-4-base",
+      "x": 0.69575627,
+      "y": 0.27213549,
+      "title": "04.111 Magic-Shrouding Cracked Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165595",
+      "pinId": "mg-165595",
+      "panelId": "map-4-base",
+      "x": 0.70223707,
+      "y": 0.27489479,
+      "title": "04.112 Erdtree Avatar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167310",
+      "pinId": "mg-167310",
+      "panelId": "map-4-base",
+      "x": 0.57516552,
+      "y": 0.30188309,
+      "title": "04.113 Stalwart Horn Charm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166471",
+      "pinId": "mg-166471",
+      "panelId": "map-4-base",
+      "x": 0.53576154,
+      "y": 0.31537094,
+      "title": "04.114 Smithing-Stone Miner&#x27;s Bell Bearing [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166756",
+      "pinId": "mg-166756",
+      "panelId": "map-4-base",
+      "x": 0.44027037999999996,
+      "y": 0.16334864,
+      "title": "04.115 Ash of War: Hoarfrost Stomp",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-mil-start",
+      "pinId": "manual-mil-start",
+      "panelId": "map-5-base",
+      "x": 0.4761042,
+      "y": 0.59596929,
+      "title": "05.01 Millicent: needle and prosthesis",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166223",
+      "pinId": "mg-166223",
+      "panelId": "map-5-base",
+      "x": 0.10422666,
+      "y": 0.42296121,
+      "title": "05.02 Missionary&#x27;s Cookbook [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165612",
+      "pinId": "mg-165612",
+      "panelId": "map-5-base",
+      "x": 0.10011898000000001,
+      "y": 0.42070726999999997,
+      "title": "05.03 Nomadic Warrior&#x27;s Cookbook [14]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165195",
+      "pinId": "mg-165195",
+      "panelId": "map-5-base",
+      "x": 0.11130506999999999,
+      "y": 0.44180318,
+      "title": "05.04 Sacred Scorpion Charm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168284",
+      "pinId": "mg-168284",
+      "panelId": "map-5-base",
+      "x": 0.22716276000000002,
+      "y": 0.40838087,
+      "title": "05.05 Imp Head (Wolf)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166047",
+      "pinId": "mg-166047",
+      "panelId": "map-5-base",
+      "x": 0.20534282999999998,
+      "y": 0.38450767999999996,
+      "title": "05.06 Greenburst Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166046",
+      "pinId": "mg-166046",
+      "panelId": "map-5-base",
+      "x": 0.21830664,
+      "y": 0.38479301,
+      "title": "05.07 Flame-Shrouding Cracked Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166692",
+      "pinId": "mg-166692",
+      "panelId": "map-5-base",
+      "x": 0.20845652999999997,
+      "y": 0.36348813,
+      "title": "05.08 Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166696",
+      "pinId": "mg-166696",
+      "panelId": "map-5-base",
+      "x": 0.21318294999999998,
+      "y": 0.5492506,
+      "title": "05.09 Ash of War: Flame of the Redmanes",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166237",
+      "pinId": "mg-166237",
+      "panelId": "map-5-base",
+      "x": 0.20415021,
+      "y": 0.65064881,
+      "title": "05.10 Starscourge Heirloom",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166850",
+      "pinId": "mg-166850",
+      "panelId": "map-5-base",
+      "x": 0.18938627,
+      "y": 0.6592846099999999,
+      "title": "05.11 Ash of War: Lion&#x27;s Claw",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167222",
+      "pinId": "mg-167222",
+      "panelId": "map-5-base",
+      "x": 0.17355145,
+      "y": 0.51863425,
+      "title": "05.12 Magma Wyrm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-192666",
+      "pinId": "mg-192666",
+      "panelId": "map-5-base",
+      "x": 0.36607705,
+      "y": 0.80898944,
+      "title": "05.13 Banished Knight Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166063",
+      "pinId": "mg-166063",
+      "panelId": "map-5-base",
+      "x": 0.38652735,
+      "y": 0.8162369599999999,
+      "title": "05.14 Ancient Dragon Apostle&#x27;s Cookbook [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166180",
+      "pinId": "mg-166180",
+      "panelId": "map-5-base",
+      "x": 0.39137511,
+      "y": 0.6026461599999999,
+      "title": "05.15 Perfumer Traveler&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169770",
+      "pinId": "mg-169770",
+      "panelId": "map-5-base",
+      "x": 0.39467703,
+      "y": 0.60133351,
+      "title": "05.16 Perfume Bottle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169226",
+      "pinId": "mg-169226",
+      "panelId": "map-5-base",
+      "x": 0.47737411,
+      "y": 0.69389591,
+      "title": "05.17 Smithing Stone [4] x3",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170543",
+      "pinId": "mg-170543",
+      "panelId": "map-5-base",
+      "x": 0.46555847,
+      "y": 0.7547479500000001,
+      "title": "05.18 Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167575",
+      "pinId": "mg-167575",
+      "panelId": "map-5-base",
+      "x": 0.49981238,
+      "y": 0.7695089500000001,
+      "title": "05.19 Windy Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166843",
+      "pinId": "mg-166843",
+      "panelId": "map-5-base",
+      "x": 0.45267196,
+      "y": 0.7599885000000001,
+      "title": "05.20 Nomadic Warrior&#x27;s Cookbook [15]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170545",
+      "pinId": "mg-170545",
+      "panelId": "map-5-base",
+      "x": 0.44654347,
+      "y": 0.75395828,
+      "title": "05.21 Greathelm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170546",
+      "pinId": "mg-170546",
+      "panelId": "map-5-base",
+      "x": 0.44624512000000005,
+      "y": 0.7589801799999999,
+      "title": "05.22 Champion Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164369",
+      "pinId": "mg-164369",
+      "panelId": "map-5-base",
+      "x": 0.48049903,
+      "y": 0.7822253600000001,
+      "title": "05.23 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164399",
+      "pinId": "mg-164399",
+      "panelId": "map-5-base",
+      "x": 0.43638420000000006,
+      "y": 0.75501428,
+      "title": "05.24 Map: Caelid",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166060",
+      "pinId": "mg-166060",
+      "panelId": "map-5-base",
+      "x": 0.42071517999999997,
+      "y": 0.67548229,
+      "title": "05.25 Ash of War: Poisonous Mist",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167019",
+      "pinId": "mg-167019",
+      "panelId": "map-5-base",
+      "x": 0.54591436,
+      "y": 0.73792263,
+      "title": "05.26 Death Rite Bird",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166477",
+      "pinId": "mg-166477",
+      "panelId": "map-5-base",
+      "x": 0.43101782,
+      "y": 0.74079489,
+      "title": "05.27 Night&#x27;s Cavalry",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-177033",
+      "pinId": "mg-177033",
+      "panelId": "map-5-base",
+      "x": 0.45255060999999996,
+      "y": 0.63534511,
+      "title": "05.28 Cleanrot Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166073",
+      "pinId": "mg-166073",
+      "panelId": "map-5-base",
+      "x": 0.48377852,
+      "y": 0.63061822,
+      "title": "05.29 Commander O&#x27;Neil",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165726",
+      "pinId": "mg-165726",
+      "panelId": "map-5-base",
+      "x": 0.55820497,
+      "y": 0.53493623,
+      "title": "05.30 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167701",
+      "pinId": "mg-167701",
+      "panelId": "map-5-base",
+      "x": 0.57322242,
+      "y": 0.54414304,
+      "title": "05.31 Cerulean Tear Scarab",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167984",
+      "pinId": "mg-167984",
+      "panelId": "map-5-base",
+      "x": 0.55549936,
+      "y": 0.54436169,
+      "title": "05.32 Spelldrake Talisman +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166727",
+      "pinId": "mg-166727",
+      "panelId": "map-5-base",
+      "x": 0.62606081,
+      "y": 0.58336688,
+      "title": "05.33 Prosthesis-Wearer Heirloom",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165584",
+      "pinId": "mg-165584",
+      "panelId": "map-5-base",
+      "x": 0.62996986,
+      "y": 0.5934773400000001,
+      "title": "05.34 Sacred Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167884",
+      "pinId": "mg-167884",
+      "panelId": "map-5-base",
+      "x": 0.49637790000000004,
+      "y": 0.48163567,
+      "title": "05.35 Faithful&#x27;s Canvas Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169712",
+      "pinId": "mg-169712",
+      "panelId": "map-5-base",
+      "x": 0.51626553,
+      "y": 0.48063701999999997,
+      "title": "05.36 Somberstone Miner&#x27;s Bell Bearing [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167582",
+      "pinId": "mg-167582",
+      "panelId": "map-5-base",
+      "x": 0.51041297,
+      "y": 0.48477426,
+      "title": "05.37 Fallingstar Beast",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167405",
+      "pinId": "mg-167405",
+      "panelId": "map-5-base",
+      "x": 0.44932598,
+      "y": 0.51164338,
+      "title": "05.38 Gold Scarab",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164400",
+      "pinId": "mg-164400",
+      "panelId": "map-5-base",
+      "x": 0.50249557,
+      "y": 0.41848165000000004,
+      "title": "05.39 Map: Dragonbarrow",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179338",
+      "pinId": "mg-179338",
+      "panelId": "map-5-base",
+      "x": 0.32376196,
+      "y": 0.3675017,
+      "title": "05.40 Land of Reeds Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179341",
+      "pinId": "mg-179341",
+      "panelId": "map-5-base",
+      "x": 0.33039865,
+      "y": 0.37434023000000005,
+      "title": "05.41 Ritual Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166847",
+      "pinId": "mg-166847",
+      "panelId": "map-5-base",
+      "x": 0.25161061,
+      "y": 0.27494827,
+      "title": "05.42 Great-Jar&#x27;s Arsenal",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168044",
+      "pinId": "mg-168044",
+      "panelId": "map-5-base",
+      "x": 0.32464540999999997,
+      "y": 0.35842824,
+      "title": "05.43 Bell Bearing Hunter (Isolated Merchant Shack)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166506",
+      "pinId": "mg-166506",
+      "panelId": "map-5-base",
+      "x": 0.71147432,
+      "y": 0.50325455,
+      "title": "05.44 Radagon&#x27;s Soreseal",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166653",
+      "pinId": "mg-166653",
+      "panelId": "map-5-base",
+      "x": 0.7194578,
+      "y": 0.49682502,
+      "title": "05.45 Dectus Medallion (Right)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170234",
+      "pinId": "mg-170234",
+      "panelId": "map-5-base",
+      "x": 0.66081131,
+      "y": 0.51308901,
+      "title": "05.46 Lusat&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167334",
+      "pinId": "mg-167334",
+      "panelId": "map-5-base",
+      "x": 0.7451094899999999,
+      "y": 0.41783501,
+      "title": "05.47 Stonebarb Cracked Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167335",
+      "pinId": "mg-167335",
+      "panelId": "map-5-base",
+      "x": 0.7584269100000001,
+      "y": 0.41850065000000003,
+      "title": "05.48 Opaline Hardtear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-171339",
+      "pinId": "mg-171339",
+      "panelId": "map-5-base",
+      "x": 0.69251418,
+      "y": 0.39274453000000004,
+      "title": "05.49 Guardian Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167918",
+      "pinId": "mg-167918",
+      "panelId": "map-5-base",
+      "x": 0.72982693,
+      "y": 0.38827429,
+      "title": "05.50 Bull-Goat&#x27;s Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167917",
+      "pinId": "mg-167917",
+      "panelId": "map-5-base",
+      "x": 0.74997928,
+      "y": 0.38762728,
+      "title": "05.51 Flamedrake Talisman +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168979",
+      "pinId": "mg-168979",
+      "panelId": "map-5-base",
+      "x": 0.544258,
+      "y": 0.35096171,
+      "title": "05.52 Godskin Apostle Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166668",
+      "pinId": "mg-166668",
+      "panelId": "map-5-base",
+      "x": 0.5393994200000001,
+      "y": 0.35096171,
+      "title": "05.53 Godskin Apostle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167915",
+      "pinId": "mg-167915",
+      "panelId": "map-5-base",
+      "x": 0.86778047,
+      "y": 0.37610918,
+      "title": "05.54 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166617",
+      "pinId": "mg-166617",
+      "panelId": "map-5-base",
+      "x": 0.86390466,
+      "y": 0.28166313,
+      "title": "05.55 Ash of War: Bloodhound&#x27;s Step",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166616",
+      "pinId": "mg-166616",
+      "panelId": "map-5-base",
+      "x": 0.86358428,
+      "y": 0.27139136,
+      "title": "05.56 Night&#x27;s Cavalry",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166013",
+      "pinId": "mg-166013",
+      "panelId": "map-5-base",
+      "x": 0.8071131699999999,
+      "y": 0.27027837,
+      "title": "05.57 Flying Dragon Greyll",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168247",
+      "pinId": "mg-168247",
+      "panelId": "map-5-base",
+      "x": 0.7205731299999999,
+      "y": 0.09449194,
+      "title": "05.58 Ash of War: Beast&#x27;s Roar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167910",
+      "pinId": "mg-167910",
+      "panelId": "map-5-base",
+      "x": 0.68128404,
+      "y": 0.0896127,
+      "title": "05.59 Dragoncrest Shield Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-164368",
+      "pinId": "mg-164368",
+      "panelId": "map-5-base",
+      "x": 0.77416241,
+      "y": 0.15937763,
+      "title": "05.60 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166006",
+      "pinId": "mg-166006",
+      "panelId": "map-5-base",
+      "x": 0.73582285,
+      "y": 0.12946491,
+      "title": "05.61 Black Blade Kindred",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166445",
+      "pinId": "mg-166445",
+      "panelId": "map-5-base",
+      "x": 0.57980384,
+      "y": 0.8872277900000001,
+      "title": "05.62 Arrow&#x27;s Sting Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167610",
+      "pinId": "mg-167610",
+      "panelId": "map-5-base",
+      "x": 0.53819599,
+      "y": 0.88067459,
+      "title": "05.63 Ash of War: Cragblade",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166907",
+      "pinId": "mg-166907",
+      "panelId": "map-5-base",
+      "x": 0.7422829299999999,
+      "y": 0.85479516,
+      "title": "05.64 Red-Hot Whetblade",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166418",
+      "pinId": "mg-166418",
+      "panelId": "map-5-base",
+      "x": 0.7718436599999999,
+      "y": 0.9103873,
+      "title": "05.65 Ash of War: Flaming Strike",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166845",
+      "pinId": "mg-166845",
+      "panelId": "map-5-base",
+      "x": 0.73373597,
+      "y": 0.8688525199999999,
+      "title": "05.66 Armorer&#x27;s Cookbook [4]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166846",
+      "pinId": "mg-166846",
+      "panelId": "map-5-base",
+      "x": 0.7490297499999999,
+      "y": 0.9063737199999999,
+      "title": "05.67 Armorer&#x27;s Cookbook [5]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166176",
+      "pinId": "mg-166176",
+      "panelId": "map-5-base",
+      "x": 0.7769449199999999,
+      "y": 0.83634354,
+      "title": "05.68 Crucible Knight &amp; Misbegotten Warrior",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-radahn",
+      "pinId": "manual-armor-radahn",
+      "panelId": "map-5-base",
+      "x": 0.84228337,
+      "y": 0.6540440599999999,
+      "title": "05.69 General Radahn Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-942442",
+      "pinId": "mg-942442",
+      "panelId": "map-5-base",
+      "x": 0.86305445,
+      "y": 0.5313316499999999,
+      "title": "05.70 Knight Leontiel Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165444",
+      "pinId": "mg-165444",
+      "panelId": "map-5-base",
+      "x": 0.89988102,
+      "y": 0.62432204,
+      "title": "05.71 Starscourge Radahn",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167647",
+      "pinId": "mg-167647",
+      "panelId": "map-7-base",
+      "x": 0.40677398,
+      "y": 0.87938257,
+      "title": "07.01 Godfrey Icon",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166496",
+      "pinId": "mg-166496",
+      "panelId": "map-7-base",
+      "x": 0.29632352,
+      "y": 0.79958643,
+      "title": "07.02 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166770",
+      "pinId": "mg-166770",
+      "panelId": "map-7-base",
+      "x": 0.30670601999999997,
+      "y": 0.75261511,
+      "title": "07.03 Ash of War: Barbaric Roar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168775",
+      "pinId": "mg-168775",
+      "panelId": "map-7-base",
+      "x": 0.25827001,
+      "y": 0.76274166,
+      "title": "07.04 Bull-Goat Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166245",
+      "pinId": "mg-166245",
+      "panelId": "map-7-base",
+      "x": 0.27862017,
+      "y": 0.7782583700000001,
+      "title": "07.05 Magma Wyrm Makar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167547",
+      "pinId": "mg-167547",
+      "panelId": "map-7-base",
+      "x": 0.2842865,
+      "y": 0.6909598200000001,
+      "title": "07.06 Ruler&#x27;s Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167546",
+      "pinId": "mg-167546",
+      "panelId": "map-7-base",
+      "x": 0.28957298000000004,
+      "y": 0.6953638,
+      "title": "07.07 Ruler&#x27;s Robe",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167544",
+      "pinId": "mg-167544",
+      "panelId": "map-7-base",
+      "x": 0.22728384,
+      "y": 0.65373101,
+      "title": "07.08 Ash of War: Sacred Order",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167662",
+      "pinId": "mg-167662",
+      "panelId": "map-7-base",
+      "x": 0.3835521,
+      "y": 0.70633516,
+      "title": "07.09 Greatshield Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167559",
+      "pinId": "mg-167559",
+      "panelId": "map-7-base",
+      "x": 0.34494256,
+      "y": 0.59248494,
+      "title": "07.10 Deathroot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166527",
+      "pinId": "mg-166527",
+      "panelId": "map-7-base",
+      "x": 0.35540983,
+      "y": 0.64412938,
+      "title": "07.11 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167564",
+      "pinId": "mg-167564",
+      "panelId": "map-7-base",
+      "x": 0.33389811,
+      "y": 0.67804218,
+      "title": "07.12 Ritual Sword Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167545",
+      "pinId": "mg-167545",
+      "panelId": "map-7-base",
+      "x": 0.30688906,
+      "y": 0.66270543,
+      "title": "07.13 Ancient Dragon Lansseax",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166523",
+      "pinId": "mg-166523",
+      "panelId": "map-7-base",
+      "x": 0.46083446,
+      "y": 0.64784199,
+      "title": "07.14 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168600",
+      "pinId": "mg-168600",
+      "panelId": "map-7-base",
+      "x": 0.44670690999999996,
+      "y": 0.6357310300000001,
+      "title": "07.15 Perfume Bottle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167894",
+      "pinId": "mg-167894",
+      "panelId": "map-7-base",
+      "x": 0.43571197,
+      "y": 0.74310322,
+      "title": "07.16 Ash of War: Shared Order",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170309",
+      "pinId": "mg-170309",
+      "panelId": "map-7-base",
+      "x": 0.4254418,
+      "y": 0.75230826,
+      "title": "07.17 Ash of War: Earthshaker",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167893",
+      "pinId": "mg-167893",
+      "panelId": "map-7-base",
+      "x": 0.43087608000000005,
+      "y": 0.7494916,
+      "title": "07.18 Night&#x27;s Cavalry",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170536",
+      "pinId": "mg-170536",
+      "panelId": "map-7-base",
+      "x": 0.53330212,
+      "y": 0.46972382,
+      "title": "07.19 Tree Surcoat",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168063",
+      "pinId": "mg-168063",
+      "panelId": "map-7-base",
+      "x": 0.53314716,
+      "y": 0.46533285999999996,
+      "title": "07.20 Ancient Dragon Apostle&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167318",
+      "pinId": "mg-167318",
+      "panelId": "map-7-base",
+      "x": 0.56128254,
+      "y": 0.39913223000000003,
+      "title": "07.21 Crimsonspill Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-182163",
+      "pinId": "mg-182163",
+      "panelId": "map-7-base",
+      "x": 0.56507661,
+      "y": 0.39886349000000004,
+      "title": "07.22 Speckled Hardtear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167997",
+      "pinId": "mg-167997",
+      "panelId": "map-7-base",
+      "x": 0.56911703,
+      "y": 0.37712486,
+      "title": "07.23 Ash of War: Golden Slam",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166805",
+      "pinId": "mg-166805",
+      "panelId": "map-7-base",
+      "x": 0.56112069,
+      "y": 0.37064722000000005,
+      "title": "07.24 Nomadic Warrior&#x27;s Cookbook [19]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-great-stars-2",
+      "pinId": "manual-great-stars-2",
+      "panelId": "map-7-base",
+      "x": 0.48397208999999997,
+      "y": 0.3709671,
+      "title": "07.25 Great Stars — second copy",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167596",
+      "pinId": "mg-167596",
+      "panelId": "map-7-base",
+      "x": 0.6493346699999999,
+      "y": 0.32988432,
+      "title": "07.26 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168218",
+      "pinId": "mg-168218",
+      "panelId": "map-7-base",
+      "x": 0.63267315,
+      "y": 0.18747132,
+      "title": "07.27 Celebrant&#x27;s Skull",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-192668",
+      "pinId": "mg-192668",
+      "panelId": "map-7-base",
+      "x": 0.65523358,
+      "y": 0.19082545,
+      "title": "07.28 Blue Festive Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-192669",
+      "pinId": "mg-192669",
+      "panelId": "map-7-base",
+      "x": 0.6582533599999999,
+      "y": 0.19082545,
+      "title": "07.29 Festive Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166231",
+      "pinId": "mg-166231",
+      "panelId": "map-7-base",
+      "x": 0.65013015,
+      "y": 0.15175264,
+      "title": "07.30 Godskin Apostle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166729",
+      "pinId": "mg-166729",
+      "panelId": "map-7-base",
+      "x": 0.42827854000000004,
+      "y": 0.2782012,
+      "title": "07.31 Perfume Bottle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166747",
+      "pinId": "mg-166747",
+      "panelId": "map-7-base",
+      "x": 0.39734872000000004,
+      "y": 0.23327801999999997,
+      "title": "07.32 Valkyrie&#x27;s Prosthesis",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-192672",
+      "pinId": "mg-192672",
+      "panelId": "map-7-base",
+      "x": 0.42341457,
+      "y": 0.26132779,
+      "title": "07.33 Depraved Perfumer Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166782",
+      "pinId": "mg-166782",
+      "panelId": "map-7-base",
+      "x": 0.36092145999999997,
+      "y": 0.24505601,
+      "title": "07.34 Marais Robe &amp; Marais Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167323",
+      "pinId": "mg-167323",
+      "panelId": "map-7-base",
+      "x": 0.41031480000000004,
+      "y": 0.2406776,
+      "title": "07.35 Elemer of the Briar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-briar",
+      "pinId": "manual-armor-briar",
+      "panelId": "map-7-base",
+      "x": 0.41371470000000005,
+      "y": 0.23165204,
+      "title": "07.36 Briar Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166725",
+      "pinId": "mg-166725",
+      "panelId": "map-7-base",
+      "x": 0.41424264,
+      "y": 0.22357405,
+      "title": "07.37 Perfumer&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168081",
+      "pinId": "mg-168081",
+      "panelId": "map-7-base",
+      "x": 0.56474576,
+      "y": 0.51335404,
+      "title": "07.38 Somberstone Miner&#x27;s Bell Bearing [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168082",
+      "pinId": "mg-168082",
+      "panelId": "map-7-base",
+      "x": 0.5722282,
+      "y": 0.51226607,
+      "title": "07.39 Arsenal Charm +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-193303",
+      "pinId": "mg-193303",
+      "panelId": "map-7-base",
+      "x": 0.56723046,
+      "y": 0.50633845,
+      "title": "07.40 Smithing Stone [5] x6",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168763",
+      "pinId": "mg-168763",
+      "panelId": "map-7-base",
+      "x": 0.37776603000000003,
+      "y": 0.47667572999999996,
+      "title": "07.41 Troll’s Hammer",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168762",
+      "pinId": "mg-168762",
+      "panelId": "map-7-base",
+      "x": 0.37932864,
+      "y": 0.45694705999999996,
+      "title": "07.42 Boltdrake Talisman +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168761",
+      "pinId": "mg-168761",
+      "panelId": "map-7-base",
+      "x": 0.38686034999999996,
+      "y": 0.47928733,
+      "title": "07.43 Great Club",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166524",
+      "pinId": "mg-166524",
+      "panelId": "map-7-base",
+      "x": 0.43334674,
+      "y": 0.51864142,
+      "title": "07.44 Sacred Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168072",
+      "pinId": "mg-168072",
+      "panelId": "map-7-base",
+      "x": 0.44243418,
+      "y": 0.5345161199999999,
+      "title": "07.45 Purifying Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168764",
+      "pinId": "mg-168764",
+      "panelId": "map-7-base",
+      "x": 0.4061618,
+      "y": 0.42720762,
+      "title": "07.46 Crepus&#x27;s Vial",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168083",
+      "pinId": "mg-168083",
+      "panelId": "map-7-base",
+      "x": 0.5167884,
+      "y": 0.17367028,
+      "title": "07.47 Battlemage Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167657",
+      "pinId": "mg-167657",
+      "panelId": "map-7-base",
+      "x": 0.49691691,
+      "y": 0.27039194,
+      "title": "07.48 Great Stars",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168216",
+      "pinId": "mg-168216",
+      "panelId": "map-7-base",
+      "x": 0.52365842,
+      "y": 0.31357443,
+      "title": "07.49 Radiant Gold Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166232",
+      "pinId": "mg-166232",
+      "panelId": "map-7-base",
+      "x": 0.5470424,
+      "y": 0.12061743,
+      "title": "07.50 Noble&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166644",
+      "pinId": "mg-166644",
+      "panelId": "map-7-base",
+      "x": 0.54476167,
+      "y": 0.33245781,
+      "title": "07.51 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167876",
+      "pinId": "mg-167876",
+      "panelId": "map-7-base",
+      "x": 0.5045824799999999,
+      "y": 0.58605821,
+      "title": "07.52 Amber Starlight Shard",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166856",
+      "pinId": "mg-166856",
+      "panelId": "map-7-base",
+      "x": 0.5087918100000001,
+      "y": 0.55162016,
+      "title": "07.53 Dragoncrest Shield Talisman +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167675",
+      "pinId": "mg-167675",
+      "panelId": "map-7-base",
+      "x": 0.50682789,
+      "y": 0.54372116,
+      "title": "07.54 Crimson Seed Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167658",
+      "pinId": "mg-167658",
+      "panelId": "map-7-base",
+      "x": 0.53619503,
+      "y": 0.62299287,
+      "title": "07.55 Ash of War: Lightning Ram",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167659",
+      "pinId": "mg-167659",
+      "panelId": "map-7-base",
+      "x": 0.5080387199999999,
+      "y": 0.63153161,
+      "title": "07.56 Sacred Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165653",
+      "pinId": "mg-165653",
+      "panelId": "map-7-base",
+      "x": 0.46802843000000005,
+      "y": 0.58470118,
+      "title": "07.57 Map: Altus Plateau",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168510",
+      "pinId": "mg-168510",
+      "panelId": "map-7-base",
+      "x": 0.5941762,
+      "y": 0.59621049,
+      "title": "07.58 Ancient Dragon Lansseax",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165652",
+      "pinId": "mg-165652",
+      "panelId": "map-7-base",
+      "x": 0.65154494,
+      "y": 0.71606513,
+      "title": "07.59 Map: Leyndell, Royal Capital",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166423",
+      "pinId": "mg-166423",
+      "panelId": "map-7-base",
+      "x": 0.64549848,
+      "y": 0.70588743,
+      "title": "07.60 2x Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167588",
+      "pinId": "mg-167588",
+      "panelId": "map-7-base",
+      "x": 0.6412326500000001,
+      "y": 0.78508194,
+      "title": "07.61 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169444",
+      "pinId": "mg-169444",
+      "panelId": "map-7-base",
+      "x": 0.60344667,
+      "y": 0.6821007099999999,
+      "title": "07.62 Perfume bottle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167587",
+      "pinId": "mg-167587",
+      "panelId": "map-7-base",
+      "x": 0.64996829,
+      "y": 0.81487251,
+      "title": "07.63 Giant-Crusher",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167584",
+      "pinId": "mg-167584",
+      "panelId": "map-7-base",
+      "x": 0.60864865,
+      "y": 0.7148613699999999,
+      "title": "07.64 Tree Sentinel Duo",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167585",
+      "pinId": "mg-167585",
+      "panelId": "map-7-base",
+      "x": 0.5954784200000001,
+      "y": 0.7735084600000001,
+      "title": "07.65 Fallingstar Beast",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168000",
+      "pinId": "mg-168000",
+      "panelId": "map-7-base",
+      "x": 0.70365555,
+      "y": 0.49283219,
+      "title": "07.66 Viridian Amber Medallion +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-940289",
+      "pinId": "mg-940289",
+      "panelId": "map-7-base",
+      "x": 0.7785657899999999,
+      "y": 0.49310092,
+      "title": "07.67 Spectral Steed Attire: Funereal Knight",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166522",
+      "pinId": "mg-166522",
+      "panelId": "map-7-base",
+      "x": 0.6997629399999999,
+      "y": 0.5703752,
+      "title": "07.68 2x Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168020",
+      "pinId": "mg-168020",
+      "panelId": "map-7-base",
+      "x": 0.73362797,
+      "y": 0.59947488,
+      "title": "07.69 Ash of War: Golden Parry",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179351",
+      "pinId": "mg-179351",
+      "panelId": "map-7-base",
+      "x": 0.72748297,
+      "y": 0.40431685,
+      "title": "07.70 Perfume Bottle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179355",
+      "pinId": "mg-179355",
+      "panelId": "map-7-base",
+      "x": 0.72370983,
+      "y": 0.40623756,
+      "title": "07.71 Prophet Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167995",
+      "pinId": "mg-167995",
+      "panelId": "map-7-base",
+      "x": 0.70309928,
+      "y": 0.34204641,
+      "title": "07.72 Ash of War: Lightning Slash",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167181",
+      "pinId": "mg-167181",
+      "panelId": "map-7-base",
+      "x": 0.81321225,
+      "y": 0.36232558,
+      "title": "07.73 Winged Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167008",
+      "pinId": "mg-167008",
+      "panelId": "map-7-base",
+      "x": 0.8339986899999999,
+      "y": 0.39475382000000003,
+      "title": "07.74 Twiggy Cracked Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-182162",
+      "pinId": "mg-182162",
+      "panelId": "map-7-base",
+      "x": 0.84078421,
+      "y": 0.39475382000000003,
+      "title": "07.75 Crimson Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169467",
+      "pinId": "mg-169467",
+      "panelId": "map-7-base",
+      "x": 0.7367182099999999,
+      "y": 0.41523755,
+      "title": "07.76 Bell Bearing Hunter (Hermit Merchant Shack)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166643",
+      "pinId": "mg-166643",
+      "panelId": "map-7-base",
+      "x": 0.7182053500000001,
+      "y": 0.8012253800000001,
+      "title": "07.77 Smithing-Stone Miner&#x27;s Bell Bearing [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168018",
+      "pinId": "mg-168018",
+      "panelId": "map-7-base",
+      "x": 0.71008213,
+      "y": 0.73990251,
+      "title": "07.78 Ash of War: Prayerful Strike",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168148",
+      "pinId": "mg-168148",
+      "panelId": "map-7-base",
+      "x": 0.7027122699999999,
+      "y": 0.84424093,
+      "title": "07.79 Missionary&#x27;s Cookbook [4]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170252",
+      "pinId": "mg-170252",
+      "panelId": "map-7-base",
+      "x": 0.91145695,
+      "y": 0.62236517,
+      "title": "07.80 Crucible Feather Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167537",
+      "pinId": "mg-167537",
+      "panelId": "map-7-base",
+      "x": 0.9161169499999999,
+      "y": 0.61971545,
+      "title": "07.81 Crucible Axe Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168988",
+      "pinId": "mg-168988",
+      "panelId": "map-7-base",
+      "x": 0.9070292600000001,
+      "y": 0.6262061099999999,
+      "title": "07.82 Tree Sentinel Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-171009",
+      "pinId": "mg-171009",
+      "panelId": "map-7-base",
+      "x": 0.90617048,
+      "y": 0.59769553,
+      "title": "07.83 2x Smithing Stone [6]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167535",
+      "pinId": "mg-167535",
+      "panelId": "map-7-base",
+      "x": 0.9159548399999999,
+      "y": 0.62851039,
+      "title": "07.84 Crucible Knight &amp; Crucible Knight Ordovis",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-175106",
+      "pinId": "mg-175106",
+      "panelId": "map-7-base",
+      "x": 0.93099045,
+      "y": 0.54386204,
+      "title": "07.85 Ritual Pot x2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167539",
+      "pinId": "mg-167539",
+      "panelId": "map-7-base",
+      "x": 0.93541814,
+      "y": 0.5625403800000001,
+      "title": "07.86 Cracked Pot x 4",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168656",
+      "pinId": "mg-168656",
+      "panelId": "map-7-base",
+      "x": 0.9361783800000001,
+      "y": 0.53738392,
+      "title": "07.87 Perfumer&#x27;s Cookbook [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167178",
+      "pinId": "mg-167178",
+      "panelId": "map-7-base",
+      "x": 0.90317188,
+      "y": 0.53013771,
+      "title": "07.88 Dragon Greatclaw",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167180",
+      "pinId": "mg-167180",
+      "panelId": "map-7-base",
+      "x": 0.8997650899999999,
+      "y": 0.53058593,
+      "title": "07.89 Draconic Tree Sentinel",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-175958",
+      "pinId": "mg-175958",
+      "panelId": "map-7-base",
+      "x": 0.8341184199999999,
+      "y": 0.52505538,
+      "title": "07.90 Blackguard&#x27;s Iron Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170491",
+      "pinId": "mg-170491",
+      "panelId": "map-7-base",
+      "x": 0.83373115,
+      "y": 0.51946066,
+      "title": "07.91 Ash of War: Braggart&#x27;s Roar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169028",
+      "pinId": "mg-169028",
+      "panelId": "map-7-base",
+      "x": 0.06382162,
+      "y": 0.8669261699999999,
+      "title": "07.93 Magic Scorpion Charm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-manor-start",
+      "pinId": "manual-manor-start",
+      "panelId": "map-8-base",
+      "x": 0.46704272,
+      "y": 0.48285187999999996,
+      "title": "08.01 Manor: accept contracts, delay Rykard",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168169",
+      "pinId": "mg-168169",
+      "panelId": "map-8-base",
+      "x": 0.7189487200000001,
+      "y": 0.7304475600000001,
+      "title": "08.02 Raptor&#x27;s Black Feathers",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168170",
+      "pinId": "mg-168170",
+      "panelId": "map-8-base",
+      "x": 0.7186478099999999,
+      "y": 0.74076371,
+      "title": "08.03 Skeletal Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168173",
+      "pinId": "mg-168173",
+      "panelId": "map-8-base",
+      "x": 0.7189487200000001,
+      "y": 0.7514041899999999,
+      "title": "08.04 Black Hood",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168165",
+      "pinId": "mg-168165",
+      "panelId": "map-8-base",
+      "x": 0.81007633,
+      "y": 0.66516353,
+      "title": "08.05 Pearldrake Talisman +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166677",
+      "pinId": "mg-166677",
+      "panelId": "map-8-base",
+      "x": 0.7435992899999999,
+      "y": 0.76697815,
+      "title": "08.06 Concealing Veil",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169389",
+      "pinId": "mg-169389",
+      "panelId": "map-8-base",
+      "x": 0.8006541300000001,
+      "y": 0.62850674,
+      "title": "08.07 Ancient Dragon Apostle&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168167",
+      "pinId": "mg-168167",
+      "panelId": "map-8-base",
+      "x": 0.81785117,
+      "y": 0.62874082,
+      "title": "08.08 Lightning Scorpion Charm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168286",
+      "pinId": "mg-168286",
+      "panelId": "map-8-base",
+      "x": 0.62378325,
+      "y": 0.41547938,
+      "title": "08.09 Mushroom Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170220",
+      "pinId": "mg-170220",
+      "panelId": "map-8-base",
+      "x": 0.62131258,
+      "y": 0.40226393,
+      "title": "08.10 Kindred of Rot&#x27;s Exultation",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167811",
+      "pinId": "mg-167811",
+      "panelId": "map-8-base",
+      "x": 0.64138247,
+      "y": 0.36416665000000004,
+      "title": "08.11 Leaden Hardtear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167810",
+      "pinId": "mg-167810",
+      "panelId": "map-8-base",
+      "x": 0.62414536,
+      "y": 0.36513897,
+      "title": "08.12 Cerulean Hidden Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168023",
+      "pinId": "mg-168023",
+      "panelId": "map-8-base",
+      "x": 0.21483508,
+      "y": 0.43206161000000004,
+      "title": "08.13 Prelate&#x27;s Inferno Crozier",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-171196",
+      "pinId": "mg-171196",
+      "panelId": "map-8-base",
+      "x": 0.19526719,
+      "y": 0.43994732,
+      "title": "08.14 Fire Prelate Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168024",
+      "pinId": "mg-168024",
+      "panelId": "map-8-base",
+      "x": 0.18214883,
+      "y": 0.45750119,
+      "title": "08.15 Fire Scorpion Charm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167525",
+      "pinId": "mg-167525",
+      "panelId": "map-8-base",
+      "x": 0.18889927,
+      "y": 0.41416508999999996,
+      "title": "08.16 Armorer&#x27;s Cookbook [7]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167397",
+      "pinId": "mg-167397",
+      "panelId": "map-8-base",
+      "x": 0.4522362,
+      "y": 0.78518068,
+      "title": "08.17 Omenkiller Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168061",
+      "pinId": "mg-168061",
+      "panelId": "map-8-base",
+      "x": 0.42411097,
+      "y": 0.78788117,
+      "title": "08.18 Perfumer&#x27;s Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167395",
+      "pinId": "mg-167395",
+      "panelId": "map-8-base",
+      "x": 0.44146829,
+      "y": 0.83037116,
+      "title": "08.19 Perfumer&#x27;s Cookbook [1]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167396",
+      "pinId": "mg-167396",
+      "panelId": "map-8-base",
+      "x": 0.39620576999999996,
+      "y": 0.7863327999999999,
+      "title": "08.20 Perfume Bottle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-172697",
+      "pinId": "mg-172697",
+      "panelId": "map-8-base",
+      "x": 0.385016,
+      "y": 0.81107079,
+      "title": "08.21 Perfume Bottle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168986",
+      "pinId": "mg-168986",
+      "panelId": "map-8-base",
+      "x": 0.6678202799999999,
+      "y": 0.57910268,
+      "title": "08.22 Azur’s Glintstone Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167985",
+      "pinId": "mg-167985",
+      "panelId": "map-8-base",
+      "x": 0.66890515,
+      "y": 0.53765692,
+      "title": "08.23 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170542",
+      "pinId": "mg-170542",
+      "panelId": "map-8-base",
+      "x": 0.6494982899999999,
+      "y": 0.29432775,
+      "title": "08.24 Confessor Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170151",
+      "pinId": "mg-170151",
+      "panelId": "map-8-base",
+      "x": 0.66665525,
+      "y": 0.28485771,
+      "title": "08.25 Nomadic Warrior&#x27;s Cookbook [20]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167365",
+      "pinId": "mg-167365",
+      "panelId": "map-8-base",
+      "x": 0.50850781,
+      "y": 0.35899976,
+      "title": "08.26 Full-Grown Fallingstar Beast",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165651",
+      "pinId": "mg-165651",
+      "panelId": "map-8-base",
+      "x": 0.35522301,
+      "y": 0.41720756000000003,
+      "title": "08.27 Map: Mt. Gelmir",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166526",
+      "pinId": "mg-166526",
+      "panelId": "map-8-base",
+      "x": 0.31926172999999997,
+      "y": 0.29740617,
+      "title": "08.28 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167368",
+      "pinId": "mg-167368",
+      "panelId": "map-8-base",
+      "x": 0.60640552,
+      "y": 0.16962884,
+      "title": "08.29 Jar Cannon",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167214",
+      "pinId": "mg-167214",
+      "panelId": "map-8-base",
+      "x": 0.73048054,
+      "y": 0.50816582,
+      "title": "08.30 Deathroot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168142",
+      "pinId": "mg-168142",
+      "panelId": "map-8-base",
+      "x": 0.7487023700000001,
+      "y": 0.5097143,
+      "title": "08.31 Bloodhound Knight Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168139",
+      "pinId": "mg-168139",
+      "panelId": "map-8-base",
+      "x": 0.7497063799999999,
+      "y": 0.51711419,
+      "title": "08.32 Gelmir Knight set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170149",
+      "pinId": "mg-170149",
+      "panelId": "map-8-base",
+      "x": 0.46204017999999997,
+      "y": 0.4959228,
+      "title": "08.33 Nomadic Warrior&#x27;s Cookbook [21]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-175874",
+      "pinId": "mg-175874",
+      "panelId": "map-8-base",
+      "x": 0.45275861,
+      "y": 0.48821689999999995,
+      "title": "08.34 Perfume Bottle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168981",
+      "pinId": "mg-168981",
+      "panelId": "map-8-base",
+      "x": 0.45121180000000005,
+      "y": 0.51983233,
+      "title": "08.35 Commoner&#x27;s Headband",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-175136",
+      "pinId": "mg-175136",
+      "panelId": "map-8-base",
+      "x": 0.42328693,
+      "y": 0.46212867,
+      "title": "08.36 Ash of War: Royal Knight&#x27;s Resolve",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179317",
+      "pinId": "mg-179317",
+      "panelId": "map-8-base",
+      "x": 0.41539187,
+      "y": 0.48672281,
+      "title": "08.37 Ash of War: Eruption",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179318",
+      "pinId": "mg-179318",
+      "panelId": "map-8-base",
+      "x": 0.41581372,
+      "y": 0.49329423,
+      "title": "08.38 Ash of War: Assassin&#x27;s Gambit",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168970",
+      "pinId": "mg-168970",
+      "panelId": "map-8-base",
+      "x": 0.47035783000000003,
+      "y": 0.53124767,
+      "title": "08.39 Eye Surcoat",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-171764",
+      "pinId": "mg-171764",
+      "panelId": "map-8-base",
+      "x": 0.37945099,
+      "y": 0.48879295999999994,
+      "title": "08.40 Dagger Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168980",
+      "pinId": "mg-168980",
+      "panelId": "map-8-base",
+      "x": 0.31435974,
+      "y": 0.60922401,
+      "title": "08.41 Albinauric Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-309116",
+      "pinId": "mg-309116",
+      "panelId": "map-8-base",
+      "x": 0.25617995,
+      "y": 0.60077989,
+      "title": "08.42 Jar Helmet",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168612",
+      "pinId": "mg-168612",
+      "panelId": "map-8-base",
+      "x": 0.27490338999999997,
+      "y": 0.55195256,
+      "title": "08.43 Crimson Amber Medallion +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167377",
+      "pinId": "mg-167377",
+      "panelId": "map-8-base",
+      "x": 0.22361392,
+      "y": 0.60321101,
+      "title": "08.44 Magma Wyrm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168772",
+      "pinId": "mg-168772",
+      "panelId": "map-8-base",
+      "x": 0.50141634,
+      "y": 0.6160838900000001,
+      "title": "08.45 Serpent&#x27;s Amnion",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-192667",
+      "pinId": "mg-192667",
+      "panelId": "map-8-base",
+      "x": 0.47805179000000003,
+      "y": 0.62771491,
+      "title": "08.46 Blackflame Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168982",
+      "pinId": "mg-168982",
+      "panelId": "map-8-base",
+      "x": 0.49356140000000004,
+      "y": 0.57933676,
+      "title": "08.47 Crimson Tear Scarab",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168774",
+      "pinId": "mg-168774",
+      "panelId": "map-8-base",
+      "x": 0.50778504,
+      "y": 0.58048956,
+      "title": "08.48 Missionary&#x27;s Cookbook [6]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168177",
+      "pinId": "mg-168177",
+      "panelId": "map-8-base",
+      "x": 0.4813465,
+      "y": 0.61386913,
+      "title": "08.49 Godskin Noble",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-177172",
+      "pinId": "mg-177172",
+      "panelId": "map-8-base",
+      "x": 0.52548408,
+      "y": 0.52836669,
+      "title": "08.50 Tanith&#x27;s Crucible Knight",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168176",
+      "pinId": "mg-168176",
+      "panelId": "map-8-base",
+      "x": 0.6326232900000001,
+      "y": 0.6451249400000001,
+      "title": "08.51 Errant Sorcerer Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168175",
+      "pinId": "mg-168175",
+      "panelId": "map-8-base",
+      "x": 0.6463646,
+      "y": 0.67413011,
+      "title": "08.52 Hierodas Glintstone Crown",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-211730",
+      "pinId": "mg-211730",
+      "panelId": "map-9-base",
+      "x": 0.45274323000000005,
+      "y": 0.40117044999999996,
+      "title": "09.01 Cracked Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167142",
+      "pinId": "mg-167142",
+      "panelId": "map-9-base",
+      "x": 0.44140047000000004,
+      "y": 0.36045136,
+      "title": "09.02 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167131",
+      "pinId": "mg-167131",
+      "panelId": "map-9-base",
+      "x": 0.42774717,
+      "y": 0.46654227,
+      "title": "09.03 Lionel&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167129",
+      "pinId": "mg-167129",
+      "panelId": "map-9-base",
+      "x": 0.41956304000000005,
+      "y": 0.465505,
+      "title": "09.04 Deathbed Dress",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167130",
+      "pinId": "mg-167130",
+      "panelId": "map-9-base",
+      "x": 0.43448886000000003,
+      "y": 0.44377045000000004,
+      "title": "09.05 Omensmirk Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168146",
+      "pinId": "mg-168146",
+      "panelId": "map-9-base",
+      "x": 0.41882105000000003,
+      "y": 0.42119227000000004,
+      "title": "09.06 Ash of War: Thunderbolt",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170250",
+      "pinId": "mg-170250",
+      "panelId": "map-9-base",
+      "x": 0.46518782000000003,
+      "y": 0.54334864,
+      "title": "09.07 Lord of Blood&#x27;s Exultation",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167311",
+      "pinId": "mg-167311",
+      "panelId": "map-9-base",
+      "x": 0.44788764999999997,
+      "y": 0.5647449999999999,
+      "title": "09.08 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-191502",
+      "pinId": "mg-191502",
+      "panelId": "map-9-base",
+      "x": 0.42884900000000004,
+      "y": 0.56129591,
+      "title": "09.09 Battle Hammer",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168402",
+      "pinId": "mg-168402",
+      "panelId": "map-9-base",
+      "x": 0.47784463000000005,
+      "y": 0.5515259100000001,
+      "title": "09.10 Page Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176588",
+      "pinId": "mg-176588",
+      "panelId": "map-9-base",
+      "x": 0.40451034999999996,
+      "y": 0.51350864,
+      "title": "09.11 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-175357",
+      "pinId": "mg-175357",
+      "panelId": "map-9-base",
+      "x": 0.48942037,
+      "y": 0.5197804500000001,
+      "title": "09.12 Haligdrake Talisman +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168413",
+      "pinId": "mg-168413",
+      "panelId": "map-9-base",
+      "x": 0.37321779,
+      "y": 0.502485,
+      "title": "09.13 Raging Wolf Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168157",
+      "pinId": "mg-168157",
+      "panelId": "map-9-base",
+      "x": 0.37921749,
+      "y": 0.5314077300000001,
+      "title": "09.14 Alberich&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167210",
+      "pinId": "mg-167210",
+      "panelId": "map-9-base",
+      "x": 0.39102621,
+      "y": 0.5562540899999999,
+      "title": "09.15 Sanctified Whetblade",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167722",
+      "pinId": "mg-167722",
+      "panelId": "map-9-base",
+      "x": 0.32689331000000005,
+      "y": 0.65199591,
+      "title": "09.16 Ritual Shield Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-192673",
+      "pinId": "mg-192673",
+      "panelId": "map-9-base",
+      "x": 0.35375548,
+      "y": 0.66545682,
+      "title": "09.17 Duelist Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167205",
+      "pinId": "mg-167205",
+      "panelId": "map-9-base",
+      "x": 0.51674926,
+      "y": 0.62329045,
+      "title": "09.18 Talisman Pouch",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170253",
+      "pinId": "mg-170253",
+      "panelId": "map-9-base",
+      "x": 0.48111013,
+      "y": 0.63371136,
+      "title": "09.19 Crucible Scale Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-380843",
+      "pinId": "mg-380843",
+      "panelId": "map-9-base",
+      "x": 0.52128575,
+      "y": 0.69092955,
+      "title": "09.20 Guardian Garb (Full Bloom)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-177442",
+      "pinId": "mg-177442",
+      "panelId": "map-9-base",
+      "x": 0.43684245,
+      "y": 0.6955849999999999,
+      "title": "09.21 Goldmask Armor Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167693",
+      "pinId": "mg-167693",
+      "panelId": "map-9-base",
+      "x": 0.52753995,
+      "y": 0.62201136,
+      "title": "09.22 Godfrey, First Elden Lord",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168039",
+      "pinId": "mg-168039",
+      "panelId": "map-9-base",
+      "x": 0.5918858300000001,
+      "y": 0.47947227,
+      "title": "09.23 Upper-Class Robe",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167176",
+      "pinId": "mg-167176",
+      "panelId": "map-9-base",
+      "x": 0.7164417000000001,
+      "y": 0.48229408999999995,
+      "title": "09.24 Perfume Bottle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167202",
+      "pinId": "mg-167202",
+      "panelId": "map-9-base",
+      "x": 0.67049936,
+      "y": 0.66936409,
+      "title": "09.25 Rold Medallion",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167374",
+      "pinId": "mg-167374",
+      "panelId": "map-9-base",
+      "x": 0.63638649,
+      "y": 0.61812773,
+      "title": "09.26 Morgott, the Omen King",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168147",
+      "pinId": "mg-168147",
+      "panelId": "map-9-base",
+      "x": 0.51369597,
+      "y": 0.42271136,
+      "title": "09.27 Erdtree Avatar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167016",
+      "pinId": "mg-167016",
+      "panelId": "map-9-base",
+      "x": 0.5735676399999999,
+      "y": 0.47213864,
+      "title": "09.28 Perfume Bottle",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-175353",
+      "pinId": "mg-175353",
+      "panelId": "map-9-base",
+      "x": 0.57206214,
+      "y": 0.40170136,
+      "title": "09.29 Ritual Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168987",
+      "pinId": "mg-168987",
+      "panelId": "map-9-base",
+      "x": 0.60447882,
+      "y": 0.41810409,
+      "title": "09.30 Imp Head (Corpse)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-171766",
+      "pinId": "mg-171766",
+      "panelId": "map-9-base",
+      "x": 0.74981258,
+      "y": 0.305645,
+      "title": "09.31 Fingerprint Stone Shield",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170150",
+      "pinId": "mg-170150",
+      "panelId": "map-9-base",
+      "x": 0.77010146,
+      "y": 0.304415,
+      "title": "09.32 Frenzied&#x27;s Cookbook [2]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-173004",
+      "pinId": "mg-173004",
+      "panelId": "map-9-base",
+      "x": 0.7577414400000001,
+      "y": 0.32004591,
+      "title": "09.33 Nomadic Merchant Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170251",
+      "pinId": "mg-170251",
+      "panelId": "map-9-base",
+      "x": 0.7181594200000001,
+      "y": 0.30689955,
+      "title": "09.34 Erdtree&#x27;s Favor +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168401",
+      "pinId": "mg-168401",
+      "panelId": "map-9-base",
+      "x": 0.77222207,
+      "y": 0.44642409,
+      "title": "09.35 Erdtree Surcoat",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167175",
+      "pinId": "mg-167175",
+      "panelId": "map-9-base",
+      "x": 0.8077758500000001,
+      "y": 0.44114136000000004,
+      "title": "09.36 Flamedrake Talisman +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168657",
+      "pinId": "mg-168657",
+      "panelId": "map-9-base",
+      "x": 0.70548108,
+      "y": 0.33258955,
+      "title": "09.37 Mohg, the Omen",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165368",
+      "pinId": "mg-165368",
+      "panelId": "map-9-base",
+      "x": 0.19222415,
+      "y": 0.54358955,
+      "title": "09.38 Blessed Dew Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-capital-lock",
+      "pinId": "manual-capital-lock",
+      "panelId": "map-9-base",
+      "x": 0.44568322000000005,
+      "y": 0.5271377300000001,
+      "title": "09.41 Capital lockout audit",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-180903",
+      "pinId": "mg-180903",
+      "panelId": "map-10-base",
+      "x": 0.09592337000000001,
+      "y": 0.08278719000000001,
+      "title": "10.02 Carian Inverted Statue",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169305",
+      "pinId": "mg-169305",
+      "panelId": "map-10-base",
+      "x": 0.8993264999999999,
+      "y": 0.62203808,
+      "title": "10.03 Cursemark of Death",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169303",
+      "pinId": "mg-169303",
+      "panelId": "map-10-base",
+      "x": 0.90407663,
+      "y": 0.62657217,
+      "title": "10.04 Stargazer Heirloom",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-177447",
+      "pinId": "mg-177447",
+      "panelId": "map-10-base",
+      "x": 0.21661684,
+      "y": 0.50751062,
+      "title": "10.16 Dark Moon Ring",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168159",
+      "pinId": "mg-168159",
+      "panelId": "map-10-base",
+      "x": 0.23401005000000002,
+      "y": 0.9172128100000001,
+      "title": "10.26 Cerulean Amber Medallion +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167576",
+      "pinId": "mg-167576",
+      "panelId": "map-10-base",
+      "x": 0.19370152000000002,
+      "y": 0.87260211,
+      "title": "10.27 Glintstone Dragon Adula (2nd Location)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167534",
+      "pinId": "mg-167534",
+      "panelId": "map-12-base",
+      "x": 0.5872391,
+      "y": 0.49770039,
+      "title": "12.01 Official&#x27;s Attire",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179359",
+      "pinId": "mg-179359",
+      "panelId": "map-12-base",
+      "x": 0.38639151,
+      "y": 0.35611708999999997,
+      "title": "12.02 Consort&#x27;s Trousers",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168971",
+      "pinId": "mg-168971",
+      "panelId": "map-12-base",
+      "x": 0.06001953,
+      "y": 0.34817301,
+      "title": "12.03 Consort&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168519",
+      "pinId": "mg-168519",
+      "panelId": "map-12-base",
+      "x": 0.62364116,
+      "y": 0.46854484,
+      "title": "12.04 Night&#x27;s Cavalry",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168782",
+      "pinId": "mg-168782",
+      "panelId": "map-12-base",
+      "x": 0.71882581,
+      "y": 0.37535239,
+      "title": "12.05 Smithing-Stone Miner&#x27;s Bell Bearing [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167160",
+      "pinId": "mg-167160",
+      "panelId": "map-12-base",
+      "x": 0.6834487300000001,
+      "y": 0.44093058999999996,
+      "title": "12.06 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-iron-kasa",
+      "pinId": "manual-armor-iron-kasa",
+      "panelId": "map-12-base",
+      "x": 0.71714681,
+      "y": 0.33171242999999995,
+      "title": "12.07 Iron Kasa / Ronin set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170976",
+      "pinId": "mg-170976",
+      "panelId": "map-12-base",
+      "x": 0.72287993,
+      "y": 0.33150309,
+      "title": "12.08 Ronin&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167664",
+      "pinId": "mg-167664",
+      "panelId": "map-12-base",
+      "x": 0.7160892099999999,
+      "y": 0.34289348,
+      "title": "12.09 Map: Mountaintops of the Giants, West",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170154",
+      "pinId": "mg-170154",
+      "panelId": "map-12-base",
+      "x": 0.79310522,
+      "y": 0.18959946,
+      "title": "12.10 Missionary&#x27;s Cookbook [7]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-179385",
+      "pinId": "mg-179385",
+      "panelId": "map-12-base",
+      "x": 0.79056812,
+      "y": 0.19165279999999998,
+      "title": "12.11 Vagabond Knight Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166218",
+      "pinId": "mg-166218",
+      "panelId": "map-12-base",
+      "x": 0.79868071,
+      "y": 0.16787553,
+      "title": "12.12 Primal Glintstone Blade",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168686",
+      "pinId": "mg-168686",
+      "panelId": "map-12-base",
+      "x": 0.8364186100000001,
+      "y": 0.15695299000000001,
+      "title": "12.13 Crimson Bubbletear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168685",
+      "pinId": "mg-168685",
+      "panelId": "map-12-base",
+      "x": 0.84155808,
+      "y": 0.156942,
+      "title": "12.14 Cerulean Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168010",
+      "pinId": "mg-168010",
+      "panelId": "map-12-base",
+      "x": 0.76788629,
+      "y": 0.13076989,
+      "title": "12.15 Death Rite Bird",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168012",
+      "pinId": "mg-168012",
+      "panelId": "map-12-base",
+      "x": 0.79895894,
+      "y": 0.11428153999999999,
+      "title": "12.16 Deathroot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168013",
+      "pinId": "mg-168013",
+      "panelId": "map-12-base",
+      "x": 0.80700191,
+      "y": 0.08930941,
+      "title": "12.17 Cerulean Amber Medallion +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-veteran",
+      "pinId": "manual-armor-veteran",
+      "panelId": "map-12-base",
+      "x": 0.8198132300000001,
+      "y": 0.06716161999999999,
+      "title": "12.18 Veteran&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167291",
+      "pinId": "mg-167291",
+      "panelId": "map-12-base",
+      "x": 0.81953954,
+      "y": 0.051867869999999996,
+      "title": "12.19 Haligtree Secret Medallion (Left)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167290",
+      "pinId": "mg-167290",
+      "panelId": "map-12-base",
+      "x": 0.81695601,
+      "y": 0.06745893,
+      "title": "12.20 Commander Niall",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169136",
+      "pinId": "mg-169136",
+      "panelId": "map-12-base",
+      "x": 0.8486872599999999,
+      "y": 0.23844218,
+      "title": "12.21 Ash of War: Prelate&#x27;s Charge",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165647",
+      "pinId": "mg-165647",
+      "panelId": "map-12-base",
+      "x": 0.95267556,
+      "y": 0.22124923,
+      "title": "12.22 Sacred Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170315",
+      "pinId": "mg-170315",
+      "panelId": "map-12-base",
+      "x": 0.9579449,
+      "y": 0.21836994,
+      "title": "12.23 Smithing Stone [7] x3",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167201",
+      "pinId": "mg-167201",
+      "panelId": "map-12-base",
+      "x": 0.9493545600000001,
+      "y": 0.20778328999999998,
+      "title": "12.24 Somberstone Miner&#x27;s Bell Bearing [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167134",
+      "pinId": "mg-167134",
+      "panelId": "map-12-base",
+      "x": 0.84358497,
+      "y": 0.27798105,
+      "title": "12.25 Map: Mountaintops of the Giants, East",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167991",
+      "pinId": "mg-167991",
+      "panelId": "map-12-base",
+      "x": 0.85197597,
+      "y": 0.28305145,
+      "title": "12.26 Crimsonwhorl Bubbletear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165748",
+      "pinId": "mg-165748",
+      "panelId": "map-12-base",
+      "x": 0.78984443,
+      "y": 0.37172994000000004,
+      "title": "12.27 Sacred Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168391",
+      "pinId": "mg-168391",
+      "panelId": "map-12-base",
+      "x": 0.80094883,
+      "y": 0.36923613000000005,
+      "title": "12.28 Okina Mask",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169290",
+      "pinId": "mg-169290",
+      "panelId": "map-12-base",
+      "x": 0.8020017199999999,
+      "y": 0.37981718000000003,
+      "title": "12.29 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167882",
+      "pinId": "mg-167882",
+      "panelId": "map-12-base",
+      "x": 0.80313822,
+      "y": 0.38585085999999996,
+      "title": "12.30 Ash of War: Troll&#x27;s Roar",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167990",
+      "pinId": "mg-167990",
+      "panelId": "map-12-base",
+      "x": 0.86686987,
+      "y": 0.32875056999999996,
+      "title": "12.31 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167375",
+      "pinId": "mg-167375",
+      "panelId": "map-12-base",
+      "x": 0.8903679,
+      "y": 0.41098768999999996,
+      "title": "12.32 Fire Giant",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167667",
+      "pinId": "mg-167667",
+      "panelId": "map-12-base",
+      "x": 0.7561186499999999,
+      "y": 0.32731363,
+      "title": "12.33 Deathroot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167665",
+      "pinId": "mg-167665",
+      "panelId": "map-12-base",
+      "x": 0.75821059,
+      "y": 0.32707689,
+      "title": "12.34 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-177444",
+      "pinId": "mg-177444",
+      "panelId": "map-12-base",
+      "x": 0.76203726,
+      "y": 0.32164882,
+      "title": "12.35 Ritual Pot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168386",
+      "pinId": "mg-168386",
+      "panelId": "map-12-base",
+      "x": 0.74327497,
+      "y": 0.25785383,
+      "title": "12.36 Rotten Gravekeeper Cloak",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169009",
+      "pinId": "mg-169009",
+      "panelId": "map-12-base",
+      "x": 0.7313077699999999,
+      "y": 0.32260671,
+      "title": "12.37 Cranial Vessel Candlestand",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168390",
+      "pinId": "mg-168390",
+      "panelId": "map-12-base",
+      "x": 0.74013463,
+      "y": 0.32345444,
+      "title": "12.38 Zamor Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168385",
+      "pinId": "mg-168385",
+      "panelId": "map-12-base",
+      "x": 0.73431807,
+      "y": 0.2551343,
+      "title": "12.39 Imp Head (Elder)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169144",
+      "pinId": "mg-169144",
+      "panelId": "map-12-base",
+      "x": 0.89758994,
+      "y": 0.1465095,
+      "title": "12.40 Godskin Swaddling Cloth",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168376",
+      "pinId": "mg-168376",
+      "panelId": "map-12-base",
+      "x": 0.891407,
+      "y": 0.14478085,
+      "title": "12.41 White Reed Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168605",
+      "pinId": "mg-168605",
+      "panelId": "map-12-base",
+      "x": 0.8619114,
+      "y": 0.14573335,
+      "title": "12.42 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168379",
+      "pinId": "mg-168379",
+      "panelId": "map-12-base",
+      "x": 0.90494184,
+      "y": 0.19905746000000002,
+      "title": "12.43 Fingerprint Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-165642",
+      "pinId": "mg-165642",
+      "panelId": "map-12-base",
+      "x": 0.9283519,
+      "y": 0.13971045,
+      "title": "12.44 Borealis the Freezing Fog",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168250",
+      "pinId": "mg-168250",
+      "panelId": "map-12-base",
+      "x": 0.79316561,
+      "y": 0.9481321300000001,
+      "title": "12.45 Beastclaw Greathammer",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-175931",
+      "pinId": "mg-175931",
+      "panelId": "map-12-base",
+      "x": 0.06533528999999999,
+      "y": 0.34499102,
+      "title": "12.46 Taker&#x27;s Cameo",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176504",
+      "pinId": "mg-176504",
+      "panelId": "map-12-base",
+      "x": 0.042055100000000005,
+      "y": 0.36319684,
+      "title": "12.47 Daedicar&#x27;s Woe",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167571",
+      "pinId": "mg-167571",
+      "panelId": "map-12-base",
+      "x": 0.051480319999999996,
+      "y": 0.35705298999999996,
+      "title": "12.48 Rykard, Lord of Blasphemy",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170203",
+      "pinId": "mg-170203",
+      "panelId": "map-13-base",
+      "x": 0.43675987,
+      "y": 0.35711969000000005,
+      "title": "13.01 Deathroot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169797",
+      "pinId": "mg-169797",
+      "panelId": "map-13-base",
+      "x": 0.43963275,
+      "y": 0.35402160000000005,
+      "title": "13.02 Silver Scarab",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169800",
+      "pinId": "mg-169800",
+      "panelId": "map-13-base",
+      "x": 0.45251919,
+      "y": 0.35483696000000003,
+      "title": "13.03 Spelldrake Talisman +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169799",
+      "pinId": "mg-169799",
+      "panelId": "map-13-base",
+      "x": 0.44049270999999995,
+      "y": 0.35670295,
+      "title": "13.04 Stray Mimic Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168494",
+      "pinId": "mg-168494",
+      "panelId": "map-13-base",
+      "x": 0.40498188,
+      "y": 0.33519067999999996,
+      "title": "13.05 Rotten Battle Hammer",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168187",
+      "pinId": "mg-168187",
+      "panelId": "map-13-base",
+      "x": 0.46451329999999996,
+      "y": 0.32769024,
+      "title": "13.06 Nomadic Warrior&#x27;s Cookbook [23]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168384",
+      "pinId": "mg-168384",
+      "panelId": "map-13-base",
+      "x": 0.40480294,
+      "y": 0.33295504000000004,
+      "title": "13.07 Rotten Duelist Helm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168092",
+      "pinId": "mg-168092",
+      "panelId": "map-13-base",
+      "x": 0.51539392,
+      "y": 0.31119629,
+      "title": "13.08 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169465",
+      "pinId": "mg-169465",
+      "panelId": "map-13-base",
+      "x": 0.38540824,
+      "y": 0.29854684,
+      "title": "13.09 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168374",
+      "pinId": "mg-168374",
+      "panelId": "map-13-base",
+      "x": 0.37774748,
+      "y": 0.30140572,
+      "title": "13.10 Night&#x27;s Cavalry Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-171320",
+      "pinId": "mg-171320",
+      "panelId": "map-13-base",
+      "x": 0.31656089000000004,
+      "y": 0.2763641,
+      "title": "13.11 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168636",
+      "pinId": "mg-168636",
+      "panelId": "map-13-base",
+      "x": 0.35746045000000004,
+      "y": 0.25910572,
+      "title": "13.12 Ash of War: White Shadow&#x27;s Lure",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168493",
+      "pinId": "mg-168493",
+      "panelId": "map-13-base",
+      "x": 0.38571667,
+      "y": 0.30084406999999996,
+      "title": "13.13 2x Night&#x27;s Cavalry",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168381",
+      "pinId": "mg-168381",
+      "panelId": "map-13-base",
+      "x": 0.40279048,
+      "y": 0.21337771,
+      "title": "13.14 Black Knife Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167909",
+      "pinId": "mg-167909",
+      "panelId": "map-13-base",
+      "x": 0.27676498,
+      "y": 0.22734611000000002,
+      "title": "13.15 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168382",
+      "pinId": "mg-168382",
+      "panelId": "map-13-base",
+      "x": 0.29536446,
+      "y": 0.20879034999999999,
+      "title": "13.16 Rotten Duelist Greaves",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-192670",
+      "pinId": "mg-192670",
+      "panelId": "map-13-base",
+      "x": 0.40619911999999997,
+      "y": 0.24481477999999998,
+      "title": "13.17 Blue Silver Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168004",
+      "pinId": "mg-168004",
+      "panelId": "map-13-base",
+      "x": 0.40957479999999996,
+      "y": 0.2515254,
+      "title": "13.18 Map: Consecrated Snowfield",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170299",
+      "pinId": "mg-170299",
+      "panelId": "map-13-base",
+      "x": 0.19480340000000002,
+      "y": 0.180107,
+      "title": "13.19 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168520",
+      "pinId": "mg-168520",
+      "panelId": "map-13-base",
+      "x": 0.27459005999999997,
+      "y": 0.20003239,
+      "title": "13.20 Death Rite Bird",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169041",
+      "pinId": "mg-169041",
+      "panelId": "map-13-base",
+      "x": 0.20395745999999998,
+      "y": 0.31149711,
+      "title": "13.21 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168183",
+      "pinId": "mg-168183",
+      "panelId": "map-13-base",
+      "x": 0.29744167,
+      "y": 0.31228693,
+      "title": "13.22 Stalwart Horn Charm +1",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168383",
+      "pinId": "mg-168383",
+      "panelId": "map-13-base",
+      "x": 0.14715248,
+      "y": 0.2690521,
+      "title": "13.23 Sanguine Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168781",
+      "pinId": "mg-168781",
+      "panelId": "map-13-base",
+      "x": 0.71109494,
+      "y": 0.25495315,
+      "title": "13.24 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167331",
+      "pinId": "mg-167331",
+      "panelId": "map-13-base",
+      "x": 0.7189987999999999,
+      "y": 0.24689107,
+      "title": "13.25 Traveling Maiden Armor Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170211",
+      "pinId": "mg-170211",
+      "panelId": "map-13-base",
+      "x": 0.621814,
+      "y": 0.2707261,
+      "title": "13.26 Graven-Mass Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168663",
+      "pinId": "mg-168663",
+      "panelId": "map-13-base",
+      "x": 0.62398892,
+      "y": 0.23248774,
+      "title": "13.27 Thorny Cracked Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168662",
+      "pinId": "mg-168662",
+      "panelId": "map-13-base",
+      "x": 0.63734565,
+      "y": 0.23176673999999997,
+      "title": "13.28 Ruptured Crystal Tear",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168380",
+      "pinId": "mg-168380",
+      "panelId": "map-13-base",
+      "x": 0.74723913,
+      "y": 0.24370597,
+      "title": "13.29 Hoslow&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168491",
+      "pinId": "mg-168491",
+      "panelId": "map-13-base",
+      "x": 0.58479338,
+      "y": 0.27679533,
+      "title": "13.30 Glintstone Craftsman&#x27;s Cookbook [8]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169466",
+      "pinId": "mg-169466",
+      "panelId": "map-13-base",
+      "x": 0.7753328899999999,
+      "y": 0.24262256000000001,
+      "title": "13.31 Greathood",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-191505",
+      "pinId": "mg-191505",
+      "panelId": "map-13-base",
+      "x": 0.59896181,
+      "y": 0.11916002,
+      "title": "13.32 Envoy&#x27;s Greathorn",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-191503",
+      "pinId": "mg-191503",
+      "panelId": "map-13-base",
+      "x": 0.59060355,
+      "y": 0.11931583,
+      "title": "13.33 Envoy&#x27;s Long Horn",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170271",
+      "pinId": "mg-170271",
+      "panelId": "map-13-base",
+      "x": 0.64627251,
+      "y": 0.13203423,
+      "title": "13.34 Envoy Crown",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169354",
+      "pinId": "mg-169354",
+      "panelId": "map-13-base",
+      "x": 0.62424849,
+      "y": 0.09353464,
+      "title": "13.35 Pearldrake Talisman +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168227",
+      "pinId": "mg-168227",
+      "panelId": "map-13-base",
+      "x": 0.59604054,
+      "y": 0.0899728,
+      "title": "13.36 Viridian Amber Medallion +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176631",
+      "pinId": "mg-176631",
+      "panelId": "map-13-base",
+      "x": 0.61214079,
+      "y": 0.07665643,
+      "title": "13.37 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-royal-knight",
+      "pinId": "manual-armor-royal-knight",
+      "panelId": "map-13-base",
+      "x": 0.7161099,
+      "y": 0.08648701,
+      "title": "13.38 Royal Knight Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169439",
+      "pinId": "mg-169439",
+      "panelId": "map-13-base",
+      "x": 0.7011945199999999,
+      "y": 0.07556947,
+      "title": "13.39 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168228",
+      "pinId": "mg-168228",
+      "panelId": "map-13-base",
+      "x": 0.69880889,
+      "y": 0.08396502,
+      "title": "13.40 Loretta, Knight of the Haligtree",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169301",
+      "pinId": "mg-169301",
+      "panelId": "map-13-base",
+      "x": 0.6619989900000001,
+      "y": 0.06709773000000001,
+      "title": "13.41 Marika&#x27;s Soreseal",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170280",
+      "pinId": "mg-170280",
+      "panelId": "map-13-base",
+      "x": 0.67181818,
+      "y": 0.06794914,
+      "title": "13.42 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169300",
+      "pinId": "mg-169300",
+      "panelId": "map-13-base",
+      "x": 0.6331588699999999,
+      "y": 0.0590463,
+      "title": "13.43 Millicent&#x27;s Prosthesis",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169297",
+      "pinId": "mg-169297",
+      "panelId": "map-13-base",
+      "x": 0.62480002,
+      "y": 0.0590463,
+      "title": "13.44 Rotten Winged Sword Insignia",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-328309",
+      "pinId": "mg-328309",
+      "panelId": "map-13-base",
+      "x": 0.58325122,
+      "y": 0.041022949999999996,
+      "title": "13.45 Haligtree Knight Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170206",
+      "pinId": "mg-170206",
+      "panelId": "map-13-base",
+      "x": 0.58180677,
+      "y": 0.0390626,
+      "title": "13.46 Haligtree Knight Helm",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168998",
+      "pinId": "mg-168998",
+      "panelId": "map-13-base",
+      "x": 0.68788605,
+      "y": 0.050139630000000004,
+      "title": "13.47 Rotten Staff",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176821",
+      "pinId": "mg-176821",
+      "panelId": "map-13-base",
+      "x": 0.67272699,
+      "y": 0.04877001,
+      "title": "13.48 Traveler&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170274",
+      "pinId": "mg-170274",
+      "panelId": "map-13-base",
+      "x": 0.63825505,
+      "y": 0.043653639999999994,
+      "title": "13.49 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169295",
+      "pinId": "mg-169295",
+      "panelId": "map-13-base",
+      "x": 0.6955627099999999,
+      "y": 0.042675239999999996,
+      "title": "13.50 Dragoncrest Greatshield Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169440",
+      "pinId": "mg-169440",
+      "panelId": "map-13-base",
+      "x": 0.66454708,
+      "y": 0.03413823,
+      "title": "13.51 Ghost-Glovewort Picker&#x27;s Bell Bearing [3]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-malenia",
+      "pinId": "manual-armor-malenia",
+      "panelId": "map-13-base",
+      "x": 0.57732745,
+      "y": 0.05707502,
+      "title": "13.52 Malenia&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176809",
+      "pinId": "mg-176809",
+      "panelId": "map-13-base",
+      "x": 0.58687058,
+      "y": 0.05769469,
+      "title": "13.53 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170278",
+      "pinId": "mg-170278",
+      "panelId": "map-13-base",
+      "x": 0.61197833,
+      "y": 0.059481080000000006,
+      "title": "13.54 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167678",
+      "pinId": "mg-167678",
+      "panelId": "map-13-base",
+      "x": 0.6926090600000001,
+      "y": 0.054817660000000004,
+      "title": "13.57 Malenia, Blade of Miquella",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169254",
+      "pinId": "mg-169254",
+      "panelId": "map-13-base",
+      "x": 0.63174679,
+      "y": 0.9658617700000001,
+      "title": "13.58 Flock&#x27;s Canvas Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168252",
+      "pinId": "mg-168252",
+      "panelId": "map-13-base",
+      "x": 0.85284752,
+      "y": 0.76601073,
+      "title": "13.59 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170317",
+      "pinId": "mg-170317",
+      "panelId": "map-15-base",
+      "x": 0.92652398,
+      "y": 0.62766139,
+      "title": "15.01 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167385",
+      "pinId": "mg-167385",
+      "panelId": "map-15-base",
+      "x": 0.91661353,
+      "y": 0.59015312,
+      "title": "15.02 Somberstone Miner&#x27;s Bell Bearing [4]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167383",
+      "pinId": "mg-167383",
+      "panelId": "map-15-base",
+      "x": 0.90937718,
+      "y": 0.57252127,
+      "title": "15.03 Ancient Dragon Apostle&#x27;s Cookbook [4]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170184",
+      "pinId": "mg-170184",
+      "panelId": "map-15-base",
+      "x": 0.92519814,
+      "y": 0.54165524,
+      "title": "15.04 Smithing-Stone Miner&#x27;s Bell Bearing [4]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170548",
+      "pinId": "mg-170548",
+      "panelId": "map-15-base",
+      "x": 0.90519854,
+      "y": 0.53355714,
+      "title": "15.05 Shard of Alexander",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167392",
+      "pinId": "mg-167392",
+      "panelId": "map-15-base",
+      "x": 0.92587591,
+      "y": 0.5406444,
+      "title": "15.06 Godskin Duo",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-175503",
+      "pinId": "mg-175503",
+      "panelId": "map-15-base",
+      "x": 0.94709708,
+      "y": 0.53568016,
+      "title": "15.07 Malformed Dragon Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167391",
+      "pinId": "mg-167391",
+      "panelId": "map-15-base",
+      "x": 0.92701185,
+      "y": 0.52761254,
+      "title": "15.08 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168522",
+      "pinId": "mg-168522",
+      "panelId": "map-15-base",
+      "x": 0.93877694,
+      "y": 0.53042291,
+      "title": "15.09 Dragonlord Placidusax",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176482",
+      "pinId": "mg-176482",
+      "panelId": "map-15-base",
+      "x": 0.9261217399999999,
+      "y": 0.5016498,
+      "title": "15.10 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168793",
+      "pinId": "mg-168793",
+      "panelId": "map-15-base",
+      "x": 0.8595868,
+      "y": 0.49485591999999995,
+      "title": "15.11 Pearldrake Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168393",
+      "pinId": "mg-168393",
+      "panelId": "map-15-base",
+      "x": 0.94896671,
+      "y": 0.46275615999999997,
+      "title": "15.12 Beast Champion Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168985",
+      "pinId": "mg-168985",
+      "panelId": "map-15-base",
+      "x": 0.94869482,
+      "y": 0.43062629999999996,
+      "title": "15.13 Drake Knight Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169010",
+      "pinId": "mg-169010",
+      "panelId": "map-15-base",
+      "x": 0.94781214,
+      "y": 0.46752836999999997,
+      "title": "15.14 Devourer&#x27;s Scepter",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-169443",
+      "pinId": "mg-169443",
+      "panelId": "map-15-base",
+      "x": 0.95271705,
+      "y": 0.46730586,
+      "title": "15.15 Old Lord&#x27;s Talisman",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-beast-champion",
+      "pinId": "manual-armor-beast-champion",
+      "panelId": "map-15-base",
+      "x": 0.93870994,
+      "y": 0.49160052,
+      "title": "15.16 Beast Champion Set (Bernahl)",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168031",
+      "pinId": "mg-168031",
+      "panelId": "map-15-base",
+      "x": 0.94118658,
+      "y": 0.49246962000000005,
+      "title": "15.17 Somberstone Miner&#x27;s Bell Bearing [5]",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170205",
+      "pinId": "mg-170205",
+      "panelId": "map-15-base",
+      "x": 0.94501525,
+      "y": 0.47275514,
+      "title": "15.18 Boltdrake Talisman +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-170201",
+      "pinId": "mg-170201",
+      "panelId": "map-15-base",
+      "x": 0.9310751399999999,
+      "y": 0.47463583,
+      "title": "15.19 Dragoncrest Shield Talisman +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-175504",
+      "pinId": "mg-175504",
+      "panelId": "map-15-base",
+      "x": 0.9512087300000001,
+      "y": 0.50959625,
+      "title": "15.20 Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167653",
+      "pinId": "mg-167653",
+      "panelId": "map-15-base",
+      "x": 0.9544712,
+      "y": 0.48669686,
+      "title": "15.21 Golden Seed",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "manual-armor-maliketh",
+      "pinId": "manual-armor-maliketh",
+      "panelId": "map-15-base",
+      "x": 0.9662326400000001,
+      "y": 0.54564866,
+      "title": "15.22 Maliketh&#x27;s Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-175505",
+      "pinId": "mg-175505",
+      "panelId": "map-15-base",
+      "x": 0.9580317599999999,
+      "y": 0.51847275,
+      "title": "15.23 Somber Ancient Dragon Smithing Stone",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167619",
+      "pinId": "mg-167619",
+      "panelId": "map-15-base",
+      "x": 0.9622923900000001,
+      "y": 0.5477716699999999,
+      "title": "15.24 Maliketh, the Black Blade",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-167316",
+      "pinId": "mg-167316",
+      "panelId": "map-15-base",
+      "x": 0.26499543,
+      "y": 0.10753731999999999,
+      "title": "15.25 Guilty Hood",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-175444",
+      "pinId": "mg-175444",
+      "panelId": "map-15-base",
+      "x": 0.27459669999999997,
+      "y": 0.11752639000000001,
+      "title": "15.26 Bloodsoaked Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168448",
+      "pinId": "mg-168448",
+      "panelId": "map-15-base",
+      "x": 0.27607153,
+      "y": 0.09651722,
+      "title": "15.27 Leather-Draped Tabard",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-171319",
+      "pinId": "mg-171319",
+      "panelId": "map-15-base",
+      "x": 0.26280190000000003,
+      "y": 0.09525377,
+      "title": "15.28 Omen Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176592",
+      "pinId": "mg-176592",
+      "panelId": "map-15-base",
+      "x": 0.27649983,
+      "y": 0.21371403,
+      "title": "15.29 All-Knowing Set",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176112",
+      "pinId": "mg-176112",
+      "panelId": "map-15-base",
+      "x": 0.26639583,
+      "y": 0.13879808000000002,
+      "title": "15.30 Crimson Amber Medallion +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-168184",
+      "pinId": "mg-168184",
+      "panelId": "map-15-base",
+      "x": 0.2958515,
+      "y": 0.15761298999999998,
+      "title": "15.31 Erdtree&#x27;s Favor +2",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176583",
+      "pinId": "mg-176583",
+      "panelId": "map-15-base",
+      "x": 0.2737513,
+      "y": 0.21863789,
+      "title": "15.32 Sir Gideon Ofnir, the All-Knowing",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176808",
+      "pinId": "mg-176808",
+      "panelId": "map-15-base",
+      "x": 0.29831692,
+      "y": 0.22093274000000002,
+      "title": "15.33 Hoarah Loux, Warrior",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176996",
+      "pinId": "mg-176996",
+      "panelId": "map-15-base",
+      "x": 0.31594781,
+      "y": 0.29996365,
+      "title": "15.34 Radagon of the Golden Order",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-176997",
+      "pinId": "mg-176997",
+      "panelId": "map-15-base",
+      "x": 0.32189195,
+      "y": 0.30041858,
+      "title": "15.35 Elden Beast",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-166620",
+      "pinId": "mg-166620",
+      "panelId": "map-15-base",
+      "x": 0.03376736,
+      "y": 0.9021986200000001,
+      "title": "15.38 Deathroot",
+      "coordinateSpace": "panel-normalized"
+    },
+    {
+      "id": "mg-177963",
+      "pinId": "mg-177963",
+      "panelId": "map-15-base",
+      "x": 0.04735735,
+      "y": 0.90474623,
+      "title": "15.39 Companion Jar",
+      "coordinateSpace": "panel-normalized"
+    }
+  ]
+}
