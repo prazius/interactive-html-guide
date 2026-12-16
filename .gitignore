@@ -6,6 +6,7 @@ Thumbs.db
 # Editor and local tooling
 .vscode/
 .idea/
+AGENTS.md
 
 # Large source map kept locally, not deployed or committed
 source-assets/maps/base-full.png

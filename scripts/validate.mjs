@@ -9,7 +9,12 @@ if (!guides.length) throw new Error(`Unknown guide: ${requested}`);
 const categories = new Set(['Weapon','Quest','Talisman','Golden Seed','Crafting','Spirit','Armour','Ash','Boss','Progression','Shield','Upgrade','Tear','Sacred Tear','Fragment']);
 for (const meta of guides) {
   const guide = JSON.parse(fs.readFileSync(path.join(root, meta.path), 'utf8'));
+  const runtimePath = meta.runtimePath || `data/runtime/${meta.guideId}.json`;
+  const runtime = JSON.parse(fs.readFileSync(path.join(root, runtimePath), 'utf8'));
   const fail = (message) => { throw new Error(`${meta.guideId}: ${message}`); };
+  if (runtime.schemaVersion !== 1 || runtime.guideId !== meta.guideId) fail('invalid runtime schema or guide ID');
+  if (!Array.isArray(runtime.objectives) || runtime.objectives.length !== guide.objectives.length) fail('runtime objective count does not match canonical data');
+  if (runtime.objectives.some(x => 'description' in x || 'acquisition' in x || 'manualOverride' in x)) fail('runtime data contains research-only fields');
   if (guide.schemaVersion !== 1 || guide.guideId !== meta.guideId) fail('invalid schema or guide ID');
   const ids = new Set(), sourceIds = new Set(guide.sources.map(x => x.id));
   const mapIds = new Set(guide.maps.map(x => x.id));
@@ -27,8 +32,8 @@ for (const meta of guides) {
       if (!mapIds.has(x.map.mapId)) fail(`unregistered map on ${x.id}`);
       if (![x.map.x, x.map.y].every(Number.isFinite) || !x.map.precision) fail(`invalid map reference on ${x.id}`);
     } else warnings.push(`unmapped: ${x.id}`);
-    if (!x.description || x.description.includes('requires source review')) warnings.push(`generic or unresolved description: ${x.id}`);
+    if ('description' in x || 'acquisition' in x || 'manualOverride' in x) fail(`research-only fields must not be generated: ${x.id}`);
     counts[x.category] = (counts[x.category] || 0) + 1;
   }
-  console.log(JSON.stringify({ guide: meta.guideId, objectives: guide.objectives.length, sources: guide.sources.length, genericOrUnresolved: warnings.filter(x => x.includes('description')).length, unmapped: warnings.filter(x => x.startsWith('unmapped')).length, optional: guide.objectives.filter(x => x.optional).length, branches: guide.objectives.filter(x => x.branch).length, categories: counts, warnings }, null, 2));
+  console.log(JSON.stringify({ guide: meta.guideId, objectives: guide.objectives.length, sources: guide.sources.length, unmapped: warnings.filter(x => x.startsWith('unmapped')).length, optional: guide.objectives.filter(x => x.optional).length, branches: guide.objectives.filter(x => x.branch).length, categories: counts, warnings }, null, 2));
 }

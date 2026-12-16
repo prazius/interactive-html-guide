@@ -1,34 +1,42 @@
-# Superbonk guide
+# Elden Ring guide
 
-Static Elden Ring guide for deployment with GitHub Pages or Cloudflare Pages.
+A static, data-driven Elden Ring checklist with maps, quest branches, progress tracking and reference links. It runs in a browser and needs no server or database.
 
-## Deploy with GitHub Pages
+## Use it
 
-1. Create a GitHub repository and push this directory.
-2. In **Settings → Pages**, choose **Deploy from a branch**.
-3. Select `main` and `/ (root)`.
-4. Open the published URL. `index.html` is the site entry point.
+Open `index.html` through a static host, then use the guide URL:
 
-A custom domain can be attached in the Pages settings. Cloudflare may remain the DNS provider.
+`/?guide=elden-ring-superbonk-ng-01`
 
-## Regenerating guide data
+Tick objectives as you complete them. Progress is saved in the browser. Click a checklist item or map pin to move between the list and map; use the reference link for detailed external information.
 
-See [`docs/generation.md`](docs/generation.md). In short, refresh cached sources through the rate-limited build-time retriever, generate the canonical JSON, then validate it. wiki.gg retrieval uses its MediaWiki API with caching and backoff; do not bombard the site with parallel or rapid requests. The published UI only loads that generated JSON; it does not scrape third-party pages.
+## Generate and validate
 
-## Deploy with Cloudflare Pages
+Guide input is converted into canonical data and a small browser-facing runtime file:
 
-Create a Pages project from the GitHub repository with no build command and `/` as the output directory. Attach the domain in the project settings.
+```text
+node scripts/generate.mjs elden-ring-superbonk-ng-01
+node scripts/validate.mjs elden-ring-superbonk-ng-01
+```
 
-## Repository layout
+Or run both through:
 
-- `index.html` — page structure and content
-- `styles.css` — guide styling
-- `app.js` — shared loader, renderer, progress and map logic
-- `data/guides.json` — guide catalogue
-- `data/<guide-id>.json` — canonical generated guide data
-- `guide-data.js` — legacy import source for generation
-- `scripts/` — Node generation, source refresh, validation and build commands
-- `source-cache/` — local build-time source cache (do not publish blindly)
-- `assets/maps/` — runtime map assets
-- `docs/` — diagnostics and generation instructions
-- `source-assets/` — source-only large assets, not required at runtime
+```text
+node scripts/build.mjs
+```
+
+The browser loads only `data/runtime/<guide-id>.json`. Do not edit generated runtime files manually.
+
+## Deploy
+
+The repository can be deployed as-is from its root to GitHub Pages, Cloudflare Pages or any other static host. No build command is required for deployment.
+
+## Main files
+
+- `index.html`, `app.js`, `styles.css` — browser application
+- `guide-data.js` — guide input used by generation
+- `data/<guide-id>.json` — generated canonical guide data
+- `data/runtime/<guide-id>.json` — generated browser data
+- `assets/maps/` — map images
+- `scripts/` — generation, validation and build commands
+- `docs/` — additional technical notes
