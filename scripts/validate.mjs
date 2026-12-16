@@ -18,6 +18,7 @@ for (const meta of guides) {
   if (guide.schemaVersion !== 1 || guide.guideId !== meta.guideId) fail('invalid schema or guide ID');
   const ids = new Set(), sourceIds = new Set(guide.sources.map(x => x.id));
   const mapIds = new Set(guide.maps.map(x => x.id));
+  const panelIds = new Set((runtime.mapPanels || []).map(x => x.id));
   const branchNames = new Set(Object.keys(guide.branches || {}));
   const counts = {}, warnings = [];
   for (const x of guide.objectives) {
@@ -31,6 +32,7 @@ for (const meta of guides) {
     if (x.map) {
       if (!mapIds.has(x.map.mapId)) fail(`unregistered map on ${x.id}`);
       if (![x.map.x, x.map.y].every(Number.isFinite) || !x.map.precision) fail(`invalid map reference on ${x.id}`);
+      if (!x.map.panelId || !panelIds.has(x.map.panelId)) fail(`unregistered map panel on ${x.id}`);
     } else warnings.push(`unmapped: ${x.id}`);
     if ('description' in x || 'acquisition' in x || 'manualOverride' in x) fail(`research-only fields must not be generated: ${x.id}`);
     counts[x.category] = (counts[x.category] || 0) + 1;

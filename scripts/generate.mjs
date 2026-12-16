@@ -9,9 +9,10 @@ const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'guide-data.js'), 'utf8'), context);
 const source = context.window.GUIDE_DATA;
 const calibratedCoordinates = new Map();
+const mapPanels = readJson(path.join(root, 'assets', 'maps', 'panels.json'), []);
 for (const mapId of ['base', 'under', 'dlc']) {
   const coordinateData = readJson(path.join(root, 'assets', 'maps', 'coordinates', `${mapId}.json`), { coordinates: [] });
-  for (const coordinate of coordinateData.coordinates || []) calibratedCoordinates.set(coordinate.id, { mapId, x: coordinate.x, y: coordinate.y });
+  for (const coordinate of coordinateData.coordinates || []) calibratedCoordinates.set(coordinate.id, { mapId, panelId: coordinate.panelId, x: coordinate.x, y: coordinate.y });
 }
 const sourceIds = new Map();
 const sources = [];
@@ -55,7 +56,7 @@ fs.writeFileSync(path.join(root, 'data', `${guideId}.json`), JSON.stringify(guid
 const runtime = {
   schemaVersion: 1, guideId, contentRevision: guide.contentRevision, game: guide.game, edition: guide.edition,
   title: guide.title, defaultScope: guide.defaultScope, description: guide.description,
-  maps: guide.maps.map(({ id, path }) => ({ id, path })), chapters: guide.chapters, branches: guide.branches,
+  maps: guide.maps.map(({ id, path }) => ({ id, path })), mapPanels, chapters: guide.chapters, branches: guide.branches,
   sources: guide.sources.map(({ id, url }) => ({ id, url })),
   objectives: guide.objectives.map(({ id, code, chapter, scope, category, title, optional, branch, checkpoint, map, sources, order, colour }) => ({ id, code, chapter, scope, category, title, optional, branch, checkpoint, map, sources, order, colour }))
 };
