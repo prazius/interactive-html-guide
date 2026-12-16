@@ -8,6 +8,12 @@ if (guideId !== 'elden-ring-superbonk-ng-01') throw new Error(`Unknown guide: ${
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'guide-data.js'), 'utf8'), context);
 const source = context.window.GUIDE_DATA;
+const calibratedCoordinates = new Map();
+for (const mapId of ['base', 'under', 'dlc']) {
+  const file = path.join(root, 'assets', 'maps', 'coordinates', `${mapId}.json`);
+  const coordinateData = readJson(file, { coordinates: [] });
+  for (const coordinate of coordinateData.coordinates || []) calibratedCoordinates.set(coordinate.id, { mapId, x: coordinate.x, y: coordinate.y });
+}
 const sourceIds = new Map();
 const sources = [];
 const cacheDir = path.join(root, 'source-cache', guideId);
@@ -34,7 +40,9 @@ const objectives = source.map((item) => {
     description,
     acquisition,
     manualOverride: existing.manualOverride || undefined,
-    map: item.xy ? { mapId: item.map, x: item.xy[0], y: item.xy[1], precision: item.waypoint ? 'approximate' : 'exact', markerId: item.marker ?? null } : null,
+    map: calibratedCoordinates.has(item.id)
+      ? { ...calibratedCoordinates.get(item.id), precision: item.waypoint ? 'approximate' : 'exact', markerId: item.marker ?? null }
+      : item.xy ? { mapId: item.map, x: item.xy[0], y: item.xy[1], precision: item.waypoint ? 'approximate' : 'exact', markerId: item.marker ?? null } : null,
     sources: [sourceIds.get(item.wiki)],
     order: item.order ?? 0,
     colour: item.sub || '_'
