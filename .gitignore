@@ -9,3 +9,9 @@ Thumbs.db
 
 # Large source map kept locally, not deployed or committed
 source-assets/maps/base-full.png
+
+# Build-time wiki retrieval cache; regenerate locally when needed
+source-cache/
+
+# Local command output and temporary files
+*.log

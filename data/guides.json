@@ -1,0 +1,10 @@
+[
+  {
+    "guideId": "elden-ring-superbonk-ng-01",
+    "title": "Superbonk",
+    "game": "Elden Ring",
+    "edition": "base and Shadow of the Erdtree",
+    "defaultScope": "base",
+    "path": "data/elden-ring-superbonk-ng-01.json"
+  }
+]
